@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "base": "stage1_candidate",
+  "candidate": "consolidated_candidate",
+  "scope": "Unqualified development profiles. Shared repairs are regression-isolation switches, not novelty claims.",
+  "profiles": {
+    "consolidated_shared": {
+      "changed_from_base": {
+        "geometry_contract": true,
+        "bounded_execution": true,
+        "failed_attempt_memory": true,
+        "progress_qualification": true,
+        "firm_history_consistent": true,
+        "controller_corridor_avoidance": "off",
+        "controller_retry_progress_m": 0.5
+      },
+      "changed_from_candidate": {
+        "omr_contradiction_handoff": false,
+        "omr_reserve_monitor": false,
+        "omr_local_revision_cost": false
+      }
+    },
+    "consolidated_candidate": {
+      "changed_from_base": {
+        "geometry_contract": true,
+        "bounded_execution": true,
+        "failed_attempt_memory": true,
+        "progress_qualification": true,
+        "firm_history_consistent": true,
+        "omr_contradiction_handoff": true,
+        "omr_reserve_monitor": true,
+        "omr_local_revision_cost": true,
+        "controller_corridor_avoidance": "off",
+        "controller_retry_progress_m": 0.5
+      },
+      "changed_from_candidate": {}
+    },
+    "consolidated_no_handoff": {
+      "changed_from_base": {
+        "geometry_contract": true,
+        "bounded_execution": true,
+        "failed_attempt_memory": true,
+        "progress_qualification": true,
+        "firm_history_consistent": true,
+        "omr_reserve_monitor": true,
+        "omr_local_revision_cost": true,
+        "controller_corridor_avoidance": "off",
+        "controller_retry_progress_m": 0.5
+      },
+      "changed_from_candidate": {
+        "omr_contradiction_handoff": false
+      }
+    },
+    "consolidated_no_reserve": {
+      "changed_from_base": {
+        "geometry_contract": true,
+        "bounded_execution": true,
+        "failed_attempt_memory": true,
+        "progress_qualification": true,
+        "firm_history_consistent": true,
+        "omr_contradiction_handoff": true,
+        "omr_local_revision_cost": true,
+        "controller_corridor_avoidance": "off",
+        "controller_retry_progress_m": 0.5
+      },
+      "changed_from_candidate": {
+        "omr_reserve_monitor": false
+      }
+    },
+    "consolidated_no_local": {
+      "changed_from_base": {
+        "geometry_contract": true,
+        "bounded_execution": true,
+        "failed_attempt_memory": true,
+        "progress_qualification": true,
+        "firm_history_consistent": true,
+        "omr_contradiction_handoff": true,
+        "omr_reserve_monitor": true,
+        "controller_corridor_avoidance": "off",
+        "controller_retry_progress_m": 0.5
+      },
+      "changed_from_candidate": {
+        "omr_local_revision_cost": false
+      }
+    },
+    "consolidated_local_evidence": {
+      "changed_from_base": {
+        "patch_update": "none",
+        "alarm_propagation": false,
+        "geometry_contract": true,
+        "bounded_execution": true,
+        "failed_attempt_memory": true,
+        "progress_qualification": true,
+        "firm_history_consistent": true,
+        "omr_contradiction_handoff": true,
+        "omr_reserve_monitor": true,
+        "omr_local_revision_cost": true,
+        "controller_corridor_avoidance": "off",
+        "controller_retry_progress_m": 0.5
+      },
+      "changed_from_candidate": {
+        "patch_update": "none",
+        "alarm_propagation": false
+      }
+    },
+    "consolidated_common_evidence": {
+      "changed_from_base": {
+        "patch_update": "common",
+        "alarm_propagation": false,
+        "geometry_contract": true,
+        "bounded_execution": true,
+        "failed_attempt_memory": true,
+        "progress_qualification": true,
+        "firm_history_consistent": true,
+        "omr_contradiction_handoff": true,
+        "omr_reserve_monitor": true,
+        "omr_local_revision_cost": true,
+        "controller_corridor_avoidance": "off",
+        "controller_retry_progress_m": 0.5
+      },
+      "changed_from_candidate": {
+        "patch_update": "common",
+        "alarm_propagation": false
+      }
+    },
+    "consolidated_corridor": {
+      "changed_from_base": {
+        "geometry_contract": true,
+        "bounded_execution": true,
+        "failed_attempt_memory": true,
+        "progress_qualification": true,
+        "firm_history_consistent": true,
+        "omr_contradiction_handoff": true,
+        "omr_reserve_monitor": true,
+        "omr_local_revision_cost": true,
+        "controller_corridor_avoidance": "on",
+        "controller_retry_progress_m": 0.5
+      },
+      "changed_from_candidate": {
+        "controller_corridor_avoidance": "on"
+      }
+    }
+  }
+}

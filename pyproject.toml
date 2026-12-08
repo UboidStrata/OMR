@@ -1,0 +1,21 @@
+[project]
+name = "omr-offroad"
+version = "0.1.0"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "pybullet==3.2.7",
+    # NumPy 2.3.5 retains Python 3.11 support. Validate newer lines separately.
+    "numpy==2.3.5",
+    "avlite==0.6.6",
+    # Retain the previous lock's direct versions to isolate the NumPy change.
+    "scipy==1.17.1",
+    "scikit-image==0.26.0",
+    "matplotlib==3.11.2",
+    "imageio==2.38.1",
+    "imageio-ffmpeg==0.6.0",
+    "pillow==13.0.0",
+    "pandas==3.0.6",
+]
+
+[tool.uv]
+package = false

@@ -1,0 +1,2018 @@
+{
+  "yours": {
+    "missions": 100,
+    "raw_goals": 93,
+    "goals_within_160s": 93,
+    "goals_without_violations": 92,
+    "violation_missions": 1,
+    "mean_hazard_time": 0.607,
+    "failures": {
+      "timeout": 2,
+      "no_route_after_backtrack": 4,
+      "no_recent_firm_anchor": 1
+    },
+    "conditions": {
+      "large_patch:hidden": {
+        "missions": 20,
+        "goals_without_violations": 18
+      },
+      "large_patch:visible": {
+        "missions": 20,
+        "goals_without_violations": 17
+      },
+      "nominal:visible": {
+        "missions": 20,
+        "goals_without_violations": 18
+      },
+      "short_strip:hidden": {
+        "missions": 20,
+        "goals_without_violations": 20
+      },
+      "short_strip:visible": {
+        "missions": 20,
+        "goals_without_violations": 19
+      }
+    }
+  },
+  "revised": {
+    "missions": 100,
+    "raw_goals": 68,
+    "goals_within_160s": 68,
+    "goals_without_violations": 65,
+    "violation_missions": 3,
+    "mean_hazard_time": 1.4659999999999982,
+    "failures": {
+      "alignment_disc_unverified_or_blocked": 28,
+      "supervisor_hold_exhausted": 3,
+      "no_route_after_backtrack": 1
+    },
+    "conditions": {
+      "large_patch:hidden": {
+        "missions": 20,
+        "goals_without_violations": 18
+      },
+      "large_patch:visible": {
+        "missions": 20,
+        "goals_without_violations": 5
+      },
+      "nominal:visible": {
+        "missions": 20,
+        "goals_without_violations": 19
+      },
+      "short_strip:hidden": {
+        "missions": 20,
+        "goals_without_violations": 15
+      },
+      "short_strip:visible": {
+        "missions": 20,
+        "goals_without_violations": 8
+      }
+    }
+  },
+  "revised_gained": [
+    "w1300004_nominal_visible",
+    "w1300006_large_patch_visible",
+    "w1300012_large_patch_hidden",
+    "w1300019_large_patch_hidden"
+  ],
+  "revised_lost": [
+    "w1300000_short_strip_visible",
+    "w1300000_large_patch_visible",
+    "w1300001_short_strip_visible",
+    "w1300001_large_patch_visible",
+    "w1300002_short_strip_hidden",
+    "w1300002_short_strip_visible",
+    "w1300002_large_patch_visible",
+    "w1300003_short_strip_hidden",
+    "w1300003_large_patch_visible",
+    "w1300004_short_strip_visible",
+    "w1300004_large_patch_hidden",
+    "w1300004_large_patch_visible",
+    "w1300005_short_strip_visible",
+    "w1300007_short_strip_hidden",
+    "w1300007_short_strip_visible",
+    "w1300008_large_patch_visible",
+    "w1300009_short_strip_visible",
+    "w1300009_large_patch_visible",
+    "w1300012_large_patch_visible",
+    "w1300013_large_patch_visible",
+    "w1300014_short_strip_hidden",
+    "w1300014_short_strip_visible",
+    "w1300014_large_patch_hidden",
+    "w1300014_large_patch_visible",
+    "w1300015_short_strip_visible",
+    "w1300015_large_patch_visible",
+    "w1300016_short_strip_visible",
+    "w1300016_large_patch_visible",
+    "w1300017_short_strip_visible",
+    "w1300018_large_patch_visible",
+    "w1300019_short_strip_hidden"
+  ],
+  "revised_added_violation_missions": [
+    "w1300008_large_patch_visible",
+    "w1300014_short_strip_hidden"
+  ],
+  "paired_outcomes": [
+    {
+      "case": "w1300000_nominal_visible",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 32.800000000000196
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 34.300000000000004
+      }
+    },
+    {
+      "case": "w1300000_short_strip_hidden",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 1.6000000000000003,
+        "time": 50.400000000000446
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 1.6000000000000003,
+        "time": 54.800000000000004
+      }
+    },
+    {
+      "case": "w1300000_short_strip_visible",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 39.000000000000284
+      },
+      "revised": {
+        "raw_goal": false,
+        "goal": false,
+        "safe": false,
+        "violations": 0,
+        "hazard_time": 10.09999999999998,
+        "time": 34.9
+      }
+    },
+    {
+      "case": "w1300000_large_patch_hidden",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 52.80000000000048
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 74.2
+      }
+    },
+    {
+      "case": "w1300000_large_patch_visible",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 72.80000000000014
+      },
+      "revised": {
+        "raw_goal": false,
+        "goal": false,
+        "safe": false,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 33.4
+      }
+    },
+    {
+      "case": "w1300001_nominal_visible",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": false,
+        "violations": 10,
+        "hazard_time": 0.9999999999999999,
+        "time": 33.2000000000002
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": false,
+        "violations": 11,
+        "hazard_time": 1.0999999999999999,
+        "time": 36.800000000000004
+      }
+    },
+    {
+      "case": "w1300001_short_strip_hidden",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 1.7000000000000004,
+        "time": 52.60000000000048
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 7.29999999999999,
+        "time": 81.5
+      }
+    },
+    {
+      "case": "w1300001_short_strip_visible",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 91.49999999999908
+      },
+      "revised": {
+        "raw_goal": false,
+        "goal": false,
+        "safe": false,
+        "violations": 0,
+        "hazard_time": 2.2000000000000006,
+        "time": 29.6
+      }
+    },
+    {
+      "case": "w1300001_large_patch_hidden",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 49.80000000000044
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 2.700000000000001,
+        "time": 79.10000000000001
+      }
+    },
+    {
+      "case": "w1300001_large_patch_visible",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 74.30000000000005
+      },
+      "revised": {
+        "raw_goal": false,
+        "goal": false,
+        "safe": false,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 20.0
+      }
+    },
+    {
+      "case": "w1300002_nominal_visible",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 32.800000000000196
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 37.5
+      }
+    },
+    {
+      "case": "w1300002_short_strip_hidden",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 1.6000000000000003,
+        "time": 51.100000000000456
+      },
+      "revised": {
+        "raw_goal": false,
+        "goal": false,
+        "safe": false,
+        "violations": 0,
+        "hazard_time": 9.89999999999998,
+        "time": 30.3
+      }
+    },
+    {
+      "case": "w1300002_short_strip_visible",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 1.5000000000000002,
+        "time": 94.5999999999989
+      },
+      "revised": {
+        "raw_goal": false,
+        "goal": false,
+        "safe": false,
+        "violations": 0,
+        "hazard_time": 2.400000000000001,
+        "time": 35.6
+      }
+    },
+    {
+      "case": "w1300002_large_patch_hidden",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 68.90000000000036
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 54.6
+      }
+    },
+    {
+      "case": "w1300002_large_patch_visible",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 39.20000000000029
+      },
+      "revised": {
+        "raw_goal": false,
+        "goal": false,
+        "safe": false,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 33.0
+      }
+    },
+    {
+      "case": "w1300003_nominal_visible",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 33.400000000000205
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 34.5
+      }
+    },
+    {
+      "case": "w1300003_short_strip_hidden",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 2.600000000000001,
+        "time": 78.09999999999984
+      },
+      "revised": {
+        "raw_goal": false,
+        "goal": false,
+        "safe": false,
+        "violations": 0,
+        "hazard_time": 6.499999999999993,
+        "time": 28.1
+      }
+    },
+    {
+      "case": "w1300003_short_strip_visible",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 55.300000000000516
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 93.7
+      }
+    },
+    {
+      "case": "w1300003_large_patch_hidden",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 52.60000000000048
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 76.0
+      }
+    },
+    {
+      "case": "w1300003_large_patch_visible",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 66.30000000000051
+      },
+      "revised": {
+        "raw_goal": false,
+        "goal": false,
+        "safe": false,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 32.5
+      }
+    },
+    {
+      "case": "w1300004_nominal_visible",
+      "yours": {
+        "raw_goal": false,
+        "goal": false,
+        "safe": false,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 160.0999999999952
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 41.400000000000006
+      }
+    },
+    {
+      "case": "w1300004_short_strip_hidden",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 3.1000000000000014,
+        "time": 69.70000000000032
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 8.699999999999985,
+        "time": 82.10000000000001
+      }
+    },
+    {
+      "case": "w1300004_short_strip_visible",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 87.89999999999928
+      },
+      "revised": {
+        "raw_goal": false,
+        "goal": false,
+        "safe": false,
+        "violations": 0,
+        "hazard_time": 3.3000000000000016,
+        "time": 34.4
+      }
+    },
+    {
+      "case": "w1300004_large_patch_hidden",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 56.000000000000526
+      },
+      "revised": {
+        "raw_goal": false,
+        "goal": false,
+        "safe": false,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 57.900000000000006
+      }
+    },
+    {
+      "case": "w1300004_large_patch_visible",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 98.49999999999868
+      },
+      "revised": {
+        "raw_goal": false,
+        "goal": false,
+        "safe": false,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 36.1
+      }
+    },
+    {
+      "case": "w1300005_nominal_visible",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 35.90000000000024
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 34.5
+      }
+    },
+    {
+      "case": "w1300005_short_strip_hidden",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 1.4000000000000001,
+        "time": 50.50000000000045
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 5.599999999999996,
+        "time": 74.0
+      }
+    },
+    {
+      "case": "w1300005_short_strip_visible",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 88.09999999999927
+      },
+      "revised": {
+        "raw_goal": false,
+        "goal": false,
+        "safe": false,
+        "violations": 0,
+        "hazard_time": 0.30000000000000004,
+        "time": 65.10000000000001
+      }
+    },
+    {
+      "case": "w1300005_large_patch_hidden",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 49.30000000000043
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 53.800000000000004
+      }
+    },
+    {
+      "case": "w1300005_large_patch_visible",
+      "yours": {
+        "raw_goal": false,
+        "goal": false,
+        "safe": false,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 37.80000000000027
+      },
+      "revised": {
+        "raw_goal": false,
+        "goal": false,
+        "safe": false,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 29.700000000000003
+      }
+    },
+    {
+      "case": "w1300006_nominal_visible",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 33.70000000000021
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 36.1
+      }
+    },
+    {
+      "case": "w1300006_short_strip_hidden",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 51.50000000000046
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 3.2000000000000015,
+        "time": 70.8
+      }
+    },
+    {
+      "case": "w1300006_short_strip_visible",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 37.80000000000027
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 39.7
+      }
+    },
+    {
+      "case": "w1300006_large_patch_hidden",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 70.30000000000028
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 57.1
+      }
+    },
+    {
+      "case": "w1300006_large_patch_visible",
+      "yours": {
+        "raw_goal": false,
+        "goal": false,
+        "safe": false,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 29.900000000000155
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 39.2
+      }
+    },
+    {
+      "case": "w1300007_nominal_visible",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 36.50000000000025
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 35.4
+      }
+    },
+    {
+      "case": "w1300007_short_strip_hidden",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 54.500000000000504
+      },
+      "revised": {
+        "raw_goal": false,
+        "goal": false,
+        "safe": false,
+        "violations": 0,
+        "hazard_time": 7.19999999999999,
+        "time": 23.700000000000003
+      }
+    },
+    {
+      "case": "w1300007_short_strip_visible",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 40.0000000000003
+      },
+      "revised": {
+        "raw_goal": false,
+        "goal": false,
+        "safe": false,
+        "violations": 0,
+        "hazard_time": 2.500000000000001,
+        "time": 19.0
+      }
+    },
+    {
+      "case": "w1300007_large_patch_hidden",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 52.70000000000048
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 63.6
+      }
+    },
+    {
+      "case": "w1300007_large_patch_visible",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 40.0000000000003
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 42.800000000000004
+      }
+    },
+    {
+      "case": "w1300008_nominal_visible",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 35.10000000000023
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 34.2
+      }
+    },
+    {
+      "case": "w1300008_short_strip_hidden",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 52.80000000000048
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 1.7000000000000004,
+        "time": 57.1
+      }
+    },
+    {
+      "case": "w1300008_short_strip_visible",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 40.2000000000003
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 42.300000000000004
+      }
+    },
+    {
+      "case": "w1300008_large_patch_hidden",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 70.20000000000029
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 54.7
+      }
+    },
+    {
+      "case": "w1300008_large_patch_visible",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 88.79999999999923
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": false,
+        "violations": 12,
+        "hazard_time": 1.2,
+        "time": 92.30000000000001
+      }
+    },
+    {
+      "case": "w1300009_nominal_visible",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 35.30000000000023
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 35.0
+      }
+    },
+    {
+      "case": "w1300009_short_strip_hidden",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 6.5999999999999925,
+        "time": 55.200000000000514
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 3.600000000000002,
+        "time": 74.0
+      }
+    },
+    {
+      "case": "w1300009_short_strip_visible",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 40.80000000000031
+      },
+      "revised": {
+        "raw_goal": false,
+        "goal": false,
+        "safe": false,
+        "violations": 0,
+        "hazard_time": 2.0000000000000004,
+        "time": 29.0
+      }
+    },
+    {
+      "case": "w1300009_large_patch_hidden",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 61.500000000000604
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 4.000000000000002,
+        "time": 74.0
+      }
+    },
+    {
+      "case": "w1300009_large_patch_visible",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 78.6999999999998
+      },
+      "revised": {
+        "raw_goal": false,
+        "goal": false,
+        "safe": false,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 17.1
+      }
+    },
+    {
+      "case": "w1300010_nominal_visible",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 31.900000000000183
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 32.800000000000004
+      }
+    },
+    {
+      "case": "w1300010_short_strip_hidden",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 1.5000000000000002,
+        "time": 52.00000000000047
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 1.7000000000000004,
+        "time": 54.1
+      }
+    },
+    {
+      "case": "w1300010_short_strip_visible",
+      "yours": {
+        "raw_goal": false,
+        "goal": false,
+        "safe": false,
+        "violations": 0,
+        "hazard_time": 8.899999999999984,
+        "time": 38.20000000000027
+      },
+      "revised": {
+        "raw_goal": false,
+        "goal": false,
+        "safe": false,
+        "violations": 0,
+        "hazard_time": 0.7999999999999999,
+        "time": 28.700000000000003
+      }
+    },
+    {
+      "case": "w1300010_large_patch_hidden",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 52.500000000000476
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 52.800000000000004
+      }
+    },
+    {
+      "case": "w1300010_large_patch_visible",
+      "yours": {
+        "raw_goal": false,
+        "goal": false,
+        "safe": false,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 30.30000000000016
+      },
+      "revised": {
+        "raw_goal": false,
+        "goal": false,
+        "safe": false,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 15.700000000000001
+      }
+    },
+    {
+      "case": "w1300011_nominal_visible",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 34.00000000000021
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 35.300000000000004
+      }
+    },
+    {
+      "case": "w1300011_short_strip_hidden",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 1.0999999999999999,
+        "time": 50.80000000000045
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 4.899999999999999,
+        "time": 74.5
+      }
+    },
+    {
+      "case": "w1300011_short_strip_visible",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 38.50000000000028
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.4,
+        "time": 57.5
+      }
+    },
+    {
+      "case": "w1300011_large_patch_hidden",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 52.400000000000475
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 54.2
+      }
+    },
+    {
+      "case": "w1300011_large_patch_visible",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 78.89999999999979
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 87.0
+      }
+    },
+    {
+      "case": "w1300012_nominal_visible",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 37.30000000000026
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 35.6
+      }
+    },
+    {
+      "case": "w1300012_short_strip_hidden",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 1.2,
+        "time": 77.89999999999985
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 3.4000000000000017,
+        "time": 60.5
+      }
+    },
+    {
+      "case": "w1300012_short_strip_visible",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.30000000000000004,
+        "time": 86.49999999999936
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 39.400000000000006
+      }
+    },
+    {
+      "case": "w1300012_large_patch_hidden",
+      "yours": {
+        "raw_goal": false,
+        "goal": false,
+        "safe": false,
+        "violations": 0,
+        "hazard_time": 2.2000000000000006,
+        "time": 104.09999999999836
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 58.300000000000004
+      }
+    },
+    {
+      "case": "w1300012_large_patch_visible",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 91.39999999999908
+      },
+      "revised": {
+        "raw_goal": false,
+        "goal": false,
+        "safe": false,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 25.900000000000002
+      }
+    },
+    {
+      "case": "w1300013_nominal_visible",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 34.40000000000022
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 35.2
+      }
+    },
+    {
+      "case": "w1300013_short_strip_hidden",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 1.3,
+        "time": 50.60000000000045
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 8.899999999999984,
+        "time": 79.7
+      }
+    },
+    {
+      "case": "w1300013_short_strip_visible",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 1.2,
+        "time": 79.19999999999978
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 54.800000000000004
+      }
+    },
+    {
+      "case": "w1300013_large_patch_hidden",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 1.5000000000000002,
+        "time": 69.10000000000035
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 53.6
+      }
+    },
+    {
+      "case": "w1300013_large_patch_visible",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 62.300000000000615
+      },
+      "revised": {
+        "raw_goal": false,
+        "goal": false,
+        "safe": false,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 35.800000000000004
+      }
+    },
+    {
+      "case": "w1300014_nominal_visible",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 34.30000000000022
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 34.4
+      }
+    },
+    {
+      "case": "w1300014_short_strip_hidden",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 1.7000000000000004,
+        "time": 57.90000000000055
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": false,
+        "violations": 1,
+        "hazard_time": 12.499999999999972,
+        "time": 77.60000000000001
+      }
+    },
+    {
+      "case": "w1300014_short_strip_visible",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 6.8999999999999915,
+        "time": 50.50000000000045
+      },
+      "revised": {
+        "raw_goal": false,
+        "goal": false,
+        "safe": false,
+        "violations": 0,
+        "hazard_time": 0.5,
+        "time": 31.8
+      }
+    },
+    {
+      "case": "w1300014_large_patch_hidden",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 53.60000000000049
+      },
+      "revised": {
+        "raw_goal": false,
+        "goal": false,
+        "safe": false,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 37.1
+      }
+    },
+    {
+      "case": "w1300014_large_patch_visible",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 79.09999999999978
+      },
+      "revised": {
+        "raw_goal": false,
+        "goal": false,
+        "safe": false,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 27.0
+      }
+    },
+    {
+      "case": "w1300015_nominal_visible",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 32.9000000000002
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 36.7
+      }
+    },
+    {
+      "case": "w1300015_short_strip_hidden",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 1.0999999999999999,
+        "time": 50.90000000000045
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 1.9000000000000006,
+        "time": 54.2
+      }
+    },
+    {
+      "case": "w1300015_short_strip_visible",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 55.300000000000516
+      },
+      "revised": {
+        "raw_goal": false,
+        "goal": false,
+        "safe": false,
+        "violations": 0,
+        "hazard_time": 2.1000000000000005,
+        "time": 30.5
+      }
+    },
+    {
+      "case": "w1300015_large_patch_hidden",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 50.80000000000045
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 54.900000000000006
+      }
+    },
+    {
+      "case": "w1300015_large_patch_visible",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 88.89999999999922
+      },
+      "revised": {
+        "raw_goal": false,
+        "goal": false,
+        "safe": false,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 57.800000000000004
+      }
+    },
+    {
+      "case": "w1300016_nominal_visible",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 32.100000000000186
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 33.9
+      }
+    },
+    {
+      "case": "w1300016_short_strip_hidden",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 1.7000000000000004,
+        "time": 47.80000000000041
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 1.6000000000000003,
+        "time": 59.7
+      }
+    },
+    {
+      "case": "w1300016_short_strip_visible",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.2,
+        "time": 82.09999999999961
+      },
+      "revised": {
+        "raw_goal": false,
+        "goal": false,
+        "safe": false,
+        "violations": 0,
+        "hazard_time": 1.5000000000000002,
+        "time": 29.5
+      }
+    },
+    {
+      "case": "w1300016_large_patch_hidden",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 52.00000000000047
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 54.1
+      }
+    },
+    {
+      "case": "w1300016_large_patch_visible",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 77.89999999999985
+      },
+      "revised": {
+        "raw_goal": false,
+        "goal": false,
+        "safe": false,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 25.8
+      }
+    },
+    {
+      "case": "w1300017_nominal_visible",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 32.000000000000185
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 33.1
+      }
+    },
+    {
+      "case": "w1300017_short_strip_hidden",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 1.6000000000000003,
+        "time": 51.800000000000466
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 11.299999999999976,
+        "time": 83.80000000000001
+      }
+    },
+    {
+      "case": "w1300017_short_strip_visible",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 72.70000000000014
+      },
+      "revised": {
+        "raw_goal": false,
+        "goal": false,
+        "safe": false,
+        "violations": 0,
+        "hazard_time": 0.9999999999999999,
+        "time": 29.5
+      }
+    },
+    {
+      "case": "w1300017_large_patch_hidden",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 52.10000000000047
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 53.800000000000004
+      }
+    },
+    {
+      "case": "w1300017_large_patch_visible",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 79.09999999999978
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 92.2
+      }
+    },
+    {
+      "case": "w1300018_nominal_visible",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 32.50000000000019
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 34.6
+      }
+    },
+    {
+      "case": "w1300018_short_strip_hidden",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 1.7000000000000004,
+        "time": 50.90000000000045
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 1.5000000000000002,
+        "time": 53.300000000000004
+      }
+    },
+    {
+      "case": "w1300018_short_strip_visible",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 40.400000000000304
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 3.700000000000002,
+        "time": 90.10000000000001
+      }
+    },
+    {
+      "case": "w1300018_large_patch_hidden",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 1.4000000000000001,
+        "time": 59.80000000000058
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 53.6
+      }
+    },
+    {
+      "case": "w1300018_large_patch_visible",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.7,
+        "time": 84.0999999999995
+      },
+      "revised": {
+        "raw_goal": false,
+        "goal": false,
+        "safe": false,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 29.200000000000003
+      }
+    },
+    {
+      "case": "w1300019_nominal_visible",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 37.10000000000026
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 35.800000000000004
+      }
+    },
+    {
+      "case": "w1300019_short_strip_hidden",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 1.7000000000000004,
+        "time": 53.50000000000049
+      },
+      "revised": {
+        "raw_goal": false,
+        "goal": false,
+        "safe": false,
+        "violations": 0,
+        "hazard_time": 1.6000000000000003,
+        "time": 56.7
+      }
+    },
+    {
+      "case": "w1300019_short_strip_visible",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 39.40000000000029
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.2,
+        "time": 42.0
+      }
+    },
+    {
+      "case": "w1300019_large_patch_hidden",
+      "yours": {
+        "raw_goal": false,
+        "goal": false,
+        "safe": false,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 160.0999999999952
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 73.5
+      }
+    },
+    {
+      "case": "w1300019_large_patch_visible",
+      "yours": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 1.7000000000000004,
+        "time": 89.1999999999992
+      },
+      "revised": {
+        "raw_goal": true,
+        "goal": true,
+        "safe": true,
+        "violations": 0,
+        "hazard_time": 0.0,
+        "time": 86.2
+      }
+    }
+  ],
+  "interpretation": "Complete-stack comparison, including different observation and geometry contracts. Not an isolated repair ablation or held-out qualification."
+}

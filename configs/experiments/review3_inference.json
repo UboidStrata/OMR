@@ -1,0 +1,14 @@
+{
+  "evidence_mode": "histogram",
+  "hypothesis_mode": "revisable",
+  "mobility_avoidance_mode": "hypothesis",
+  "mobility_response": "graded",
+  "objective_mode": "integrated",
+  "attitude_inference_mode": "local",
+  "tracker": "mppi",
+  "hold_observation_turns": 2,
+  "turn_unknown_policy": "nearfield_prior",
+  "hypothesis_severity": true,
+  "semantic_negative_cap": 2.0,
+  "contact_model": "command_aware"
+}

@@ -1,0 +1,5 @@
+{
+  "tracker": "mppi",
+  "hold_observation_turns": 2,
+  "turn_unknown_policy": "nearfield_prior"
+}

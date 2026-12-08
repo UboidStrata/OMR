@@ -1,0 +1,5 @@
+{
+  "shared_admissibility": true,
+  "route_contract": "layered",
+  "mobility_exclusion_inflation_cells": 0
+}

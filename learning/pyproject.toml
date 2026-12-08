@@ -1,0 +1,48 @@
+[project]
+name = "omr-parameter-learning"
+version = "0.1.0"
+requires-python = ">=3.11,<3.12"
+
+dependencies = [
+    "pybullet==3.2.7",
+    "numpy==1.26.4",
+    "scipy==1.17.1",
+    "scikit-image==0.26.0",
+    "matplotlib==3.11.2",
+    "imageio==2.38.1",
+    "imageio-ffmpeg==0.6.0",
+    "pillow==13.0.0",
+    "pandas==3.0.6",
+    "gymnasium==1.0.0",
+    "stable-baselines3==2.5.0",
+    "torch==2.14.1",
+]
+
+[project.optional-dependencies]
+cpu = ["torch==2.14.1"]
+cuda = ["torch==2.14.1"]
+
+[tool.uv]
+package = false
+conflicts = [
+    [
+        { extra = "cpu" },
+        { extra = "cuda" },
+    ],
+]
+
+[tool.uv.sources]
+torch = [
+    { index = "pytorch-cpu", extra = "cpu" },
+    { index = "pytorch-cu132", extra = "cuda" },
+]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[[tool.uv.index]]
+name = "pytorch-cu132"
+url = "https://download.pytorch.org/whl/cu132"
+explicit = true

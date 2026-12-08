@@ -1,0 +1,5 @@
+{
+  "checked_route_dispatch": true,
+  "circular_start_relaxation": true,
+  "mobility_exclusion_inflation_cells": 0
+}

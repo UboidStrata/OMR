@@ -1,0 +1,18 @@
+{
+  "purpose": "pilot",
+  "method": "random",
+  "trials": 1,
+  "train_worlds": 1,
+  "validation_worlds": 1,
+  "final_worlds": 1,
+  "noise_repeats": 1,
+  "horizon_s": 160.0,
+  "variants": [
+    "large_patch"
+  ],
+  "fixed_cfg": {
+    "feasibility_mode": "checked",
+    "mobility_guard": true
+  },
+  "search": {}
+}

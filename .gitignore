@@ -1,0 +1,23 @@
+.venv/
+.venv*/
+__pycache__/
+*.py[cod]
+results/
+*.tmp
+learning/.venv/
+
+# Generated packages, logs and local credentials
+packages/
+native_logs/
+.env
+.env.*
+!.env.example
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Private experiments and archived runs
+evidence/
+research_archive/
+version_workspaces/
+*.zip

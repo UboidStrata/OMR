@@ -1,0 +1,7 @@
+{
+  "feasibility_mode": "checked",
+  "mobility_guard": false,
+  "monitor_actions_enabled": false,
+  "obstacle_height_m": 0.15,
+  "obstacle_neighborhood_m": 3.0
+}

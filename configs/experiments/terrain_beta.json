@@ -1,0 +1,8 @@
+{
+  "evidence_mode": "discounted_beta",
+  "hypothesis_mode": "revisable",
+  "mobility_avoidance_mode": "hypothesis",
+  "mobility_response": "graded",
+  "objective_mode": "integrated",
+  "attitude_inference_mode": "local"
+}

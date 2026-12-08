@@ -1,0 +1,6 @@
+{
+  "evidence_mode": "histogram",
+  "hypothesis_mode": "revisable",
+  "mobility_avoidance_mode": "hypothesis",
+  "mobility_response": "graded"
+}

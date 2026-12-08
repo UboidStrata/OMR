@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "purpose": "inspected_development_failure_bank",
+  "cases": [
+    {
+      "seed": 330000,
+      "variant": "nominal",
+      "appearance": "visible"
+    },
+    {
+      "seed": 320000,
+      "variant": "nominal",
+      "appearance": "visible"
+    },
+    {
+      "seed": 330006,
+      "variant": "large_patch",
+      "appearance": "visible"
+    },
+    {
+      "seed": 330004,
+      "variant": "large_patch",
+      "appearance": "visible"
+    },
+    {
+      "seed": 80003,
+      "variant": "large_patch",
+      "appearance": "hidden"
+    },
+    {
+      "seed": 700100,
+      "variant": "short_strip",
+      "appearance": "visible"
+    },
+    {
+      "seed": 700101,
+      "variant": "short_strip",
+      "appearance": "visible"
+    },
+    {
+      "seed": 700112,
+      "variant": "nominal",
+      "appearance": "visible"
+    },
+    {
+      "seed": 700107,
+      "variant": "large_patch",
+      "appearance": "hidden"
+    },
+    {
+      "seed": 700109,
+      "variant": "large_patch",
+      "appearance": "hidden"
+    },
+    {
+      "seed": 330000,
+      "variant": "short_strip",
+      "appearance": "visible"
+    }
+  ],
+  "interpretation": "Observed failures and positive controls from the uploaded snapshot; not held-out evaluation. Physical feasibility and v4 repair outcomes remain to be checked; this is development evidence."
+}

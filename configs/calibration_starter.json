@@ -1,0 +1,37 @@
+{
+  "method": "screen",
+  "train_worlds": 4,
+  "validation_worlds": 8,
+  "final_worlds": 12,
+  "noise_repeats": 1,
+  "seed": 431,
+  "worlds_seed0": 120000,
+  "horizon_s": 160.0,
+  "variants": [
+    "nominal",
+    "short_strip",
+    "large_patch"
+  ],
+  "development_gate_path": "results/revision_checks/development_gate.json",
+  "fixed_cfg": {
+    "feasibility_mode": "checked",
+    "mobility_guard": true
+  },
+  "criteria": {
+    "min_success_rate": 0.9,
+    "max_rollover_rate": 0.0,
+    "max_off_map_rate": 0.0,
+    "max_mobility_failure_rate": 0.1,
+    "max_violation_episode_rate": 0.1,
+    "min_world_blocks": 8,
+    "min_condition_world_blocks": 8,
+    "profile_success_tolerance": 0.05,
+    "condition_min_success": {
+      "nominal:visible": 1.0,
+      "short_strip:hidden": 0.9,
+      "short_strip:visible": 0.9,
+      "large_patch:hidden": 0.8,
+      "large_patch:visible": 0.9
+    }
+  }
+}

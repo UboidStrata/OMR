@@ -1,0 +1,20 @@
+{
+  "shared_admissibility": true,
+  "route_contract": "layered",
+  "mobility_exclusion_inflation_cells": 0,
+  "mobility_avoidance_mode": "core_plus_soft",
+  "monitor_validity_gate": true,
+  "alarm_write_hygiene": true,
+  "contact_validity_gate": true,
+  "retain_return_alternative": true,
+  "geometry_contract": true,
+  "bounded_execution": true,
+  "failed_attempt_memory": true,
+  "progress_qualification": true,
+  "firm_history_consistent": true,
+  "controller_retry_progress_m": 0.5,
+  "controller_corridor_avoidance": "off",
+  "omr_contradiction_handoff": true,
+  "omr_reserve_monitor": true,
+  "omr_local_revision_cost": true
+}

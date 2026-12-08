@@ -1,0 +1,8 @@
+{
+  "monitor_validity_gate": true,
+  "alarm_write_hygiene": true,
+  "contact_validity_gate": true,
+  "shared_admissibility": true,
+  "route_contract": "layered",
+  "mobility_exclusion_inflation_cells": 0
+}

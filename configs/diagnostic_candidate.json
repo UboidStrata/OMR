@@ -1,0 +1,23 @@
+{
+  "feasibility_mode": "checked",
+  "mobility_guard": true,
+  "patch_radius_m": 14.0,
+  "mobility_slip_threshold": 0.3,
+  "mobility_warning_s": 0.3,
+  "mobility_firm_slip": 0.15,
+  "mobility_backoff_m": 3.0,
+  "mobility_max_backtrack_m": 8.0,
+  "mobility_reverse_speed": 0.6,
+  "mobility_return_timeout_s": 30.0,
+  "mobility_max_returns": 3,
+  "mobility_avoid_forward_m": 24.0,
+  "mobility_avoid_lateral_m": 14.0,
+  "mobility_avoid_rear_m": 0.5,
+  "mobility_forward_settle_s": 0.8,
+  "obstacle_height_m": 0.15,
+  "obstacle_neighborhood_m": 3.0,
+  "mobility_return_scope": "independent",
+  "mobility_return_controller": "checked_alignment",
+  "mobility_anchor_fallback_m": 2.0,
+  "hold_watchdog_s": 12.0
+}

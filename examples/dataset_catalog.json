@@ -1,0 +1,12 @@
+{
+  "dataset": "REPLACE_WITH_DATASET_NAME",
+  "release": "REPLACE_WITH_DATA_RELEASE",
+  "source_url": "https://REPLACE_WITH_OFFICIAL_DATASET_SOURCE",
+  "mapping": {"0": null, "1": 0, "2": 1},
+  "mapping_rationale": "REPLACE with a terrain-risk definition justified for your task and every actual dataset class ID",
+  "splits": {"train": ["training_sequence"], "validation": ["validation_sequence"], "test": ["test_sequence"]},
+  "records": [
+    {"sequence": "validation_sequence", "frame": "000001", "image": "data/validation_sequence/000001.jpg", "labels": "labels/validation_sequence/000001.png"},
+    {"sequence": "test_sequence", "frame": "000001", "image": "data/test_sequence/000001.jpg", "labels": "labels/test_sequence/000001.png"}
+  ]
+}

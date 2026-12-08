@@ -1,0 +1,8 @@
+{
+  "mobility_anchor_policy": "time_reserve",
+  "omr_reserve_monitor": true,
+  "bounded_execution": true,
+  "mobility_anchor_fallback_m": 1.5,
+  "mobility_max_backtrack_m": 12.0,
+  "mobility_reverse_checkpoint": true
+}

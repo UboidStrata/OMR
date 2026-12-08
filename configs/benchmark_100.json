@@ -1,0 +1,1702 @@
+[
+  {
+    "case": {
+      "appearance": "visible",
+      "id": "63e503f146c038ac",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300000,
+        "variant": "nominal"
+      },
+      "layout_id": "517441bf7f86",
+      "noise_repeat": 0,
+      "nominal": true,
+      "sensor_seed": 2956630129,
+      "world_block": "1300000"
+    },
+    "physical_sha256": "5a0d3b3cfbe1cfcfbad1145026c02cc651affaf38016602707c1de726bb1cc1f"
+  },
+  {
+    "case": {
+      "appearance": "hidden",
+      "id": "6967a694a886c6da",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300000,
+        "variant": "short_strip"
+      },
+      "layout_id": "a289c71a795f",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 3005695339,
+      "world_block": "1300000"
+    },
+    "physical_sha256": "28fcfc2e565baca23a1630841b977dbf4f9ba81ad1a596e03dd9332378f6f62a"
+  },
+  {
+    "case": {
+      "appearance": "visible",
+      "id": "a479163256d03889",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300000,
+        "variant": "short_strip"
+      },
+      "layout_id": "a289c71a795f",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 3005695339,
+      "world_block": "1300000"
+    },
+    "physical_sha256": "28fcfc2e565baca23a1630841b977dbf4f9ba81ad1a596e03dd9332378f6f62a"
+  },
+  {
+    "case": {
+      "appearance": "hidden",
+      "id": "3213d359b2256c9a",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300000,
+        "variant": "large_patch"
+      },
+      "layout_id": "abfae3946b67",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 735810068,
+      "world_block": "1300000"
+    },
+    "physical_sha256": "157403c48533943e2a5bc39a19dae89e118976b691ecdc22ef2f295cdd5c6d83"
+  },
+  {
+    "case": {
+      "appearance": "visible",
+      "id": "cac6a255a8b9eebc",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300000,
+        "variant": "large_patch"
+      },
+      "layout_id": "abfae3946b67",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 735810068,
+      "world_block": "1300000"
+    },
+    "physical_sha256": "157403c48533943e2a5bc39a19dae89e118976b691ecdc22ef2f295cdd5c6d83"
+  },
+  {
+    "case": {
+      "appearance": "visible",
+      "id": "b0a526f0717fdc52",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300001,
+        "variant": "nominal"
+      },
+      "layout_id": "6b8d2c13c2a7",
+      "noise_repeat": 0,
+      "nominal": true,
+      "sensor_seed": 3171334087,
+      "world_block": "1300001"
+    },
+    "physical_sha256": "f3d45111e4a41a9675c9e72114d82fd6721be47e5ec0d3a5f486f3c7d78766df"
+  },
+  {
+    "case": {
+      "appearance": "hidden",
+      "id": "4a964e226b79ad71",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300001,
+        "variant": "short_strip"
+      },
+      "layout_id": "ad72b464afb9",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 84578277,
+      "world_block": "1300001"
+    },
+    "physical_sha256": "669c9b5d9546b1714d3fe45e5e3b474384c43eb4f712cbd1fa9fe8a01aa9b607"
+  },
+  {
+    "case": {
+      "appearance": "visible",
+      "id": "14442e423c96916f",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300001,
+        "variant": "short_strip"
+      },
+      "layout_id": "ad72b464afb9",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 84578277,
+      "world_block": "1300001"
+    },
+    "physical_sha256": "669c9b5d9546b1714d3fe45e5e3b474384c43eb4f712cbd1fa9fe8a01aa9b607"
+  },
+  {
+    "case": {
+      "appearance": "hidden",
+      "id": "90cf248354f77878",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300001,
+        "variant": "large_patch"
+      },
+      "layout_id": "f7883ec356b6",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 883403248,
+      "world_block": "1300001"
+    },
+    "physical_sha256": "747b392ec76786920e3fe99bda247355558d8fae63435cafa469574fe397d2e4"
+  },
+  {
+    "case": {
+      "appearance": "visible",
+      "id": "9f464226418be24c",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300001,
+        "variant": "large_patch"
+      },
+      "layout_id": "f7883ec356b6",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 883403248,
+      "world_block": "1300001"
+    },
+    "physical_sha256": "747b392ec76786920e3fe99bda247355558d8fae63435cafa469574fe397d2e4"
+  },
+  {
+    "case": {
+      "appearance": "visible",
+      "id": "d4630e6033691bbc",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300002,
+        "variant": "nominal"
+      },
+      "layout_id": "79e8a186f2ea",
+      "noise_repeat": 0,
+      "nominal": true,
+      "sensor_seed": 3899538655,
+      "world_block": "1300002"
+    },
+    "physical_sha256": "8172be3e3463eb086d6ff812d1a6599772846bb579f801331c90ecb8543d1234"
+  },
+  {
+    "case": {
+      "appearance": "hidden",
+      "id": "0c6b69ec81e1eb13",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300002,
+        "variant": "short_strip"
+      },
+      "layout_id": "62f004930f0e",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 2048388754,
+      "world_block": "1300002"
+    },
+    "physical_sha256": "e8b0c48b629f67e4011942a295a1296adeff2871c9ff61cd1b2ef5e2ed0cdbb3"
+  },
+  {
+    "case": {
+      "appearance": "visible",
+      "id": "c5642cb7a6dd2bb6",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300002,
+        "variant": "short_strip"
+      },
+      "layout_id": "62f004930f0e",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 2048388754,
+      "world_block": "1300002"
+    },
+    "physical_sha256": "e8b0c48b629f67e4011942a295a1296adeff2871c9ff61cd1b2ef5e2ed0cdbb3"
+  },
+  {
+    "case": {
+      "appearance": "hidden",
+      "id": "21978d3ebb600dbf",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300002,
+        "variant": "large_patch"
+      },
+      "layout_id": "c49d71d78736",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 510971485,
+      "world_block": "1300002"
+    },
+    "physical_sha256": "3c8795912f7a27dbe02075a48dc441be4188253dabde7244f84408ff0bc7b581"
+  },
+  {
+    "case": {
+      "appearance": "visible",
+      "id": "6daa6667f42e4131",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300002,
+        "variant": "large_patch"
+      },
+      "layout_id": "c49d71d78736",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 510971485,
+      "world_block": "1300002"
+    },
+    "physical_sha256": "3c8795912f7a27dbe02075a48dc441be4188253dabde7244f84408ff0bc7b581"
+  },
+  {
+    "case": {
+      "appearance": "visible",
+      "id": "2f405a3820f7a2fb",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300003,
+        "variant": "nominal"
+      },
+      "layout_id": "a53b57ae635a",
+      "noise_repeat": 0,
+      "nominal": true,
+      "sensor_seed": 3068752102,
+      "world_block": "1300003"
+    },
+    "physical_sha256": "cc239a10f5929cd8872f1db6bd16d35ce7b1b8bc331e95632f84290ff5b4d63b"
+  },
+  {
+    "case": {
+      "appearance": "hidden",
+      "id": "91bbf134aa6c85ff",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300003,
+        "variant": "short_strip"
+      },
+      "layout_id": "18abefdf6b4b",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 2246124649,
+      "world_block": "1300003"
+    },
+    "physical_sha256": "f5a4b5db4ce8eca50cd485be5fdf8f45c9fb7a5f9eb06ac8fd0386051886ea17"
+  },
+  {
+    "case": {
+      "appearance": "visible",
+      "id": "f82b1096f6a65a45",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300003,
+        "variant": "short_strip"
+      },
+      "layout_id": "18abefdf6b4b",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 2246124649,
+      "world_block": "1300003"
+    },
+    "physical_sha256": "f5a4b5db4ce8eca50cd485be5fdf8f45c9fb7a5f9eb06ac8fd0386051886ea17"
+  },
+  {
+    "case": {
+      "appearance": "hidden",
+      "id": "b2960ac775d37709",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300003,
+        "variant": "large_patch"
+      },
+      "layout_id": "36779dc899de",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 4293197590,
+      "world_block": "1300003"
+    },
+    "physical_sha256": "02c951b783ed3828b24a539493c7abfeedb90834d03e4e20e361dd96acb17cf3"
+  },
+  {
+    "case": {
+      "appearance": "visible",
+      "id": "2590a1c42033df13",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300003,
+        "variant": "large_patch"
+      },
+      "layout_id": "36779dc899de",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 4293197590,
+      "world_block": "1300003"
+    },
+    "physical_sha256": "02c951b783ed3828b24a539493c7abfeedb90834d03e4e20e361dd96acb17cf3"
+  },
+  {
+    "case": {
+      "appearance": "visible",
+      "id": "9fa25ea6435e39a3",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300004,
+        "variant": "nominal"
+      },
+      "layout_id": "03a94d2fc18a",
+      "noise_repeat": 0,
+      "nominal": true,
+      "sensor_seed": 1137168198,
+      "world_block": "1300004"
+    },
+    "physical_sha256": "dc2ba5e93b965f0875a0c9071653a2259b5c202563bb20d900e38d61153ef1c2"
+  },
+  {
+    "case": {
+      "appearance": "hidden",
+      "id": "aebf988b678ddea3",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300004,
+        "variant": "short_strip"
+      },
+      "layout_id": "52314d96d7d1",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 79545536,
+      "world_block": "1300004"
+    },
+    "physical_sha256": "a9094325b34bf05a8541f7ea19d04abf3a5a854527bad72f29bfc93594124c30"
+  },
+  {
+    "case": {
+      "appearance": "visible",
+      "id": "4cbfec24ad458976",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300004,
+        "variant": "short_strip"
+      },
+      "layout_id": "52314d96d7d1",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 79545536,
+      "world_block": "1300004"
+    },
+    "physical_sha256": "a9094325b34bf05a8541f7ea19d04abf3a5a854527bad72f29bfc93594124c30"
+  },
+  {
+    "case": {
+      "appearance": "hidden",
+      "id": "ab14af8e71a81744",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300004,
+        "variant": "large_patch"
+      },
+      "layout_id": "a4f497b73d20",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 186854139,
+      "world_block": "1300004"
+    },
+    "physical_sha256": "081db1413b3450efded86ff1f27a8c445525a0bc04a8ca7761651a31251233d4"
+  },
+  {
+    "case": {
+      "appearance": "visible",
+      "id": "f91e8fd38587adc2",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300004,
+        "variant": "large_patch"
+      },
+      "layout_id": "a4f497b73d20",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 186854139,
+      "world_block": "1300004"
+    },
+    "physical_sha256": "081db1413b3450efded86ff1f27a8c445525a0bc04a8ca7761651a31251233d4"
+  },
+  {
+    "case": {
+      "appearance": "visible",
+      "id": "0b98ae5c6cc48d22",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300005,
+        "variant": "nominal"
+      },
+      "layout_id": "3f20cf42aa11",
+      "noise_repeat": 0,
+      "nominal": true,
+      "sensor_seed": 3090968129,
+      "world_block": "1300005"
+    },
+    "physical_sha256": "bd719d8679503d188b18d9fe01af2b62b651d7c015474e8e13c874b814485948"
+  },
+  {
+    "case": {
+      "appearance": "hidden",
+      "id": "84153027be79b863",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300005,
+        "variant": "short_strip"
+      },
+      "layout_id": "012d1a2c7839",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 3679470967,
+      "world_block": "1300005"
+    },
+    "physical_sha256": "4796d0488f4b61cb357cdbb798a193cc010777216841a39674c602f852ca8f1a"
+  },
+  {
+    "case": {
+      "appearance": "visible",
+      "id": "46228382ba2fb79b",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300005,
+        "variant": "short_strip"
+      },
+      "layout_id": "012d1a2c7839",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 3679470967,
+      "world_block": "1300005"
+    },
+    "physical_sha256": "4796d0488f4b61cb357cdbb798a193cc010777216841a39674c602f852ca8f1a"
+  },
+  {
+    "case": {
+      "appearance": "hidden",
+      "id": "2b83daba42c9753a",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300005,
+        "variant": "large_patch"
+      },
+      "layout_id": "0c8e898c81ea",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 3569660482,
+      "world_block": "1300005"
+    },
+    "physical_sha256": "c56a4382409b16ab48655bc34cd497691d0b3d36f6d3687e9cc0493ce9235b36"
+  },
+  {
+    "case": {
+      "appearance": "visible",
+      "id": "1eb014fc390bc43f",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300005,
+        "variant": "large_patch"
+      },
+      "layout_id": "0c8e898c81ea",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 3569660482,
+      "world_block": "1300005"
+    },
+    "physical_sha256": "c56a4382409b16ab48655bc34cd497691d0b3d36f6d3687e9cc0493ce9235b36"
+  },
+  {
+    "case": {
+      "appearance": "visible",
+      "id": "0e50fce3dc977aab",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300006,
+        "variant": "nominal"
+      },
+      "layout_id": "4b13f33fd596",
+      "noise_repeat": 0,
+      "nominal": true,
+      "sensor_seed": 1104371791,
+      "world_block": "1300006"
+    },
+    "physical_sha256": "668c65986151858e1d162965752262034fe81d3663e959caa2cc98f84bc4a48e"
+  },
+  {
+    "case": {
+      "appearance": "hidden",
+      "id": "0b4903fef8ff2b4a",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300006,
+        "variant": "short_strip"
+      },
+      "layout_id": "898300b5a890",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 1677885830,
+      "world_block": "1300006"
+    },
+    "physical_sha256": "5aa5428120a128ab7de014edd0b050fa4c81f5b3e63d7f37065417133b813fe4"
+  },
+  {
+    "case": {
+      "appearance": "visible",
+      "id": "aa9ff2c05aa39ac5",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300006,
+        "variant": "short_strip"
+      },
+      "layout_id": "898300b5a890",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 1677885830,
+      "world_block": "1300006"
+    },
+    "physical_sha256": "5aa5428120a128ab7de014edd0b050fa4c81f5b3e63d7f37065417133b813fe4"
+  },
+  {
+    "case": {
+      "appearance": "hidden",
+      "id": "fb581253884f69dc",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300006,
+        "variant": "large_patch"
+      },
+      "layout_id": "23b0961cb690",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 1732036627,
+      "world_block": "1300006"
+    },
+    "physical_sha256": "e5ff705570b12f197b4d7f97dd7faf7d50f2ea4c1948d91accfd61b3bff0c82f"
+  },
+  {
+    "case": {
+      "appearance": "visible",
+      "id": "6c2460a90490fe9f",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300006,
+        "variant": "large_patch"
+      },
+      "layout_id": "23b0961cb690",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 1732036627,
+      "world_block": "1300006"
+    },
+    "physical_sha256": "e5ff705570b12f197b4d7f97dd7faf7d50f2ea4c1948d91accfd61b3bff0c82f"
+  },
+  {
+    "case": {
+      "appearance": "visible",
+      "id": "524f8b5f1c2cb5c5",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300007,
+        "variant": "nominal"
+      },
+      "layout_id": "1853158b553a",
+      "noise_repeat": 0,
+      "nominal": true,
+      "sensor_seed": 2449415240,
+      "world_block": "1300007"
+    },
+    "physical_sha256": "f27489411d4c600c624156d33475c701716385629dd688c8f2b825a1404c02cb"
+  },
+  {
+    "case": {
+      "appearance": "hidden",
+      "id": "03ca894313bc76be",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300007,
+        "variant": "short_strip"
+      },
+      "layout_id": "0b9f61146e43",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 648326405,
+      "world_block": "1300007"
+    },
+    "physical_sha256": "cfb0aca6c2dcdf0c617cb034bc06094beba697b2c3e515679a655a778d672e4d"
+  },
+  {
+    "case": {
+      "appearance": "visible",
+      "id": "0912b8bb18672aac",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300007,
+        "variant": "short_strip"
+      },
+      "layout_id": "0b9f61146e43",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 648326405,
+      "world_block": "1300007"
+    },
+    "physical_sha256": "cfb0aca6c2dcdf0c617cb034bc06094beba697b2c3e515679a655a778d672e4d"
+  },
+  {
+    "case": {
+      "appearance": "hidden",
+      "id": "8612bad754262d15",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300007,
+        "variant": "large_patch"
+      },
+      "layout_id": "f36f07c139cf",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 3127574938,
+      "world_block": "1300007"
+    },
+    "physical_sha256": "ab14841cb6f5ec36e44ffc536d93bd755b7374807f17128387cc49456e05382c"
+  },
+  {
+    "case": {
+      "appearance": "visible",
+      "id": "e0cac001cb11681e",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300007,
+        "variant": "large_patch"
+      },
+      "layout_id": "f36f07c139cf",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 3127574938,
+      "world_block": "1300007"
+    },
+    "physical_sha256": "ab14841cb6f5ec36e44ffc536d93bd755b7374807f17128387cc49456e05382c"
+  },
+  {
+    "case": {
+      "appearance": "visible",
+      "id": "ebb54a37d743d5d0",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300008,
+        "variant": "nominal"
+      },
+      "layout_id": "216025ff6ae0",
+      "noise_repeat": 0,
+      "nominal": true,
+      "sensor_seed": 2905152770,
+      "world_block": "1300008"
+    },
+    "physical_sha256": "1203d30e6eac608f510afbd9203f4ef1d73ff6bdf7606d3180dcf9655943d665"
+  },
+  {
+    "case": {
+      "appearance": "hidden",
+      "id": "de9d8f700223b996",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300008,
+        "variant": "short_strip"
+      },
+      "layout_id": "ff59d4cc9cb7",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 2206303596,
+      "world_block": "1300008"
+    },
+    "physical_sha256": "12c972211f3cc2149a749463de6e75117cbf8bf20246081d2f166ebe7104ab2b"
+  },
+  {
+    "case": {
+      "appearance": "visible",
+      "id": "ed6a1aaf48c3c3f6",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300008,
+        "variant": "short_strip"
+      },
+      "layout_id": "ff59d4cc9cb7",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 2206303596,
+      "world_block": "1300008"
+    },
+    "physical_sha256": "12c972211f3cc2149a749463de6e75117cbf8bf20246081d2f166ebe7104ab2b"
+  },
+  {
+    "case": {
+      "appearance": "hidden",
+      "id": "91402916eb1afebb",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300008,
+        "variant": "large_patch"
+      },
+      "layout_id": "6c4075add15e",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 2869907184,
+      "world_block": "1300008"
+    },
+    "physical_sha256": "3fad2a047091482c67c5dc612a063ed7e640006d2f5cc9119b265cffe792ad46"
+  },
+  {
+    "case": {
+      "appearance": "visible",
+      "id": "65c689b0644c433c",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300008,
+        "variant": "large_patch"
+      },
+      "layout_id": "6c4075add15e",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 2869907184,
+      "world_block": "1300008"
+    },
+    "physical_sha256": "3fad2a047091482c67c5dc612a063ed7e640006d2f5cc9119b265cffe792ad46"
+  },
+  {
+    "case": {
+      "appearance": "visible",
+      "id": "6bb0522b8948592a",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300009,
+        "variant": "nominal"
+      },
+      "layout_id": "04473e09a1ea",
+      "noise_repeat": 0,
+      "nominal": true,
+      "sensor_seed": 4279004150,
+      "world_block": "1300009"
+    },
+    "physical_sha256": "d28c419fe3d5a79fdff9ffc348337fdd69563a14cc4289d1b321f520f8937d0c"
+  },
+  {
+    "case": {
+      "appearance": "hidden",
+      "id": "45d3ed81e626bb73",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300009,
+        "variant": "short_strip"
+      },
+      "layout_id": "58c12cf5c3b2",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 1145149636,
+      "world_block": "1300009"
+    },
+    "physical_sha256": "2833f720cd006c314c4ce445c7f349d90511b5f2e9b07948dcfb0bc73301847e"
+  },
+  {
+    "case": {
+      "appearance": "visible",
+      "id": "fc608ededee73339",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300009,
+        "variant": "short_strip"
+      },
+      "layout_id": "58c12cf5c3b2",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 1145149636,
+      "world_block": "1300009"
+    },
+    "physical_sha256": "2833f720cd006c314c4ce445c7f349d90511b5f2e9b07948dcfb0bc73301847e"
+  },
+  {
+    "case": {
+      "appearance": "hidden",
+      "id": "6a7ccf4d35ded8af",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300009,
+        "variant": "large_patch"
+      },
+      "layout_id": "f797d701047a",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 3447305688,
+      "world_block": "1300009"
+    },
+    "physical_sha256": "ccbdb10505cc45874de2c12d2b32d91ae1c264b237563405a9bf0f133190cf64"
+  },
+  {
+    "case": {
+      "appearance": "visible",
+      "id": "d56d1e07ca6b6860",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300009,
+        "variant": "large_patch"
+      },
+      "layout_id": "f797d701047a",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 3447305688,
+      "world_block": "1300009"
+    },
+    "physical_sha256": "ccbdb10505cc45874de2c12d2b32d91ae1c264b237563405a9bf0f133190cf64"
+  },
+  {
+    "case": {
+      "appearance": "visible",
+      "id": "c1c682e3cdd70bc9",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300010,
+        "variant": "nominal"
+      },
+      "layout_id": "c0527f2ebc78",
+      "noise_repeat": 0,
+      "nominal": true,
+      "sensor_seed": 2918750241,
+      "world_block": "1300010"
+    },
+    "physical_sha256": "a64fca1feafdd3c946b3047f2a499abc343127185adbd3316646e9514a64e110"
+  },
+  {
+    "case": {
+      "appearance": "hidden",
+      "id": "439ad3542c293075",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300010,
+        "variant": "short_strip"
+      },
+      "layout_id": "fe3913fa6b80",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 1809214159,
+      "world_block": "1300010"
+    },
+    "physical_sha256": "e6643eb88b952344b6390c858f85225262ed8c6e3214846166f9b44809281af0"
+  },
+  {
+    "case": {
+      "appearance": "visible",
+      "id": "7e6f1795771b80ed",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300010,
+        "variant": "short_strip"
+      },
+      "layout_id": "fe3913fa6b80",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 1809214159,
+      "world_block": "1300010"
+    },
+    "physical_sha256": "e6643eb88b952344b6390c858f85225262ed8c6e3214846166f9b44809281af0"
+  },
+  {
+    "case": {
+      "appearance": "hidden",
+      "id": "a6e804d8f8c3079d",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300010,
+        "variant": "large_patch"
+      },
+      "layout_id": "2cfb535fe1a9",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 846713942,
+      "world_block": "1300010"
+    },
+    "physical_sha256": "ad36ff2161231201699a1b72f2f3cdff76849890d8b6d510b749983bcd4fae7a"
+  },
+  {
+    "case": {
+      "appearance": "visible",
+      "id": "a8af7ba79fa9e155",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300010,
+        "variant": "large_patch"
+      },
+      "layout_id": "2cfb535fe1a9",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 846713942,
+      "world_block": "1300010"
+    },
+    "physical_sha256": "ad36ff2161231201699a1b72f2f3cdff76849890d8b6d510b749983bcd4fae7a"
+  },
+  {
+    "case": {
+      "appearance": "visible",
+      "id": "abd4f509398f024b",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300011,
+        "variant": "nominal"
+      },
+      "layout_id": "bc46c4330c48",
+      "noise_repeat": 0,
+      "nominal": true,
+      "sensor_seed": 2083664274,
+      "world_block": "1300011"
+    },
+    "physical_sha256": "04beaaca3ffbc663e2055831273edf2073d5ea367044546ee18377232e256584"
+  },
+  {
+    "case": {
+      "appearance": "hidden",
+      "id": "21b5683791f1a066",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300011,
+        "variant": "short_strip"
+      },
+      "layout_id": "1b3195d25bba",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 2749673943,
+      "world_block": "1300011"
+    },
+    "physical_sha256": "746303d7ef63a33901f7ee5405100739686e04f80a7dc55e6d8b71a662348a22"
+  },
+  {
+    "case": {
+      "appearance": "visible",
+      "id": "b82f8bdd27d39490",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300011,
+        "variant": "short_strip"
+      },
+      "layout_id": "1b3195d25bba",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 2749673943,
+      "world_block": "1300011"
+    },
+    "physical_sha256": "746303d7ef63a33901f7ee5405100739686e04f80a7dc55e6d8b71a662348a22"
+  },
+  {
+    "case": {
+      "appearance": "hidden",
+      "id": "59580382a25b1bb6",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300011,
+        "variant": "large_patch"
+      },
+      "layout_id": "40d152127615",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 589640905,
+      "world_block": "1300011"
+    },
+    "physical_sha256": "1540f329bc8b81bc558e73f220626fdadf2a3d00c6a7b206ff710cd1350fc973"
+  },
+  {
+    "case": {
+      "appearance": "visible",
+      "id": "af16d827f1f39902",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300011,
+        "variant": "large_patch"
+      },
+      "layout_id": "40d152127615",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 589640905,
+      "world_block": "1300011"
+    },
+    "physical_sha256": "1540f329bc8b81bc558e73f220626fdadf2a3d00c6a7b206ff710cd1350fc973"
+  },
+  {
+    "case": {
+      "appearance": "visible",
+      "id": "88663295cc5b375a",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300012,
+        "variant": "nominal"
+      },
+      "layout_id": "5dbb21073630",
+      "noise_repeat": 0,
+      "nominal": true,
+      "sensor_seed": 3315313863,
+      "world_block": "1300012"
+    },
+    "physical_sha256": "4fe27085459f1cb545cb3afc77d5b10c980cb57a9ccd6e9d588cd200dc08b44a"
+  },
+  {
+    "case": {
+      "appearance": "hidden",
+      "id": "1e50fb485198f989",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300012,
+        "variant": "short_strip"
+      },
+      "layout_id": "042015de5b33",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 869594219,
+      "world_block": "1300012"
+    },
+    "physical_sha256": "17d222287bdd3d96a4f7f7e6260120d57798a103bd0440b1357ca86a81fe25c0"
+  },
+  {
+    "case": {
+      "appearance": "visible",
+      "id": "722fa4b52cc06274",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300012,
+        "variant": "short_strip"
+      },
+      "layout_id": "042015de5b33",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 869594219,
+      "world_block": "1300012"
+    },
+    "physical_sha256": "17d222287bdd3d96a4f7f7e6260120d57798a103bd0440b1357ca86a81fe25c0"
+  },
+  {
+    "case": {
+      "appearance": "hidden",
+      "id": "e98d8b922a4bd1de",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300012,
+        "variant": "large_patch"
+      },
+      "layout_id": "c28c6355e236",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 3001582540,
+      "world_block": "1300012"
+    },
+    "physical_sha256": "e295752f5dfc4b6bc4db27fffe2191aebdbfd2f2a951ad74b57f20834034ada1"
+  },
+  {
+    "case": {
+      "appearance": "visible",
+      "id": "7f9b4776a2d20941",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300012,
+        "variant": "large_patch"
+      },
+      "layout_id": "c28c6355e236",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 3001582540,
+      "world_block": "1300012"
+    },
+    "physical_sha256": "e295752f5dfc4b6bc4db27fffe2191aebdbfd2f2a951ad74b57f20834034ada1"
+  },
+  {
+    "case": {
+      "appearance": "visible",
+      "id": "a80443d68b83c7dc",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300013,
+        "variant": "nominal"
+      },
+      "layout_id": "bfef896c209e",
+      "noise_repeat": 0,
+      "nominal": true,
+      "sensor_seed": 2332073375,
+      "world_block": "1300013"
+    },
+    "physical_sha256": "e39bb20aabe9d859f3620c1df9947a1079999efe4859f1c9dd4b09eb41ceb5e6"
+  },
+  {
+    "case": {
+      "appearance": "hidden",
+      "id": "8dd5c46906eedf4f",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300013,
+        "variant": "short_strip"
+      },
+      "layout_id": "f75a7a3dc8ba",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 1419148984,
+      "world_block": "1300013"
+    },
+    "physical_sha256": "e34eadb2a462507fb2a856c86898da842b9cfcc5c70397b10848e469742cbac5"
+  },
+  {
+    "case": {
+      "appearance": "visible",
+      "id": "898efc871bcaa4af",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300013,
+        "variant": "short_strip"
+      },
+      "layout_id": "f75a7a3dc8ba",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 1419148984,
+      "world_block": "1300013"
+    },
+    "physical_sha256": "e34eadb2a462507fb2a856c86898da842b9cfcc5c70397b10848e469742cbac5"
+  },
+  {
+    "case": {
+      "appearance": "hidden",
+      "id": "8ec9e96997bcdaf2",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300013,
+        "variant": "large_patch"
+      },
+      "layout_id": "deb0933d7f3b",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 321656334,
+      "world_block": "1300013"
+    },
+    "physical_sha256": "257bfb930a14b118cdd2f9f439ab39f297210a5d766c9da41ac2b935329067e2"
+  },
+  {
+    "case": {
+      "appearance": "visible",
+      "id": "b8407a67354fec7d",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300013,
+        "variant": "large_patch"
+      },
+      "layout_id": "deb0933d7f3b",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 321656334,
+      "world_block": "1300013"
+    },
+    "physical_sha256": "257bfb930a14b118cdd2f9f439ab39f297210a5d766c9da41ac2b935329067e2"
+  },
+  {
+    "case": {
+      "appearance": "visible",
+      "id": "07019692ba71d993",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300014,
+        "variant": "nominal"
+      },
+      "layout_id": "ed0b26c94a15",
+      "noise_repeat": 0,
+      "nominal": true,
+      "sensor_seed": 279970090,
+      "world_block": "1300014"
+    },
+    "physical_sha256": "7095b2f5d19102f8b2f4ca367124b9e30bca4bea4dcc5cf1b07525191cb1821e"
+  },
+  {
+    "case": {
+      "appearance": "hidden",
+      "id": "ef9b90cec56a5925",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300014,
+        "variant": "short_strip"
+      },
+      "layout_id": "d4efbe90613a",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 864989461,
+      "world_block": "1300014"
+    },
+    "physical_sha256": "189dbfb63329b3dc5bfae3f8e7489e7c5c37f7bff77153c6a4df72f296f1f70d"
+  },
+  {
+    "case": {
+      "appearance": "visible",
+      "id": "c3e75b0834448038",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300014,
+        "variant": "short_strip"
+      },
+      "layout_id": "d4efbe90613a",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 864989461,
+      "world_block": "1300014"
+    },
+    "physical_sha256": "189dbfb63329b3dc5bfae3f8e7489e7c5c37f7bff77153c6a4df72f296f1f70d"
+  },
+  {
+    "case": {
+      "appearance": "hidden",
+      "id": "e48ea09dab66656f",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300014,
+        "variant": "large_patch"
+      },
+      "layout_id": "3d15442337b3",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 67959010,
+      "world_block": "1300014"
+    },
+    "physical_sha256": "364b3070db731e825d1d3eb121892030070d9e97a53b2ad53a24496bc1cb984e"
+  },
+  {
+    "case": {
+      "appearance": "visible",
+      "id": "deffffdcf06a94f1",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300014,
+        "variant": "large_patch"
+      },
+      "layout_id": "3d15442337b3",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 67959010,
+      "world_block": "1300014"
+    },
+    "physical_sha256": "364b3070db731e825d1d3eb121892030070d9e97a53b2ad53a24496bc1cb984e"
+  },
+  {
+    "case": {
+      "appearance": "visible",
+      "id": "d2e8a992ebe7e064",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300015,
+        "variant": "nominal"
+      },
+      "layout_id": "fd901d0b2038",
+      "noise_repeat": 0,
+      "nominal": true,
+      "sensor_seed": 836846457,
+      "world_block": "1300015"
+    },
+    "physical_sha256": "84b36dcd8f3daae1c2f1ef746cf2e1f8def20c88c9b049890de00334f23af94f"
+  },
+  {
+    "case": {
+      "appearance": "hidden",
+      "id": "dbc318a8a94b4a63",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300015,
+        "variant": "short_strip"
+      },
+      "layout_id": "1b756c429e34",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 2225851160,
+      "world_block": "1300015"
+    },
+    "physical_sha256": "3fb9f9ee071d200962c22ef2c4a283838239e8f6dc2143ccc9c868b6914cd667"
+  },
+  {
+    "case": {
+      "appearance": "visible",
+      "id": "4454fd58fdfaa5da",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300015,
+        "variant": "short_strip"
+      },
+      "layout_id": "1b756c429e34",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 2225851160,
+      "world_block": "1300015"
+    },
+    "physical_sha256": "3fb9f9ee071d200962c22ef2c4a283838239e8f6dc2143ccc9c868b6914cd667"
+  },
+  {
+    "case": {
+      "appearance": "hidden",
+      "id": "98531eeb45b304b3",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300015,
+        "variant": "large_patch"
+      },
+      "layout_id": "96e4d4f9c52b",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 1703139123,
+      "world_block": "1300015"
+    },
+    "physical_sha256": "7777e6e8b8bdd0f9a4b63dd68b3bc15f7a177df343783757f4ffd73b374ec825"
+  },
+  {
+    "case": {
+      "appearance": "visible",
+      "id": "f01fec0bb1f3c881",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300015,
+        "variant": "large_patch"
+      },
+      "layout_id": "96e4d4f9c52b",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 1703139123,
+      "world_block": "1300015"
+    },
+    "physical_sha256": "7777e6e8b8bdd0f9a4b63dd68b3bc15f7a177df343783757f4ffd73b374ec825"
+  },
+  {
+    "case": {
+      "appearance": "visible",
+      "id": "11d3b6071abc77b7",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300016,
+        "variant": "nominal"
+      },
+      "layout_id": "4347a2197c44",
+      "noise_repeat": 0,
+      "nominal": true,
+      "sensor_seed": 3761071651,
+      "world_block": "1300016"
+    },
+    "physical_sha256": "6662cba90c8e9b42e75c0fc033f92362ea0271fbf355224267f8d9987686d6be"
+  },
+  {
+    "case": {
+      "appearance": "hidden",
+      "id": "22d4d28b0b2208f4",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300016,
+        "variant": "short_strip"
+      },
+      "layout_id": "16cf38d3b606",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 3302031225,
+      "world_block": "1300016"
+    },
+    "physical_sha256": "d0b1af3a0013d879ba7246e656f0e3771d6fe7784fe85ee2d5d37cbd1fe5ef53"
+  },
+  {
+    "case": {
+      "appearance": "visible",
+      "id": "9f49a02114355dfb",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300016,
+        "variant": "short_strip"
+      },
+      "layout_id": "16cf38d3b606",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 3302031225,
+      "world_block": "1300016"
+    },
+    "physical_sha256": "d0b1af3a0013d879ba7246e656f0e3771d6fe7784fe85ee2d5d37cbd1fe5ef53"
+  },
+  {
+    "case": {
+      "appearance": "hidden",
+      "id": "e7eb2647cf1a75cb",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300016,
+        "variant": "large_patch"
+      },
+      "layout_id": "38ae64244866",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 1204516744,
+      "world_block": "1300016"
+    },
+    "physical_sha256": "f8e45a3cb27b8aa795fd3c60af6982b38cd0fde00b22286666bb5a0f9f707f1c"
+  },
+  {
+    "case": {
+      "appearance": "visible",
+      "id": "b595f5eef150b1d6",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300016,
+        "variant": "large_patch"
+      },
+      "layout_id": "38ae64244866",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 1204516744,
+      "world_block": "1300016"
+    },
+    "physical_sha256": "f8e45a3cb27b8aa795fd3c60af6982b38cd0fde00b22286666bb5a0f9f707f1c"
+  },
+  {
+    "case": {
+      "appearance": "visible",
+      "id": "3c18dd0fd9c2ea2f",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300017,
+        "variant": "nominal"
+      },
+      "layout_id": "8300ba208998",
+      "noise_repeat": 0,
+      "nominal": true,
+      "sensor_seed": 2243216974,
+      "world_block": "1300017"
+    },
+    "physical_sha256": "e7375e33b560d9a62755c37996eca3aa2702355b8253ffb6abde6e5ff26e0cf4"
+  },
+  {
+    "case": {
+      "appearance": "hidden",
+      "id": "97c5cddf1622eb5f",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300017,
+        "variant": "short_strip"
+      },
+      "layout_id": "81f156d4b9e6",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 1631921903,
+      "world_block": "1300017"
+    },
+    "physical_sha256": "6e5b0634e42a993031c6f5eb05cebb3e5c0b1876a6be162d683ad228d68bcf56"
+  },
+  {
+    "case": {
+      "appearance": "visible",
+      "id": "758b12d79a227266",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300017,
+        "variant": "short_strip"
+      },
+      "layout_id": "81f156d4b9e6",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 1631921903,
+      "world_block": "1300017"
+    },
+    "physical_sha256": "6e5b0634e42a993031c6f5eb05cebb3e5c0b1876a6be162d683ad228d68bcf56"
+  },
+  {
+    "case": {
+      "appearance": "hidden",
+      "id": "1ac179a6dba1783f",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300017,
+        "variant": "large_patch"
+      },
+      "layout_id": "a021648cedd5",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 1211359616,
+      "world_block": "1300017"
+    },
+    "physical_sha256": "e1b41049dfbe01d64c626453c470bb0443bf87da790c35fe184361ceee0dd1ee"
+  },
+  {
+    "case": {
+      "appearance": "visible",
+      "id": "6b7eaac4b7957a93",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300017,
+        "variant": "large_patch"
+      },
+      "layout_id": "a021648cedd5",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 1211359616,
+      "world_block": "1300017"
+    },
+    "physical_sha256": "e1b41049dfbe01d64c626453c470bb0443bf87da790c35fe184361ceee0dd1ee"
+  },
+  {
+    "case": {
+      "appearance": "visible",
+      "id": "ec33531f97b755de",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300018,
+        "variant": "nominal"
+      },
+      "layout_id": "8b7113f482d1",
+      "noise_repeat": 0,
+      "nominal": true,
+      "sensor_seed": 1016721549,
+      "world_block": "1300018"
+    },
+    "physical_sha256": "f79b44e9ba51581a848a0748a1c3c6ec35e9d2d7f72d4422d3c2a1b0f0bda2b0"
+  },
+  {
+    "case": {
+      "appearance": "hidden",
+      "id": "87b51f232a60f1eb",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300018,
+        "variant": "short_strip"
+      },
+      "layout_id": "53ac970642e8",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 2804809745,
+      "world_block": "1300018"
+    },
+    "physical_sha256": "f99011f5d402e2bb72b982a14049068e38babaaa7188e6762725cca06f3f51c2"
+  },
+  {
+    "case": {
+      "appearance": "visible",
+      "id": "a019f86186d2b12b",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300018,
+        "variant": "short_strip"
+      },
+      "layout_id": "53ac970642e8",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 2804809745,
+      "world_block": "1300018"
+    },
+    "physical_sha256": "f99011f5d402e2bb72b982a14049068e38babaaa7188e6762725cca06f3f51c2"
+  },
+  {
+    "case": {
+      "appearance": "hidden",
+      "id": "c7fc5070294b6ba7",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300018,
+        "variant": "large_patch"
+      },
+      "layout_id": "c54150f8f03a",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 4198841188,
+      "world_block": "1300018"
+    },
+    "physical_sha256": "44f52f2fcbc8bb7dd5b79c91ec7e0dcd05992f9d6585c63b1313787fcf0c378f"
+  },
+  {
+    "case": {
+      "appearance": "visible",
+      "id": "4109954e444672fc",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300018,
+        "variant": "large_patch"
+      },
+      "layout_id": "c54150f8f03a",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 4198841188,
+      "world_block": "1300018"
+    },
+    "physical_sha256": "44f52f2fcbc8bb7dd5b79c91ec7e0dcd05992f9d6585c63b1313787fcf0c378f"
+  },
+  {
+    "case": {
+      "appearance": "visible",
+      "id": "45104e4f815f1b0e",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300019,
+        "variant": "nominal"
+      },
+      "layout_id": "44fef32908ab",
+      "noise_repeat": 0,
+      "nominal": true,
+      "sensor_seed": 3226084459,
+      "world_block": "1300019"
+    },
+    "physical_sha256": "7c21a676c8347dbeae7228551c9d36e74eb0403fe28aa3a4cc2e383a2f3f0035"
+  },
+  {
+    "case": {
+      "appearance": "hidden",
+      "id": "7508e81693f8eb7f",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300019,
+        "variant": "short_strip"
+      },
+      "layout_id": "f59e374146c9",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 3111073418,
+      "world_block": "1300019"
+    },
+    "physical_sha256": "00589e3a73a75bfab00a89499085dafd54043f152e2b83faa3cebe13a0d09495"
+  },
+  {
+    "case": {
+      "appearance": "visible",
+      "id": "98ed9f74a00ebf6e",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300019,
+        "variant": "short_strip"
+      },
+      "layout_id": "f59e374146c9",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 3111073418,
+      "world_block": "1300019"
+    },
+    "physical_sha256": "00589e3a73a75bfab00a89499085dafd54043f152e2b83faa3cebe13a0d09495"
+  },
+  {
+    "case": {
+      "appearance": "hidden",
+      "id": "92b7da6e5b6d8dd2",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300019,
+        "variant": "large_patch"
+      },
+      "layout_id": "0cbce188e9c9",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 2836270060,
+      "world_block": "1300019"
+    },
+    "physical_sha256": "c9d87fa4661a075878c7e480604388e1834ed87e1725c781721f2b7be4c47e3c"
+  },
+  {
+    "case": {
+      "appearance": "visible",
+      "id": "1a16506f00538f54",
+      "layout": {
+        "base_kind": "feshfesh",
+        "seed": 1300019,
+        "variant": "large_patch"
+      },
+      "layout_id": "0cbce188e9c9",
+      "noise_repeat": 0,
+      "nominal": false,
+      "sensor_seed": 2836270060,
+      "world_block": "1300019"
+    },
+    "physical_sha256": "c9d87fa4661a075878c7e480604388e1834ed87e1725c781721f2b7be4c47e3c"
+  }
+]
