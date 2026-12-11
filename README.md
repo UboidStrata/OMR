@@ -16,6 +16,8 @@ uv run --locked python -m omr run --kind feshfesh --seed 101 --out results/first
 
 The mission list runs zero simulations. The last command attempts one mission and writes the outcome to `results/first-run_summary.json`. A mission that fails to reach its goal is a valid result and returns exit code 1. Use a fresh output prefix for each independent run.
 
+For the Combined Escape candidate, see the [test guide](docs/COMBINED_ESCAPE.md).
+
 ## What you can do
 
 | Task | Command | Output |

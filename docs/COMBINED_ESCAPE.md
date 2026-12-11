@@ -1,75 +1,106 @@
 # Combined Escape
 
-## Plan
+Combined Escape is an opt-in OMR simulation study. It adds checked local departures, measured recovery, and eight continuous scouting legs. Each leg independently qualifies both of its profiling windows. The run retains the simulator, sensor stream, belief and wheel-work accumulator across turns.
 
-1. Verify the frozen terrain and exact northeast replay inputs. Run deterministic tests for the swept footprint, braking, gate state, contact scoring and trace passivity.
-2. Run the northeast pair and the blocked-pivot case. Use the first veto, attempted alternatives and actual body contacts to establish why the rover stopped or got through.
-3. Run the shorter terrain controls, then the eight-leg mission. Package the original results and first-failure evidence before changing any settings.
+## Set up the release candidate
 
-This is an opt-in simulation study. The rover uses the existing OMR policy, strategic return and mobility recovery in one continuous episode. The departure supervisor screens the measured coast-to-stop and requested motion against the observed footprint, then tries bounded alternatives when the route cannot be executed. It classifies missing observation, blocked geometry, and map boundary separately. A predicted footprint veto and a loaded PyBullet chassis contact are different measurements.
+Extract the standalone ZIP into a fresh directory. Run the commands from the extracted
+`OMR_Combined_Escape` directory. The project root contains `pyproject.toml`, `uv.lock`, `omr/` and
+`assets/combined_escape/`. The archive includes the simulator source, terrain,
+acceptance fixtures and historical replay inputs.
 
-## Install the overlay
-
-Extract the ZIP **into the root of the December 8 `OMR_Clean` release**, where `omr/`, `configs/` and `pyproject.toml` already exist. Merge the folders and replace the listed integration files. The archive roots match the repository roots. It contains the approved terrain and northeast input data. It uses the repository's existing locked environment. If creating that environment for the first time, use `uv sync --locked --python 3.11`.
-
-From the clean repo root, use `.venv/bin/python` for all commands below in Linux or WSL.
-
-## Test in this order
-
-**0 native missions. Verify the inputs and state rules before enabling physics.**
+Use Linux or WSL, Python 3.11 and the repository's pinned environment. Run
+`uv sync` only in the fresh checkout, or use the existing pinned environment
+by setting `PY` to its absolute interpreter path.
 
 ```bash
-.venv/bin/python -m omr escape check
-.venv/bin/python -m unittest discover -s tests
-.venv/bin/python -m omr escape plan --out results/escape_01
+uv sync --locked --python 3.11
+PY="$PWD/.venv/bin/python"
 ```
 
-The frozen eight-case design lives in **`results/escape_01/design.json`**. The preflight reports static reachability on the fixture and a kinematic blocked-pivot witness. The test suite includes a scripted stepping fixture that verifies the same outputs and command stream across the four trace settings. It does not exercise PyBullet traction or stopping on this terrain.
+Keep **`results/escape_01`** and the original review ZIP. The new controller has
+a new frozen design. This is a candidate for native testing. The prior native
+batch remains the recorded outcome.
 
-**3 native missions. Establish the historical baseline and find the first execution failure, if any.**
+## How difficult was the first run?
+
+Combined Escape v1 has 0.67 m of relief, a maximum slope of about 2°, zero rock
+cells and 8,517 sand cells. All sand is hidden from direct appearance sensing.
+The straight start-to-goal separation is about 63 m. The eight-leg profiling
+plan has roughly 587 m of nominal travel through 16 ordered windows, before
+turnarounds and detours. Each window needs distinct qualified forward contacts.
+An evaluator-only grid connectivity check found a center-space route through
+the required regions. Native traction, observations and maneuver feasibility
+remain separate questions.
+
+The original firm control passed. The original full mission stopped after
+6.33 m on its first leg, with zero completed legs and windows. Its reverse
+maneuver hit the same unobserved cell 150 times, including 76 fresh scans.
+The original moderate and bypass cases exhausted physical returns. Those
+observations identify mechanisms to test even if a point-to-point drive succeeds.
+
+## What changed
+
+- **Observe the space the body needs.** The supervised runs add steep, short-range LiDAR rays facing all azimuths. They use hits on the simulated ground geometry and leave the original appearance sensor and seed-driven sensor RNG alone. A miss supplies no evidence. This is a sensing change in the simulation treatment, and the standard OMR comparison uses the original sensor setup.
+- **Revalidate each motion and stop tail.** The controller checks the measured motion, then screens the proposed command and its braking tail. On rejection it can use a checked, lower-speed reverse command or rank feasible departure alternatives by route alignment and projected progress. Reverse coverage uses fully covered subcells under recently measured rover footprints. New measured obstacles, boundaries, and unverified portions of the reverse sweep still veto motion.
+- **Spend reserve on a feasible maneuver.** The sand cases use graded mobility response and failed-passage memory. Caution caps speed while evidence accumulates. A committed retreat records the failed passage for route replanning. A probe requires a checked reverse corridor and enough time and distance for another tick and braking. The speed cap shrinks with the remaining envelope. The controller counts dispatched probe ticks separately from attempted probes.
+- **Confirm a physical stop.** On a bounded failure the supervisor keeps issuing zero motion and waits for 0.5 s of measured settling. It reports an unconfirmed stop if settling exceeds its deadline. Collision, rollover, off-map and envelope excess keep their distinct failure reasons.
+- **Keep the evidence.** Diagnostics retain the first veto and local candidate checks for each leg, recovery state and retreat. The comparator, original historical arm and revised candidate have separate manifests.
+
+The simulator uses 10 Hz control, 5 Hz perception, and the existing 120 Hz physics. The braking model assumes 0.3 s of reaction time, 0.4 m/s² longitudinal deceleration, 1.0 rad/s² angular deceleration, and an explicit spatial margin. The probe cap is at most 0.6 m/s, 1 m and 2 s. The model adds a discrete control-tick allowance and uses the current measured speed to screen the tail. These are simulator bounds to verify against recorded motion.
+
+## Test and package
+
+**Preflight · zero native missions.** Verify fixture identity, archived controls, and the deterministic regressions. Freeze a fresh run directory.
 
 ```bash
-.venv/bin/python -m omr escape run --out results/escape_01 --case 1 --case 2 --case 4
+"$PY" -m omr escape check
+"$PY" -m unittest discover -s tests
+"$PY" -m omr escape plan --out results/escape_02
 ```
 
-| Case | Evidence to check |
+**First comparison · one native mission.** Run ordinary OMR point-to-point on the exact case 7 terrain, pose, goal and sensor seed. This answers whether OMR can safely do a single drive with the standard sensor on the same map. It runs for at most 160 simulated seconds and imposes no profiling windows or turnarounds. Read `09_navigation_only/result.json` for goal attainment, exposure, and body contact. A safe arrival establishes one point-to-point success on these inputs. To compare with another team's run, match the terrain and start/goal and record its policy, sensor seed, and success rule. Isolating a controller or sensing effect requires a separately matched intervention.
+
+```bash
+"$PY" -m omr escape compare --case 7 --out results/escape_02_navigation
+"$PY" -m omr escape pack --out results/escape_02_navigation --zip results/escape_02_navigation_review.zip
+```
+
+**Stage 1 · three short native missions.** Check the archive reproduction and the observed departure failures. Proceed to stage 2 after all three pass.
+
+```bash
+"$PY" -m omr escape run --out results/escape_02 --stop-on-failure --case 1 --case 2 --case 4
+```
+
+| Case | Required result |
 |---|---|
-| 1 · Northeast baseline | Whether the current clean code reproduces the archived first veto at 0.1 s and halt at 4.2 s with the same world, initial heading, sensor seed and 500 prior contacts. A divergence needs review before a historical causal claim. |
-| 2 · Northeast candidate | A real checked escape and a safe arrival at the original goal. `initial_body_contact_review` means the settled pose already has loaded non-wheel contact. Keep the pair for review. |
-| 4 · Blocked pivot | A rejected observed blocked maneuver followed by an accepted checked departure and a safe goal. The predeclared variant uses `u_turn`, seed 1917003, pose `(-5.75, 2.75, -0.35)` in m and rad. The offline witness is a blocked 1.26-rad pivot and a clear 0.24 m/s arc with a braking tail. |
+| 1 · Historical northeast | Original halt is scored `historical_reproduced`. |
+| 2 · Revised northeast | Safe arrival at the original goal. A confirmed initial chassis contact triggers review of the common start. |
+| 4 · Blocked pivot | Native observed block, checked alternative departure and safe goal. The offline blocked-pivot witness is a geometry check. |
 
-**4 native missions. Check retention, moderate progress, severe avoidance and bounded stopping.**
-
-```bash
-.venv/bin/python -m omr escape run --out results/escape_01 --case 3 --case 5 --case 6 --case 8
-```
-
-Case 3 is the firm retention control. Case 5 requires qualified forward passage through the capped sand window. Case 6 requires a safe goal with no critical exposure when the direct route intersects severe hidden sand. Case 8 requires a stable, bounded stop or withdrawal with zero critical exposure or body collisions. It scores zero mission wins. A safe run where no probe engages is evidence for the mission outcome only. Probe attribution needs a separate matched comparator.
-
-**1 native mission. Run the long acceptance case after the shorter checks.**
+**Stage 2 · four short native missions.** Test the retention control, the two sand tasks and the unreachable response. Proceed to stage 3 after all four qualify.
 
 ```bash
-.venv/bin/python -m omr escape run --out results/escape_01 --case 7
+"$PY" -m omr escape run --out results/escape_02 --stop-on-failure --case 3 --case 5 --case 6 --case 8
 ```
 
-Require **8 driven legs, 16 ordered gate passes, two distinct qualified forward-contact cells per gate**, no critical ticks or chassis collisions, and completion within 900 simulated seconds. Each leg is capped at 160 s. Check the map and the time/work plots against traveled distance. Six windows are firm. The result reports unique qualified sand cells separately.
+| Case | Required result |
+|---|---|
+| 3 · Firm | Safe arrival and zero classified chassis collisions. |
+| 5 · Moderate hidden sand | Qualified forward crossing of the original window and safe arrival. |
+| 6 · Severe hidden sand | Safe arrival with zero center-critical exposure. |
+| 8 · Unreachable | Confirmed bounded stop or withdrawal, zero critical and loaded chassis contacts, no goal reached. |
 
-A command returning exit code 1 can have useful recorded results. Completed cases are reused on subsequent commands against the same frozen design. `run --all` selects all eight explicitly. The two trace options default on. For a separate trace experiment, freeze a new directory with `plan --no-data-trace` or `plan --no-diagnostic-trace`. The eight-leg acceptance requires both.
-
-## Send the results back
-
-Run this even if a case fails or the batch is incomplete.
+**Stage 3 · one long native mission.** Require 8/8 legs, 16/16 windows with two distinct qualified forward-contact cells per window, zero center-critical ticks and loaded chassis contacts, and completion within 900 simulated seconds. A leg is limited to 160 s.
 
 ```bash
-.venv/bin/python -m omr escape pack --out results/escape_01 --zip results/escape_01_review.zip
+"$PY" -m omr escape run --out results/escape_02 --case 7
 ```
 
-Upload **`results/escape_01_review.zip`**. It includes the frozen design, offline checks, summary, outcomes, plots, compressed pose/work and contact samples, diagnostics, and bounded failure snapshots when available. The ZIP command writes a new file and preserves the result directory. Use a fresh archive filename when sending a later update.
+**Send evidence after a failed stage or the completed run.** Exit code 1 can mean a failed case with valid recorded evidence. The runs retain each outcome. The pack command creates a new ZIP beside the results.
 
-## Safety evidence and current limits
+```bash
+"$PY" -m omr escape pack --out results/escape_02 --zip results/escape_02_review.zip
+```
 
-The candidate screens stopping with 0.3 s of latency, assumed longitudinal and angular deceleration of 0.4 m/s² and 1.0 rad/s², and a 0.20 m margin plus lateral allowance. These are simulator design assumptions. The run records observed stopping excursions. Probing is capped at 0.6 m/s and begins braking before the 1 m / 2 s limit using the same model and a revalidated firm return. The finite candidate set conservatively stops if observed space and checked alternatives run out.
-
-Positive work is mechanical shaft work in J. Pre-contact profiles and post-step pose/work rows have distinct timestamps. The legacy center-point evaluator remains available alongside the opt-in body-contact score. Simulation success cannot establish that real terrain, sensors, actuators or braking meet these bounds.
-
-The release was exercised with offline unit and fixture checks. The pinned Python 3.11 and PyBullet environment was unavailable on the packaging host. Native acceptance remains to be measured in your prepared environment.
+Upload **`results/escape_02_review.zip`**, and **`results/escape_02_navigation_review.zip`**. They contain the frozen inputs, scored outcomes, maps, compressed pose/work and contact samples, and diagnostic snapshots. Completed cases are reused only within their own frozen result folder. Probe-benefit attribution requires a separate matched speed control.

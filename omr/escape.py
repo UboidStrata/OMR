@@ -2,7 +2,7 @@
 from __future__ import annotations
 
 import csv
-from collections import Counter
+from collections import Counter, deque
 from dataclasses import asdict, dataclass, field, replace
 import gzip
 import json
@@ -11,6 +11,7 @@ import math
 import numpy as np
 
 from .control import FootprintValidator, wrap
+from .feasibility import motion_samples
 from .profiling import eligibility, precontact_sample
 from .actionlog import to_jsonable
 
@@ -57,7 +58,56 @@ class Sweep:
         return self.reason == "clear"
 
 
-def observed_sweep(validator, poses, *, detail=False):
+class TraversedFootprint:
+    """Short-lived coverage of complete subcells inside measured body poses."""
+
+    divisions = 5
+    pose_allowance_m = .04
+    lifetime_s = 40.
+
+    def __init__(self, validator):
+        belief = validator.belief
+        step = belief.res/self.divisions
+        count = belief.N*self.divisions
+        self.axis = (np.arange(count)-(count-1)/2)*step
+        self.step = step
+        cfg = validator.cfg
+        self.length = cfg.get("footprint_length_m", 1.2)/2
+        self.width = cfg.get("footprint_width_m", .85)/2
+        self.last_inside = np.full((count, count), -np.inf)
+        self.poses = deque()
+
+    def _overlap(self, poses, x, y, length, width, sign):
+        dx, dy = x-poses[..., 0], y-poses[..., 1]
+        c, s = np.cos(poses[..., 2]), np.sin(poses[..., 2])
+        corner = self.step/2*(np.abs(c)+np.abs(s))
+        return ((abs(dx*c+dy*s) <= length+sign*corner) &
+                (abs(-dx*s+dy*c) <= width+sign*corner))
+
+    def record(self, pose, now):
+        self.poses.append((now, tuple(pose)))
+        while self.poses and self.poses[0][0] < now-self.lifetime_s:
+            self.poses.popleft()
+        x, y, _ = pose
+        radius = math.hypot(self.length, self.width)
+        ix = np.flatnonzero(abs(self.axis-x)<=radius)
+        iy = np.flatnonzero(abs(self.axis-y)<=radius)
+        xx, yy = np.meshgrid(ix, iy)
+        fits = self._overlap(np.asarray(pose), self.axis[xx], self.axis[yy],
+                             self.length-self.pose_allowance_m, self.width-self.pose_allowance_m, -1.)
+        self.last_inside[yy[fits], xx[fits]] = now
+
+    def supports(self, validator, poses, iy, ix, now):
+        offsets = np.arange(self.divisions)
+        xx, yy = np.meshgrid(offsets, offsets)
+        x = ix[:, None]*self.divisions+xx.ravel()
+        y = iy[:, None]*self.divisions+yy.ravel()
+        touched = self._overlap(poses[:, None, :], self.axis[x], self.axis[y],
+                                validator.half_length, validator.half_width, 1.)
+        return np.all(~touched | (self.last_inside[y, x]>=now-self.lifetime_s), axis=1)
+
+
+def observed_sweep(validator, poses, *, detail=False, traversal=None, now=0.):
     """Check occupied raster cells in chronological order, using only belief."""
     poses = np.asarray(poses, float).reshape(-1, 3)
     if not len(poses) or not np.isfinite(poses).all():
@@ -68,7 +118,13 @@ def observed_sweep(validator, poses, *, detail=False):
     initial[iy[0, occupied], ix[0, occupied]] = True
     blocked = validator.blocked[iy, ix]
     observed = validator.observed[iy, ix]
-    bad = inside & (outside | blocked | (~observed & ~initial[iy, ix]))
+    unknown = inside & ~outside & ~blocked & ~observed & ~initial[iy, ix]
+    if traversal is not None:
+        rows, cols = np.nonzero(unknown)
+        if len(rows):
+            supported = traversal.supports(validator, poses[rows], iy[rows, cols], ix[rows, cols], now)
+            unknown[rows[supported], cols[supported]] = False
+    bad = inside & (outside | blocked | unknown)
     first = np.argwhere(bad)
     inspected = ()
     if detail or len(first):
@@ -240,11 +296,14 @@ class Probe:
         self.end_reason = None
 
     @staticmethod
-    def reserve(recovery, pose, now):
+    def reserve(recovery, pose, now, screen=None):
         path = recovery.choose_backtrack(pose)
-        return None if path is None else recovery.return_slack(pose, path, now)
+        if path is None:
+            return None
+        slack = recovery.return_slack(pose, path, now)
+        return slack if slack is not None and (screen is None or screen(path)) else None
 
-    def apply(self, command, pose, prop, now, recovery, cfg, dt):
+    def apply(self, command, pose, prop, now, recovery, cfg, dt, *, screen_return=None):
         self.last = None
         if recovery.state != "driving":
             self.start = None
@@ -271,16 +330,21 @@ class Probe:
                     and prop["v"] > .12 and len(self.attempts) < 2
                     and all(math.dist(xy, x) >= 1. for x in self.attempts)):
                 return command
-            reserve = self.reserve(recovery, pose, now)
+            reserve = self.reserve(recovery, pose, now, screen_return)
             if reserve is None or reserve < 4.:
-                return command
+                self.last = "probe_denied_reserve"
+                return STOP
+            # A full control tick, reaction time and braking must fit at entry.
+            if self.speed_bound(PROBE_TIME, PROBE_DISTANCE, dt) <= abs(prop["v"])+.03:
+                self.last = "probe_denied_stopping_room"
+                return STOP
             self.start, self.previous, self.distance = now, xy, 0.
             self.start_slip = prop["slip_ema"]
             self.attempts.append(xy)
         else:
             self.distance += math.dist(xy, self.previous)
             self.previous = xy
-            reserve = self.reserve(recovery, pose, now)
+            reserve = self.reserve(recovery, pose, now, screen_return)
 
         if (not valid or reserve is None or reserve < 1.5 or prop["slip_ema"] >= .65
                 or prop["slip_ema"] > self.start_slip+.12
@@ -290,20 +354,26 @@ class Probe:
             self.last = "probe_braking"
             return STOP
 
-        speed = min(v, PROBE_SPEED)
         time_left = PROBE_TIME-(now-self.start)
         distance_left = PROBE_DISTANCE-self.distance
-        speed_bound = max(speed, abs(prop["v"]) + .03)
-        remaining = stopping_distance(speed_bound, margin=0.)
-        if (v <= 0 or abs(w) > .1 or remaining + speed_bound*dt >= distance_left
-                or dt + REACTION_S + speed_bound/BRAKE_MPS2 >= time_left):
+        cap = self.speed_bound(time_left, distance_left, dt)
+        if v <= 0 or abs(w) > .1 or cap <= abs(prop["v"])+.03 or cap < .15:
             # Brake first, then hand back only on stable forward evidence.
             self.braking = True
             self.end_reason = "probe_finished" if prop["slip_ema"] <= self.start_slip-.05 else "probe_yield"
             self.last = "probe_braking"
             return STOP
         self.last = "probe_forward"
+        speed = min(v, cap-.03)
         return speed, w*speed/v
+
+    @staticmethod
+    def speed_bound(time_left, distance_left, dt):
+        # One dispatch tick plus a full integration tick for rounding the tail.
+        delay = 2*dt+REACTION_S
+        # Positive root of u*delay + u**2/(2*a) = remaining distance.
+        distance_cap = math.sqrt((BRAKE_MPS2*delay)**2+2*BRAKE_MPS2*max(0., distance_left))
+        return min(PROBE_SPEED+.03, distance_cap-BRAKE_MPS2*delay, BRAKE_MPS2*(time_left-delay))
 
 
 @dataclass
@@ -318,6 +388,7 @@ class Departure:
     until: float = 0.
     fault: str | None = None
     progress_at: float | None = None
+    screened: list = field(default_factory=list)
 
     def reset_progress(self, pose):
         self.last_progress = tuple(pose)
@@ -354,7 +425,9 @@ class Departure:
         return [(0., .42*desired), (0., .24*desired), (.24, .30*desired),
                 (.24, -.30*desired), (.22, 0.), (0., -.24*desired)]
 
-    def choose(self, validator, pose, prop, command, now, dt, strategy, recovery, target, detail):
+    def choose(self, validator, pose, prop, command, now, dt, strategy, recovery, target, detail,
+               traversal=None, *, probe_only=False):
+        self.screened.clear()
         self.progress(pose, now)
         observed_v = float(prop.get("v", math.nan))
         observed_w = float(prop.get("yaw_rate", math.nan))
@@ -371,28 +444,42 @@ class Departure:
         # Evaluate the current measured stop and the requested stop independently.
         current = (0. if abs(observed_v) < SETTLED_V else observed_v + math.copysign(.03, observed_v),
                    0. if abs(observed_w) < SETTLED_W else observed_w + math.copysign(.04, observed_w))
+        retreating = recovery.state == "retreating"
         present = observed_sweep(validator, validator.rollout(pose, stop_controls(*current, dt), dt),
-                                 detail=detail)
+                                 detail=detail, traversal=traversal if retreating and current[0]<0 else None,
+                                 now=now)
         if not present.ok:
             self.active = None
             return self.wait(now, present, "brake_current_motion")
 
-        def check(move, duration=0.):
+        def check(move, duration=dt):
             if any(requested*measured < 0 for requested, measured in zip(move,current)):
                 return Sweep("direction_change_requires_braking",command=move,duration_s=duration)
             v, w = (max((requested, measured), key=abs) for requested, measured in zip(move,current))
             controls = stop_controls(v, w, dt)
             if duration:
                 controls = np.concatenate((np.tile(move, (math.ceil(duration/dt), 1)), controls))
-            screen = observed_sweep(validator, validator.rollout(pose, controls, dt), detail=detail)
-            return replace(screen,command=(v,w),duration_s=duration)
+            use_traversal = traversal if move[0]<0 else None
+            path = validator.rollout(pose, controls, dt)
+            screen = observed_sweep(validator, path, detail=detail, traversal=use_traversal, now=now)
+            self.screened.append(dict(command=move, reason=screen.reason, cell=screen.cell,
+                                      swept_pose=screen.pose, duration_s=duration, cells=screen.cells,
+                                      modeled_controls=controls.tolist()))
+            return replace(screen,command=move,duration_s=duration)
 
         if recovery.state in ("retreating", "replan", "failed"):
             self.active = None
-            trial = check(command)
-            if trial.ok and command != STOP:
-                return command, trial, "checked_native_recovery"
+            trial = rejected = check(command)
+            if command != STOP:
+                for scale in (1., .6, .35):
+                    move = command if scale==1. else tuple(component*scale for component in command)
+                    trial = rejected if scale==1. else check(move)
+                    if trial.ok:
+                        return move, trial, "checked_native_recovery" if scale==1. else "checked_recovery_cap"
+                trial = rejected
             return self.wait(now, trial, "recovery_brake")
+        if probe_only:
+            self.active = None
         if self.active is not None:
             latched = self.active
             if now < self.until:
@@ -409,6 +496,8 @@ class Departure:
                 if trial.ok:
                     return candidate, rejected or trial, "pass" if scale == 1. else "braking_speed_cap"
                 rejected = rejected or trial
+            if probe_only:
+                return self.wait(now, rejected, "probe_sweep_veto")
         else:
             error = self.aim(strategy, pose, target)
             if getattr(strategy, "controller_stop_reason", None) == "rotation_unverified_or_blocked":
@@ -439,14 +528,24 @@ class Departure:
                 rear_error = wrap(math.atan2(to[1]-pose[1],to[0]-pose[0])-pose[2]-math.pi)
                 if slack is not None and slack >= 1.5 and abs(rear_error) <= .65:
                     choices.append((-.22,float(np.clip(rear_error,-.25,.25))))
+            accepted = []
             for candidate in choices:
                 if candidate in self.attempts or (abs(error) < .45 and candidate[0] == 0.):
                     continue
-                self.attempts.add(candidate)
                 selected = check(candidate, .5)
                 if selected.ok:
-                    self.active, self.until = candidate, now+.5
-                    return candidate, trial, "checked_departure"
+                    v, w = candidate
+                    # Compare projected heading and advance along the next route
+                    # segment. Available visibility still comes from the sensor.
+                    score = abs(wrap(error-.5*w))/math.pi - .5*v*math.cos(error)/.65
+                    accepted.append((score, candidate))
+                else:
+                    self.attempts.add(candidate)
+            if accepted:
+                _, candidate = min(accepted)
+                self.attempts.add(candidate)
+                self.active, self.until = candidate, now+.5
+                return candidate, trial, "checked_departure"
         # Replan once for a particular query state; repeat only after progress or
         # a change to the cells or reason that actually affected that query.
         replan_key = ("replan", signature)
@@ -521,10 +620,11 @@ class EscapeMission:
     """Runner adapter. Evaluation fields never feed back into action selection."""
 
     def __init__(self, route, directory=None, *, supervise=True, data=True, diagnostics=True,
-                 probing=True):
+                 probing=True, graded_mobility=False):
         self.route = route
         self.directory = directory
         self.supervise = supervise
+        self.graded_mobility = supervise and graded_mobility
         self.write_data = data
         self.write_diagnostics = diagnostics
         self.probe = Probe() if supervise and probing else None
@@ -532,12 +632,16 @@ class EscapeMission:
         self.trace = []
         self.diagnostics = []
         self.first_veto = None
+        self.phase_vetoes = {}
         self.transitions = []
         self.last_query = {}
         self.staging_trials = set()
         self.motion_counts = Counter()
         self.stable_s = 0.
         self.braking = BrakeEvidence()
+        self.traversal = None
+        self.terminal_reason = None
+        self.stop_deadline = None
 
     def begin(self, sim, pose, strategy):
         strategy.goal = np.array(self.route.target)
@@ -554,23 +658,62 @@ class EscapeMission:
     def filter(self, belief, pose, prop, sim_time, dt, strategy, recovery, command):
         if not self.supervise:
             return command
-        if self.probe is not None:
-            command = self.probe.apply(command, pose, prop, sim_time, recovery, strategy.cfg, dt)
-            if self.probe.last == "probe_yield" and recovery.state == "driving":
-                # Use the existing physical return state machine and final screen.
-                command = recovery.start(sim_time, pose)
-            elif self.probe.last == "probe_envelope_exceeded":
-                self.departure.fault = self.probe.last
-                return STOP
-            elif self.probe.last in ("probe_braking", "probe_finished"):
-                self.last_query = dict(reason=self.probe.last, final=STOP)
-                return STOP
+        stop_time = self.stop_time(prop, dt)
+        if self.terminal_reason is None:
+            failure = strategy.navigation_failure
+            if recovery.state == "failed":
+                failure = "recovery_failed"
+            elif sim_time+stop_time >= recovery.mission_horizon:
+                failure = "timeout"
+            elif sim_time+stop_time >= self.route.start_metrics[0]+self.route.leg_limit:
+                failure = "leg_timeout"
+            if failure:
+                self.latch_stop(failure, sim_time, stop_time)
+        if self.terminal_reason is not None:
+            self.last_query = dict(reason="terminal_braking", cause=self.terminal_reason, final=STOP)
+            return STOP
         lateral_speed = abs(prop.get("v_lat", 0.))+.03
         lateral_room = stopping_distance(lateral_speed,margin=0.) if math.isfinite(lateral_speed) else .12
-        cfg = dict(strategy.cfg, footprint_margin_m=MARGIN_M + max(.12,lateral_room))
+        cfg = dict(strategy.cfg, footprint_margin_m=MARGIN_M + max(.12,lateral_room),
+                   geometry_contract=True)
         validator = FootprintValidator(belief, cfg, include_exclusion=False)
+        if self.traversal is None:
+            self.traversal = TraversedFootprint(validator)
+        level = max(abs(prop.get("pitch", math.inf)), abs(prop.get("roll", math.inf))) <= math.radians(12.)
+        if recovery.state == "driving" and level and np.isfinite(pose).all():
+            self.traversal.record(pose, sim_time)
+
+        def screen_return(path):
+            return self.checked_return(validator, pose, path, sim_time)
+
+        if self.probe is not None:
+            command = self.probe.apply(command, pose, prop, sim_time, recovery, strategy.cfg, dt,
+                                       screen_return=screen_return)
+            if self.probe.last == "probe_envelope_exceeded":
+                self.departure.fault = self.probe.last
+                self.last_query = dict(reason=self.probe.last, final=STOP)
+                return STOP
+            if self.probe.last in ("probe_yield", "probe_denied_reserve"):
+                slack = self.probe.reserve(recovery, pose, sim_time, screen_return)
+                if slack is not None and slack>=0.:
+                    command = recovery.start(sim_time, pose)
+                else:
+                    self.latch_stop("probe_return_unavailable", sim_time, stop_time)
+                    self.last_query = dict(reason=self.terminal_reason, probe=self.probe.last, final=STOP)
+                    return STOP
+            elif self.probe.last in ("probe_braking", "probe_finished", "probe_denied_stopping_room"):
+                self.last_query = dict(reason=self.probe.last, final=STOP)
+                return STOP
+        probe_forward = self.probe is not None and self.probe.last == "probe_forward"
         selected, trial, action = self.departure.choose(
-            validator, pose, prop, command, sim_time, dt, strategy, recovery, self.route.target, False)
+            validator, pose, prop, command, sim_time, dt, strategy, recovery, self.route.target,
+            False, self.traversal, probe_only=probe_forward)
+        if probe_forward:
+            if selected[0] > 0:
+                self.motion_counts["probe_forward_dispatched"] += 1
+            else:
+                self.probe.braking = True
+                self.probe.end_reason = "probe_yield"
         self.last_query = dict(action=action, reason=trial.reason, cell=trial.cell, swept_pose=trial.pose,
                                proposed=command, final=selected,
                                probe=None if self.probe is None else self.probe.last)
@@ -578,10 +721,40 @@ class EscapeMission:
         self.motion_counts["action:"+action] += 1
         if action == "checked_departure" and not trial.ok:
             self.motion_counts["alternative_after:"+trial.reason] += 1
-        if self.first_veto is None and not trial.ok:
-            self.first_veto = dict(time_s=sim_time, pose=pose, query=asdict(trial),
-                                   decision=self.last_query.copy(), proprio=dict(prop))
+        phase = (self.route.index+1, recovery.state, recovery.retreats_started, trial.reason)
+        if not trial.ok and self.write_diagnostics and phase not in self.phase_vetoes:
+            snapshot = dict(time_s=sim_time, pose=pose, query=asdict(trial),
+                            decision=self.last_query.copy(), proprio=dict(prop),
+                            alternatives=list(self.departure.screened), dt=dt,
+                            footprint=dict(half_length=validator.half_length, half_width=validator.half_width),
+                            traversed_poses=list(self.traversal.poses) if recovery.state=="retreating" else [])
+            self.phase_vetoes[phase] = snapshot
+            if self.first_veto is None:
+                self.first_veto = snapshot
         return selected
+
+    def checked_return(self, validator, pose, path, now):
+        """Recheck the driven reverse corridor with its headings and padding."""
+        start = tuple(pose)
+        segments = []
+        for end in path[1:]:
+            segment = motion_samples(start[:2], end, start[2], reverse=True)
+            segments.append(segment)
+            start = segment[-1]
+        return bool(segments) and observed_sweep(
+            validator, np.concatenate(segments), traversal=self.traversal, now=now).ok
+
+    @staticmethod
+    def stop_time(prop, dt):
+        speed = math.hypot(prop.get("v", 0.), prop.get("v_lat", 0.))
+        rate = abs(prop.get("yaw_rate", 0.))
+        if not math.isfinite(speed+rate):
+            return REACTION_S + 2./BRAKE_MPS2 + .5 + dt
+        return REACTION_S + max((speed+.03)/BRAKE_MPS2, (rate+.04)/ANGULAR_BRAKE_RPS2) + .5 + dt
+
+    def latch_stop(self, reason, now, duration):
+        self.terminal_reason = reason
+        self.stop_deadline = now+duration
 
     def stage_arrival(self, belief, pose, now, strategy, recovery):
         route = self.route
@@ -594,7 +767,7 @@ class EscapeMission:
         if key in self.staging_trials:
             return
         self.staging_trials.add(key)
-        from .feasibility import admissible, motion_samples
+        from .feasibility import admissible
         from .planner import plan_many
         endpoint = np.asarray(route.leg.target)
         nxt = route.legs[route.index+1]
@@ -649,19 +822,25 @@ class EscapeMission:
                 monitor=None if current is None else dict(current.last), retreat=recovery.snapshot(),
                 critical_causes=dict(zip(("soft","rock","slope"),critical)), hazard=bool(hazard),
                 body_contact_substeps=sim.body_contacts.active_ticks))
-        if fail or recovery.state == "failed" or strategy.navigation_failure:
-            return fail or strategy.navigation_failure or "recovery_failed"
+        failure = fail or strategy.navigation_failure or ("recovery_failed" if recovery.state == "failed" else None)
+        if failure and (not self.supervise or fail not in (None, "stuck")):
+            return failure
         if sim.body_contacts.active_ticks and self.supervise:
             return "body_collision"
         if self.braking.first_excess is not None and self.supervise:
             return "braking_envelope_exceeded"
-        if self.departure.fault:
-            return self.departure.fault
-        if sim.time-self.route.start_metrics[0] > self.route.leg_limit+1e-8:
-            return "leg_timeout"
+        failure = failure or self.departure.fault
+        if self.supervise and failure and self.terminal_reason is None:
+            self.latch_stop(failure, sim.time, self.stop_time(prop, sim.control_dt))
+        if self.terminal_reason is not None:
+            if self.stable_s >= .5-1e-7:
+                return self.terminal_reason
+            if sim.time >= self.stop_deadline-1e-7:
+                return "stop_unconfirmed:"+self.terminal_reason
+            return None
         # The geometric gate state can advance only when no physical retreat
         # has control and no active failure took precedence.
-        if recovery.state != "driving":
+        if self.supervise and recovery.state != "driving":
             return None
         metrics = (sim.time, dist, sim.work.positive_j, sim.hazard_time, sim.violations)
         transition = self.route.advance(pose, metrics)
@@ -671,6 +850,9 @@ class EscapeMission:
         self.transitions.append(dict(event=transition, t=sim.time, executing_leg=completed_leg,
                                      pose=pose, target=self.route.target))
         if transition in ("leg_timeout","gate_evidence_missing"):
+            if self.supervise:
+                self.latch_stop(transition, sim.time, self.stop_time(prop, sim.control_dt))
+                return None
             return transition
         if transition != "complete":
             self.departure.reset_progress(pose)
@@ -710,7 +892,10 @@ class EscapeMission:
             with gzip.open(self.directory/"diagnostics.jsonl.gz","wt",encoding="utf-8") as f:
                 for row in self.diagnostics:
                     f.write(json.dumps(to_jsonable(row), allow_nan=False)+"\n")
-            snapshot = dict(first_veto=self.first_veto, terminal=self.diagnostics[-1] if self.diagnostics else None)
+            snapshot = dict(first_veto=self.first_veto,
+                            phase_vetoes=[dict(leg=leg, phase=phase, retreat=retreat, **row)
+                                          for (leg, phase, retreat, _), row in self.phase_vetoes.items()],
+                            terminal=self.diagnostics[-1] if self.diagnostics else None)
             (self.directory/"departure_snapshots.json").write_text(json.dumps(to_jsonable(snapshot),indent=2)+"\n")
 
     def write_csv(self, name, rows):

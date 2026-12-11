@@ -18,9 +18,14 @@ def wrap(angle):
 
 
 class MobilityRecovery:
-    def __init__(self, belief, cfg=None):
+    def __init__(self, belief, cfg=None, *, escape_graded=False):
         self.belief = belief
         self.cfg = deepcopy(cfg or {})
+        self.escape_graded = escape_graded
+        if escape_graded:
+            # This supervisor uses a speed cap at caution and writes geometry-
+            # independent failed-passage evidence only on a committed retreat.
+            self.cfg.update(mobility_response="graded", mobility_retreat_slip=.65)
         self.enabled = self.cfg.get("mobility_guard", False)
         self.state = "driving"
         self.history = []
@@ -604,7 +609,8 @@ class MobilityRecovery:
             if self.warning_elapsed+1e-9>=self.value("mobility_warning_s",.3):
                 if not self.caution_active:
                     self.events.append((float(now),"mobility_caution"))
-                    self.avoidance(pose)
+                    if not self.escape_graded:
+                        self.avoidance(pose)
                 self.caution_active=True
                 severe=float(proprio["slip_ema"])>=self.value("mobility_retreat_slip",.75)
                 if self.cfg.get("mobility_severity_cue",False):

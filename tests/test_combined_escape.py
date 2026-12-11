@@ -13,12 +13,13 @@ from zipfile import ZipFile
 
 import numpy as np
 
-from omr.combined_escape import cases, manifest, offline_checks, package
+from omr.combined_escape import REPLAY, cases, manifest, navigation_control, offline_checks, package, result_gate
 from omr.control import FootprintValidator
 from omr.escape import (BRAKE_MPS2, REACTION_S, BodyContacts, BrakeEvidence, ContinuousRoute, Departure,
-                        EscapeMission, Gate, Leg, Probe, STOP, eight_legs, observed_sweep,
+                        EscapeMission, Gate, Leg, Probe, STOP, TraversedFootprint, eight_legs, observed_sweep,
                         stop_controls, stopping_distance)
 from omr.mapping import BeliefMap
+from omr.mobility import MobilityRecovery
 from omr.terrain import Terrain
 
 
@@ -92,11 +93,52 @@ class SweepTests(unittest.TestCase):
                              (1.,0.),1.1,.1,strategy,recovery,(2.,0.),False)
         self.assertEqual(result,(1.,0.))
 
+    def test_probe_veto_cannot_dispatch_a_latched_departure(self):
+        b, _ = known_grid()
+        b.n_obs.fill(0)
+        validator = FootprintValidator(b, dict(footprint_margin_m=0.))
+        strategy = SimpleNamespace()
+        recovery = SimpleNamespace(state="driving")
+        departure = Departure(active=(0., .24), until=2.)
+        command, query, action = departure.choose(validator, (0., 0., 0.), prop(v=0.),
+            (.5, 0.), 1., .1, strategy, recovery, (2., 0.), False, probe_only=True)
+        self.assertEqual((command, query.reason, action), (STOP, "unobserved", "probe_sweep_veto"))
+        self.assertIsNone(departure.active)
+
     def test_checked_escape_when_full_pivot_is_blocked(self):
         bank=list(cases())
         proof=offline_checks(bank)["4"]
         self.assertEqual(proof["pivot_rejection"]["reason"],"blocked")
         self.assertTrue(proof["arc_with_braking_clear"])
+
+    def test_verified_reverse_coverage_expires_and_never_masks_current_obstacle(self):
+        b, rocks = known_grid()
+        validator = FootprintValidator(b, dict(footprint_margin_m=.0))
+        poses = np.column_stack((np.linspace(.8, 0., 17), np.zeros((17, 2))))
+        cell = (20, 19)
+        b.n_obs[cell] = 0
+        validator.refresh()
+        history = TraversedFootprint(validator)
+        for x in np.linspace(-.5, 1., 31):
+            for y in (-.15, .15):
+                history.record((x, y, 0.), 1.)
+        self.assertEqual(observed_sweep(validator, poses).reason, "unobserved")
+        self.assertTrue(observed_sweep(validator, poses, traversal=history, now=2.).ok)
+        self.assertEqual(observed_sweep(validator, poses, traversal=history, now=42.).reason, "unobserved")
+        rocks[cell] = True
+        validator.refresh()
+        self.assertEqual(observed_sweep(validator, poses, traversal=history, now=2.).reason, "blocked")
+
+    def test_partial_cell_does_not_certify_wider_reverse_tail(self):
+        b, _ = known_grid()
+        validator = FootprintValidator(b, dict(footprint_margin_m=.20))
+        poses = np.column_stack((np.linspace(.8, 0., 17), np.zeros((17, 2))))
+        b.n_obs[22,18] = 0
+        validator.refresh()
+        history = TraversedFootprint(validator)
+        for x in np.linspace(-.5, 1., 31):
+            history.record((x, 0., 0.), 1.)
+        self.assertEqual(observed_sweep(validator, poses, traversal=history, now=2.).reason, "unobserved")
 
 
 class RouteTests(unittest.TestCase):
@@ -149,9 +191,15 @@ class ProbeTests(unittest.TestCase):
 
     def test_admission_and_margin_check_precede_any_capped_command(self):
         probe=Probe()
-        self.assertEqual(probe.apply((1.,0),(0,0,0),prop(),0.,self.recovery(2.),{},.1),(1.,0))
+        self.assertEqual(probe.apply((1.,0),(0,0,0),prop(),0.,self.recovery(2.),{},.1),STOP)
+        self.assertEqual(probe.last,"probe_denied_reserve")
         self.assertFalse(probe.attempts)
-        self.assertEqual(probe.apply((1.,0),(0,0,0),prop(),0.,self.recovery(5.),{},.1),(.6,0))
+        self.assertEqual(probe.apply((1.,0),(0,0,0),prop(v=.9),0.,self.recovery(5.),{},.1),STOP)
+        self.assertEqual(probe.last,"probe_denied_stopping_room")
+        self.assertFalse(probe.attempts)
+        move = probe.apply((1.,0),(0,0,0),prop(),0.,self.recovery(5.),{},.1)
+        self.assertAlmostEqual(move[0], .57)
+        self.assertAlmostEqual(move[1], 0.)
         self.assertEqual(probe.apply((1.,0),(.12,0,0),prop(slip_ema=.55),.2,self.recovery(5.),{},.1),STOP)
         self.assertEqual(probe.last,"probe_braking")
         self.assertEqual(probe.apply((1.,0),(.22,0,0),prop(v=0.,v_wheel=.02),.4,self.recovery(5.),{},.1),STOP)
@@ -167,8 +215,65 @@ class ProbeTests(unittest.TestCase):
         self.assertEqual(probe.last,"probe_finished")
         self.assertIsNone(probe.start)
 
+    def test_modeled_time_reserve_cannot_override_missing_return_geometry(self):
+        probe = Probe()
+        recovery = self.recovery(5.)
+        denied = probe.apply((1., 0.), (0., 0., 0.), prop(), 0., recovery, {}, .1,
+                             screen_return=lambda path: False)
+        self.assertEqual(denied, STOP)
+        self.assertEqual(probe.last, "probe_denied_reserve")
+        self.assertFalse(probe.attempts)
+        probe.apply((1., 0.), (0., 0., 0.), prop(), .1, recovery, {}, .1,
+                    screen_return=lambda path: True)
+        denied = probe.apply((1., 0.), (.05, 0., 0.), prop(), .2, recovery, {}, .1,
+                             screen_return=lambda path: False)
+        self.assertEqual(denied, STOP)
+        self.assertEqual(probe.last, "probe_braking")
+
+
+class GradedRecoveryTests(unittest.TestCase):
+    def test_caution_caps_speed_and_only_severe_warning_requests_retreat(self):
+        cfg = dict(mobility_guard=True, mobility_avoidance_mode="core_plus_soft",
+                   mobility_warning_s=.2, mobility_forward_settle_s=.2)
+        belief = BeliefMap(41, .5, cfg=cfg)
+        recovery = MobilityRecovery(belief, cfg, escape_graded=True)
+        pose = (0., 0., 0.)
+        command = (.8, .08)
+        with patch.object(recovery, "start", return_value=(-.4, 0.)) as retreat:
+            for now in (1., 1.1, 1.2, 1.3):
+                self.assertIsNone(recovery.update(now, pose, prop(v=.4, slip_ema=.45), command))
+            retreat.assert_not_called()
+            self.assertFalse(belief.mobility_exclusion.any())
+            self.assertAlmostEqual(recovery.limit_command(*command)[0], .6)
+            self.assertEqual(recovery.update(1.4, pose, prop(v=.2, slip_ema=.7), command), (-.4, 0.))
+            retreat.assert_called_once_with(1.4, pose)
+
 
 class EvidenceTests(unittest.TestCase):
+    def test_budget_exhaustion_while_moving_requires_observed_settling(self):
+        mission = EscapeMission(ContinuousRoute((Leg((5., 0.), 1),)), data=False, diagnostics=False)
+        strategy = SimpleNamespace(navigation_failure=None, monitor=None)
+        recovery = SimpleNamespace(state="failed")
+        sim = SimpleNamespace(time=0., control_dt=.1, body_contacts=BodyContacts([0, 1, 2, 3]))
+        for tick in range(1, 7):
+            sim.time = .1*tick
+            pre = (0., 0., 0.) if tick==1 else (.0457, 0., 0.)
+            pose = (.0457, 0., 0.)
+            outcome = mission.post_step(sim, pose, pre, prop(v=.774 if tick==1 else 0.), STOP, STOP,
+                                        .0457, tick, False, (False,False,False), strategy, recovery,
+                                        None, False)
+            self.assertEqual(outcome, "recovery_failed" if tick==6 else None)
+        self.assertAlmostEqual(mission.stable_s, .5)
+
+    def test_historical_gate_matches_live_and_serialized_events(self):
+        outcome = json.loads((REPLAY/"scout_03_outcome.json").read_text())
+        outcome["combined_escape"] = {}
+        self.assertEqual(result_gate(outcome, 1), "historical_reproduced")
+        outcome["events"] = [tuple(event) for event in outcome["events"]]
+        self.assertEqual(result_gate(outcome, 1), "historical_reproduced")
+        outcome["events"][-1] = (outcome["events"][-1][0], "different_stop_reason")
+        self.assertEqual(result_gate(outcome, 1), "historical_divergence")
+
     def test_braking_evidence_records_bound_exceedance(self):
         brake=BrakeEvidence()
         brake.add((0.,0.,0.),(1.3,0.,0.),prop(v=.4),STOP,.1,.1)
@@ -191,6 +296,11 @@ class EvidenceTests(unittest.TestCase):
         self.assertNotEqual(data["id"],manifest(bank,False,True)["id"])
         for key in ("world_id","physical_sha256","cfg","sensor_seed","start","goal"):
             self.assertEqual(data["specs"][0][key],data["specs"][1][key])
+        compare = manifest([navigation_control(bank[6])], True, True)["specs"][0]
+        for key in ("world_id","physical_sha256","sensor_seed","start","goal"):
+            self.assertEqual(compare[key], data["specs"][6][key])
+        self.assertEqual(len(compare["legs"]),1)
+        self.assertFalse(compare["supervise"])
         self.assertEqual(len(data["specs"][6]["legs"]),8)
         with tempfile.TemporaryDirectory() as d:
             root=Path(d); run=root/"run"; run.mkdir()

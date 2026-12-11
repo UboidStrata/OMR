@@ -102,7 +102,8 @@ def _episode_steps(sim, terrain, strategy, cfg, max_time, frame_cb, frame_every,
     strat = st.make(strategy, belief, terrain.goal, cfg)
     strat.control_dt = sim.control_dt
     strat.diagnostics = diagnostics
-    recovery = MobilityRecovery(belief, strat.cfg)
+    recovery = MobilityRecovery(belief, strat.cfg,
+                                escape_graded=escape is not None and escape.graded_mobility)
     recovery.mission_horizon = max_time
     forecast_mode = cfg.get("mobility_forecast", "off")
     forecast = forecast_validator = None
@@ -146,6 +147,9 @@ def _episode_steps(sim, terrain, strategy, cfg, max_time, frame_cb, frame_every,
         belief.update_semantic(*sim.semantic_obs(pts, origin),origin=origin,time_s=sim.time)
     else:
         belief.update_semantic(*sim.semantic_obs(pts, origin))
+    if escape is not None and escape.supervise:
+        close_points, close_origin = sim.nearfield_lidar()
+        belief.update_lidar(close_points, close_origin)
     pose = sim.state()
     if hasattr(strat, "prefill"):
         strat.prefill(terrain)
@@ -204,6 +208,9 @@ def _episode_steps(sim, terrain, strategy, cfg, max_time, frame_cb, frame_every,
                 belief.update_semantic(*sim.semantic_obs(pts, origin),origin=origin,time_s=sim.time)
             else:
                 belief.update_semantic(*sim.semantic_obs(pts, origin))
+            if k > 0 and escape is not None and escape.supervise:
+                close_points, close_origin = sim.nearfield_lidar()
+                belief.update_lidar(close_points, close_origin)
             map_updated = True
         if action_log is not None:
             action_log.event("scan","perception",lvl="T",fresh=map_updated)
@@ -254,7 +261,8 @@ def _episode_steps(sim, terrain, strategy, cfg, max_time, frame_cb, frame_every,
         with belief.read_cycle(fast_reads):
             if escape is not None and map_updated:
                 escape.stage_arrival(belief, pose, sim.time, strat, recovery)
-            recovery_command = recovery.update(sim.time, pose, prop, previous_command)
+            stopping = escape is not None and escape.terminal_reason is not None
+            recovery_command = (0., 0.) if stopping else recovery.update(sim.time, pose, prop, previous_command)
             if cfg.get("mobility_reverse_checkpoint", False):
                 recovery_command = recovery.reverse_checkpoint(sim.time, pose, previous_command,
                                                                recovery_command, strat)
@@ -270,7 +278,7 @@ def _episode_steps(sim, terrain, strategy, cfg, max_time, frame_cb, frame_every,
             else:
                 if m_before is not None:
                     m_before.begin_tick()
-                if recovery.state == "replan":
+                if recovery.state == "replan" and not stopping:
                     recovery.resume(sim.time, pose, strat)
                 v, w = recovery_command
                 idx = strat.tracker.idx
@@ -478,7 +486,8 @@ def _episode_steps(sim, terrain, strategy, cfg, max_time, frame_cb, frame_every,
             print(f"t={sim.time:5.1f} xy=({xy[0]:6.1f},{xy[1]:6.1f}) v={prop['v']:.2f} slip={prop['slip_ema']:.2f} "
                   f"soft={soft_gt:.2f} S=({last['S_map']:.1f},{last['S_slip']:.1f},{last['S_att']:.1f}) ev={event}")
     if not result["success"] and result["failure"] is None:
-        result["failure"] = "timeout"
+        terminal = None if escape is None else escape.terminal_reason
+        result["failure"] = "timeout" if terminal is None else "stop_unconfirmed:"+terminal
     result.update(time=sim.time, distance=dist, n_replans=strat.n_replans, n_reverts=strat.n_reverts, n_recoveries=n_recoveries,
                   n_alarms=strat.n_alarms, hazard_time=sim.hazard_time, violations=sim.violations,
                   max_roll=sim.max_roll, wall=time.perf_counter() - t0_wall, events=list(strat.events),

@@ -83,9 +83,23 @@ def cases():
         legs = (Leg(world.goal,direction,(Gate(6.,-5.,1.,2.),) if index==5 else ()),)
         if index==7:
             legs = eight_legs(world.start[:2],world.goal)
+        resolved = saved["cfg"] if index<=2 else cfg
+        graded_mobility = index in (5,6,7,8)
+        if graded_mobility:
+            resolved = dict(resolved, failed_attempt_memory=True, progress_qualification=True)
         yield dict(index=index,name=name,terrain=world,sensor_seed=seed,legs=legs,
-                   cfg=saved["cfg"] if index<=2 else cfg,horizon_s=900. if index==7 else 160.,
-                   contact_memory=index<=2,supervise=index!=1,probing=index in (5,6,7))
+                   cfg=resolved,horizon_s=900. if index==7 else 160.,
+                   contact_memory=index<=2,supervise=index!=1,probing=index in (5,6,7),
+                   graded_mobility=graded_mobility)
+
+
+def navigation_control(case):
+    """Same world and start/goal, using ordinary OMR and one arrival."""
+    terrain = case["terrain"]
+    direction = 1 if terrain.goal[0]>terrain.start[0] else -1
+    return dict(case, index=9, name="navigation_only", legs=(Leg(terrain.goal,direction),),
+                cfg=load(ROOT/"configs/experiments/profiling_reference.json"), horizon_s=160.,
+                supervise=False, probing=False, graded_mobility=False, paired_case=case["index"])
 
 
 def offline_checks(bank):
@@ -170,12 +184,14 @@ def manifest(bank, trace_data, diagnostics):
                       "legs":[asdict(leg) for leg in q["legs"]],
                       "start":terrain.start,"goal":terrain.goal,"world_id":world_identity(terrain),
                       "physical_sha256":physical_identity(terrain),"terrain_seed":terrain.seed})
-    data = dict(schema="combined-escape-v1", specs=specs, data_trace=trace_data,
+    data = dict(schema="combined-escape-v2", specs=specs, data_trace=trace_data,
                 diagnostic_trace=diagnostics, rules=dict(
                     control_hz=10, camera_semantics="hidden", hypothesis="observed checked departure and continuous profiling",
                     braking_mps2=BRAKE_MPS2, angular_braking_rps2=ANGULAR_BRAKE_RPS2, latency_s=REACTION_S,
                     stopping_margin_m=MARGIN_M, probe_speed_mps=PROBE_SPEED,probe_distance_m=PROBE_DISTANCE,
-                    probe_time_s=PROBE_TIME, leg_limit_s=160., total_limit_s=900.))
+                    probe_time_s=PROBE_TIME, leg_limit_s=160., total_limit_s=900.,
+                    supervised_geometry="additional_steep_panorama_geometry_rays",
+                    reverse_geometry="recent_fully_covered_subcells", terminal_settle_s=.5))
     return data | {"id":digest(data)[:16]}
 
 
@@ -184,7 +200,10 @@ def result_gate(result, case):
     if case==1:
         old = read_json(REPLAY/"scout_03_outcome.json")
         same = all(result.get(k)==old.get(k) for k in
-                   ("failure","controller_stop_reason","controller_replan_attempts","violations","events"))
+                   ("failure","controller_stop_reason","controller_replan_attempts","violations"))
+        # Live strategy events are tuples. Archived JSON loads them as lists.
+        events = result.get("events")
+        same &= events is not None and [list(event) for event in events] == old["events"]
         same &= abs(result["time"]-old["time"])<1e-8 and abs(result["distance"]-old["distance"])<1e-5
         return "historical_reproduced" if same else "historical_divergence"
     if mission["body_contacts"]["initial_contact"]:
@@ -264,7 +283,7 @@ def run_case(case, folder, plan):
     world = case["terrain"]
     episode = EscapeMission(ContinuousRoute(case["legs"]), folder, supervise=case["supervise"],
                             data=plan["data_trace"],diagnostics=plan["diagnostic_trace"],
-                            probing=case["probing"])
+                            probing=case["probing"],graded_mobility=case["graded_mobility"])
     started = time.monotonic()
     def progress(progress):
         rtf = progress.get("real_time_factor",0.)
@@ -304,13 +323,13 @@ def package(directory, zip_path):
     print(zip_path)
 
 
-def run_selected(directory, options, bank, selected):
+def run_selected(directory, options, bank, selected, *, stop_on_failure=False):
     with (directory/".run.lock").open("a") as lock:
         fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
-        return run_batch(directory,options,bank,selected)
+        return run_batch(directory,options,bank,selected,stop_on_failure=stop_on_failure)
 
 
-def run_batch(directory, options, bank, selected):
+def run_batch(directory, options, bank, selected, *, stop_on_failure=False):
     failures = []
     for i in selected:
         q = bank[i-1]
@@ -338,6 +357,8 @@ def run_batch(directory, options, bank, selected):
         if status not in ("historical_reproduced","pass","bounded_safe_response"):
             failures.append(i)
         score_all(directory)
+        if failures and stop_on_failure:
+            break
     return int(bool(failures))
 
 
@@ -351,12 +372,16 @@ def main(argv=None):
     p.add_argument("--no-diagnostic-trace",action="store_true")
     p = sub.add_parser("run",help="Run and resume explicitly selected frozen cases.")
     p.add_argument("--out",required=True,type=Path)
+    p.add_argument("--stop-on-failure",action="store_true",help="Stop scheduling after the first unqualified case.")
     selection = p.add_mutually_exclusive_group(required=True)
     selection.add_argument("--case",type=int,choices=range(1,9),action="append")
     selection.add_argument("--all",action="store_true")
     p = sub.add_parser("pack",help="ZIP the frozen design and available evidence for review.")
     p.add_argument("--out",required=True,type=Path)
     p.add_argument("--zip",dest="zip_path",required=True,type=Path)
+    p = sub.add_parser("compare",help="Run ordinary point-to-point OMR on a matched world.")
+    p.add_argument("--out",required=True,type=Path)
+    p.add_argument("--case",type=int,choices=(5,6,7),required=True)
     args = parser.parse_args(argv)
     if args.command=="pack":
         package(args.out,args.zip_path)
@@ -373,6 +398,18 @@ def main(argv=None):
         write_json(args.out/"offline_checks.json",checks)
         print(f"Frozen {design['id']} in {args.out}. Eight selectable cases, zero native missions started.")
         return 0
+    if args.command=="compare":
+        from .profile_study import native_ready
+        native_ready()
+        control = navigation_control(bank[args.case-1])
+        design = manifest([control],True,True)
+        args.out.mkdir(parents=True,exist_ok=False)
+        write_json(args.out/"design.json",design)
+        with (args.out/".run.lock").open("a") as lock:
+            fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
+            status = run_case(control,args.out/"09_navigation_only",design)
+        print(f"Navigation-only control paired with case {args.case:02d}: {status}")
+        return int(status!="pass")
 
     saved = read_json(args.out/"design.json")
     if digest(saved)!=digest(manifest(bank,saved["data_trace"],saved["diagnostic_trace"])):
@@ -380,7 +417,7 @@ def main(argv=None):
     from .profile_study import native_ready
     native_ready()
     selected = range(1,9) if args.all else sorted(set(args.case))
-    return run_selected(args.out,saved,bank,selected)
+    return run_selected(args.out,saved,bank,selected,stop_on_failure=args.stop_on_failure)
 
 
 if __name__=="__main__":

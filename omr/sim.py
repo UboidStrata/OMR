@@ -256,6 +256,24 @@ class OffroadSim:
             pts = origin[None, :] + dirs[ok] * rng_noisy[:, None]
             return pts, origin
 
+    def nearfield_lidar(self):
+        """Supplementary short-range geometry rays from the simulated mast."""
+        if not hasattr(self, "nearfield_dirs"):
+            elevation, azimuth = np.meshgrid(np.radians(np.arange(-78., -17., 4.)),
+                                            np.radians(np.arange(0., 360., 5.)))
+            self.nearfield_dirs = np.column_stack((
+                (np.cos(elevation)*np.cos(azimuth)).ravel(),
+                (np.cos(elevation)*np.sin(azimuth)).ravel(), np.sin(elevation).ravel()))
+        pos, _, orn = self.pose()
+        rotation = np.array(p.getMatrixFromQuaternion(orn)).reshape(3, 3)
+        origin = pos + rotation @ self.sensor_offset
+        ends = origin + 4.*(self.nearfield_dirs @ rotation.T)
+        hits = p.rayTestBatch(np.broadcast_to(origin, ends.shape).tolist(), ends.tolist())
+        # A self hit or a miss does not supply ground evidence. This separate
+        # geometry channel does not consume the seed-driven perception RNG.
+        points = np.asarray([hit[3] for hit in hits if hit[0] == self.terrain_id], float)
+        return points.reshape(-1, 3), origin
+
     @timed("sensor.semantic")
     def semantic_obs(self, pts, origin):
         yaw = self.state()[2]
