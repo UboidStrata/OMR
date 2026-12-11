@@ -56,4 +56,3 @@ A finite plan uses the same scout passes before comparing delivery with and with
 - `report` generates standalone HTML from saved outcomes. `observe` provides the AVLite integration and `video` reproduces an exact case.
 - `configure` and `checkpoint` expose parameter search and qualification stages. Use `--help` before scheduling a bank.
 - Learning uses its own environment under `learning/`. Install its CPU or CUDA dependencies using that directory's `pyproject.toml` and lock before running `learn` and `evaluate-learning` from the repository root.
-- Archive-only audits identify their required inputs in [Reproducibility](REPRODUCIBILITY.md).
