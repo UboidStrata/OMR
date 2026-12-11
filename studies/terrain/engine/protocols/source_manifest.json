@@ -1,0 +1,14 @@
+{
+  "base_zip_sha256": "4895ca33c15026453c205f3f87a39872fcb9ce0667d65a07a30e199db6a1d34b",
+  "update_files_sha256": {
+    "paper/rss2027/main.tex": "25e70826aeb621d04c8e33fdec443d6d1f376c887529fe1162301945982af9b0",
+    "paper/rss2027/review.tex": "3642d182b033c15403a9114dea8ea845e3c5c01c994fb974026b28a8467dcb83",
+    "paper/rss2027/references.tex": "3fb8ea31e1a2018d38b5b3b55308607183d950fb5e040e33e6b724ad75ed45ee",
+    "paper/rss2027/memory_profiles.png": "b3f8cb3ae0905e337a5f8cbdb26e164e6672474c3158e7148cd249e2dee51ece",
+    "paper/rss2027/late_slip_preflight.png": "67bd1ba3fc2f499eb19666afda03ad6d142f01dc83deb88767ec0ed1f904d266",
+    "docs/DIRECTED_RETURN_REVIEW.md": "0b9273203a927b2f660ad391a4c72d1df374d0c1f7d78316d96c02273a8f1a5e",
+    "docs/PRESENTATION_CHANGES.md": "5cef0635f32cb84333017cecae8ea2194d82ee0375ec85bad5a27335f340a269",
+    "scripts/audit_frozen_map_layers.py": "328f98adcdeebe2cf73c528d34b3895dfb50e2d6b04447eb5b8fe14f8482f642"
+  },
+  "native_missions": 0
+}

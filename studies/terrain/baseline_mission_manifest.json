@@ -1,0 +1,1690 @@
+{
+  "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+  "mission_seed": 1899916473,
+  "mode": "crossing",
+  "profiles": "combined",
+  "camera": true,
+  "playback": 2.0,
+  "cases": [
+    {
+      "recipe": "frozen_sand_bank",
+      "family": "L1_01",
+      "label": "L1_01",
+      "map_id": "L1_01",
+      "level": 1,
+      "endpoint_rule": "crossing",
+      "seed": 2026121100,
+      "sensor_seed": 2636642000,
+      "start": [
+        -23.773929339204773,
+        -24.506512809017018,
+        1.0237755716581485
+      ],
+      "goal": [
+        20.03284443133331,
+        1.4308707727842034
+      ],
+      "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+      "map_sha": "be2553ab3baea790a6bacd0be60be4c052c745fbf36f260735036cef7088af93",
+      "physical_sha256": "c5349428ff3ac37a3a910fb74d282e5727694a7244298c881b816ca54d765454",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "straight_m": 50.90954031664984,
+      "direct_max_soft": 0.46952757239341736,
+      "direct_intersects": true,
+      "direct_critical": false,
+      "id": "6021b190b3f6ee7c40c3"
+    },
+    {
+      "recipe": "frozen_sand_bank",
+      "family": "L1_02",
+      "label": "L1_02",
+      "map_id": "L1_02",
+      "level": 1,
+      "endpoint_rule": "crossing",
+      "seed": 2026121101,
+      "sensor_seed": 31578269,
+      "start": [
+        -27.68060375949291,
+        25.302911896395088,
+        0.09378631844882429
+      ],
+      "goal": [
+        25.116500358642256,
+        1.7577815729295807
+      ],
+      "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+      "map_sha": "0cc3dfbae41cbd0948ad245c15b96cc22cc90ffa3512f2cb7b8532fafc7a659f",
+      "physical_sha256": "8f37b0d8a8cc4d8aaa0add7f5b01d78d74bc011d73e3dfbb5cea6a7d557e48c8",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "straight_m": 57.80923252569766,
+      "direct_max_soft": 0.36222410202026367,
+      "direct_intersects": true,
+      "direct_critical": false,
+      "id": "1e8c9fcb0dac9953df09"
+    },
+    {
+      "recipe": "frozen_sand_bank",
+      "family": "L1_03",
+      "label": "L1_03",
+      "map_id": "L1_03",
+      "level": 1,
+      "endpoint_rule": "crossing",
+      "seed": 2026121102,
+      "sensor_seed": 286942476,
+      "start": [
+        -31.10565504724395,
+        29.99625255529851,
+        -0.5064595643809595
+      ],
+      "goal": [
+        5.641472636650381,
+        -27.944720388471072
+      ],
+      "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+      "map_sha": "0366d1d09d0cf38daae904bc3247d7f550a6bea0342576e8a27f5d68d496540e",
+      "physical_sha256": "a9aea6826a6169b524834a8d2931f6987eae9b642e288d91c3fac88f89ae2cc2",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "straight_m": 68.61127996683251,
+      "direct_max_soft": 0.41769173741340637,
+      "direct_intersects": true,
+      "direct_critical": false,
+      "id": "e26c132a2d4bdc3b0d41"
+    },
+    {
+      "recipe": "frozen_sand_bank",
+      "family": "L1_04",
+      "label": "L1_04",
+      "map_id": "L1_04",
+      "level": 1,
+      "endpoint_rule": "crossing",
+      "seed": 2026121103,
+      "sensor_seed": 960417858,
+      "start": [
+        -28.724304571997777,
+        25.427553074577688,
+        0.012336320101997367
+      ],
+      "goal": [
+        28.66235165952456,
+        16.399682040790474
+      ],
+      "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+      "map_sha": "a1fafc2c7f57d4b8a618f2c59391fb4a9d4a6078aa40cf83f25e0d980b007bed",
+      "physical_sha256": "2e7a383857330a4717d9c79b1150824d1ef7eaeb0b178570195cc0b7ac9a8d58",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "straight_m": 58.09243297399082,
+      "direct_max_soft": 0.3250636160373688,
+      "direct_intersects": true,
+      "direct_critical": false,
+      "id": "bbd4afb2216126bfba5d"
+    },
+    {
+      "recipe": "frozen_sand_bank",
+      "family": "L1_05",
+      "label": "L1_05",
+      "map_id": "L1_05",
+      "level": 1,
+      "endpoint_rule": "crossing",
+      "seed": 2026121104,
+      "sensor_seed": 3483449542,
+      "start": [
+        -25.505692347113577,
+        21.066956114062485,
+        0.10239342322788025
+      ],
+      "goal": [
+        31.149354848227688,
+        -1.2708849745564237
+      ],
+      "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+      "map_sha": "67baa46b7ae1d337b3183e0008226272e2d4a60c818551da6d80c0812504a7a6",
+      "physical_sha256": "ea871884012105c8b1e746fb3b9d7aab87d32ae395369daf4a47e64ab32a1c26",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "straight_m": 60.89970046894104,
+      "direct_max_soft": 0.40701255202293396,
+      "direct_intersects": true,
+      "direct_critical": false,
+      "id": "2c47c6ef3057e20470b9"
+    },
+    {
+      "recipe": "frozen_sand_bank",
+      "family": "L1_06",
+      "label": "L1_06",
+      "map_id": "L1_06",
+      "level": 1,
+      "endpoint_rule": "crossing",
+      "seed": 2026121105,
+      "sensor_seed": 1608895752,
+      "start": [
+        -25.122453110814618,
+        -9.420905931841919,
+        0.3027268735909659
+      ],
+      "goal": [
+        31.567249675636162,
+        17.267502831381734
+      ],
+      "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+      "map_sha": "b820f64a06809e94ade5b15fec8e7cda9033d9ce2044be58b21115a2948851ab",
+      "physical_sha256": "e0150bd4b1badd9f97f46ba542b9d64bb2d3e7b42cf00dc4c511adc31e723852",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "straight_m": 62.65774943555696,
+      "direct_max_soft": 0.38446420431137085,
+      "direct_intersects": true,
+      "direct_critical": false,
+      "id": "1127d9efbddb3bcd53f9"
+    },
+    {
+      "recipe": "frozen_sand_bank",
+      "family": "L1_07",
+      "label": "L1_07",
+      "map_id": "L1_07",
+      "level": 1,
+      "endpoint_rule": "crossing",
+      "seed": 2026121106,
+      "sensor_seed": 2735441020,
+      "start": [
+        -25.178780994618315,
+        -2.2308999133349054,
+        0.3232052063163115
+      ],
+      "goal": [
+        27.945937627688757,
+        30.698332331661298
+      ],
+      "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+      "map_sha": "da12f32e3f337313cdb3b874c441f034e3a71dbfdc3a0c233f4e6cce0b403478",
+      "physical_sha256": "2f2259b4c768bd29dd4a388d88344e188fd8cf734a6ce96833fe0bfca78a9db5",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "straight_m": 62.502560467105646,
+      "direct_max_soft": 0.36752304434776306,
+      "direct_intersects": true,
+      "direct_critical": false,
+      "id": "89df55aadd43fc5b1944"
+    },
+    {
+      "recipe": "frozen_sand_bank",
+      "family": "L1_08",
+      "label": "L1_08",
+      "map_id": "L1_08",
+      "level": 1,
+      "endpoint_rule": "crossing",
+      "seed": 2026121107,
+      "sensor_seed": 659541302,
+      "start": [
+        -30.23935405065045,
+        9.495051099538166,
+        -0.2752450147030653
+      ],
+      "goal": [
+        29.147211274197502,
+        9.294029466484211
+      ],
+      "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+      "map_sha": "e6f80c85c03e067a9ea4c41fcdae5fbd54b6c81e897112ff4e17eb8a3d9098e1",
+      "physical_sha256": "49200ad3fb59fb3e6b10836ea8b40d3db01ea5de1b4c17dc658f9f874cf33c9a",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "straight_m": 59.38690554978756,
+      "direct_max_soft": 0.44418299198150635,
+      "direct_intersects": true,
+      "direct_critical": false,
+      "id": "4c205e7f5153abc11126"
+    },
+    {
+      "recipe": "frozen_sand_bank",
+      "family": "L1_09",
+      "label": "L1_09",
+      "map_id": "L1_09",
+      "level": 1,
+      "endpoint_rule": "crossing",
+      "seed": 2026121108,
+      "sensor_seed": 2528948050,
+      "start": [
+        -23.405017694560524,
+        11.991021391534709,
+        -0.28128333890280677
+      ],
+      "goal": [
+        18.56278446798117,
+        -27.947007172676816
+      ],
+      "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+      "map_sha": "dbd81c10db4a03d3a02c551416227377908fce64bcb4779db21e04c33322f8f0",
+      "physical_sha256": "0c59d2345b394712bcf28aa4fe24fe8c7aca69da2d7bc1b5cd3aae8ebc9afd8f",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "straight_m": 57.93394983901939,
+      "direct_max_soft": 0.36428821086883545,
+      "direct_intersects": true,
+      "direct_critical": false,
+      "id": "90c5f16f213acc4cd344"
+    },
+    {
+      "recipe": "frozen_sand_bank",
+      "family": "L1_10",
+      "label": "L1_10",
+      "map_id": "L1_10",
+      "level": 1,
+      "endpoint_rule": "crossing",
+      "seed": 2026121109,
+      "sensor_seed": 77698413,
+      "start": [
+        -31.66688274234627,
+        -11.383806885867958,
+        0.02769837085273391
+      ],
+      "goal": [
+        15.16934279114631,
+        12.580762681060193
+      ],
+      "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+      "map_sha": "d656082424e8abe4d319be05f1810d67beb87501e33b905fd56b9d1fce9263e6",
+      "physical_sha256": "4f22ce4dbb7896f9aec197eb6a503af371f40754349d1567f712531b011c6b5a",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "straight_m": 52.611145366284525,
+      "direct_max_soft": 0.4235197901725769,
+      "direct_intersects": true,
+      "direct_critical": false,
+      "id": "042c5d9e7e8ce1d41797"
+    },
+    {
+      "recipe": "frozen_sand_bank",
+      "family": "L1_11",
+      "label": "L1_11",
+      "map_id": "L1_11",
+      "level": 1,
+      "endpoint_rule": "crossing",
+      "seed": 2026121110,
+      "sensor_seed": 1696029702,
+      "start": [
+        -31.79367196247375,
+        29.00287978168938,
+        -0.8313864721182456
+      ],
+      "goal": [
+        29.43649536617373,
+        0.0066670392312033755
+      ],
+      "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+      "map_sha": "09d7994208980e68e8c46a3d0dc9f938fbb11fa471d7726fdb5749c192e6c770",
+      "physical_sha256": "69be0a0b92a38e1a0d13e3d02883fb665b015003508a66aeddf45051134004c3",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "straight_m": 67.74890216453743,
+      "direct_max_soft": 0.432449609041214,
+      "direct_intersects": true,
+      "direct_critical": false,
+      "id": "5003d47f864b27265618"
+    },
+    {
+      "recipe": "frozen_sand_bank",
+      "family": "L1_12",
+      "label": "L1_12",
+      "map_id": "L1_12",
+      "level": 1,
+      "endpoint_rule": "crossing",
+      "seed": 2026121111,
+      "sensor_seed": 3068186253,
+      "start": [
+        -24.232719272454503,
+        20.334243671087236,
+        -1.0111081983195862
+      ],
+      "goal": [
+        32.238763170305475,
+        -26.357882763498473
+      ],
+      "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+      "map_sha": "2dad850484e9de4c40793742d35685a47e1e2262fa691f2b58a2de3ed5e2ff92",
+      "physical_sha256": "042c7009edcbb98d6e49c755944f2ae52a9ea022c8240a0f1332837a158b384e",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "straight_m": 73.27470914487677,
+      "direct_max_soft": 0.45141324400901794,
+      "direct_intersects": true,
+      "direct_critical": false,
+      "id": "9cb6ebe593cd27b6e538"
+    },
+    {
+      "recipe": "frozen_sand_bank",
+      "family": "L2_01",
+      "label": "L2_01",
+      "map_id": "L2_01",
+      "level": 2,
+      "endpoint_rule": "crossing",
+      "seed": 2026121112,
+      "sensor_seed": 2853536941,
+      "start": [
+        -29.94750220177604,
+        -23.346205277038447,
+        0.8162023406480415
+      ],
+      "goal": [
+        32.408016030353885,
+        30.185656694621507
+      ],
+      "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+      "map_sha": "a961ca2a2ba36bfd701059ef808b2c495aa1a192cdc9694f206d4a591507fb6e",
+      "physical_sha256": "2da99361aa9efbf5faf822a0065e1a156d8ddd2106bd6dc0dcf65c3abf615898",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "straight_m": 82.18193779748893,
+      "direct_max_soft": 0.7212498784065247,
+      "direct_intersects": true,
+      "direct_critical": false,
+      "id": "55350f275d459ca1d3ac"
+    },
+    {
+      "recipe": "frozen_sand_bank",
+      "family": "L2_02",
+      "label": "L2_02",
+      "map_id": "L2_02",
+      "level": 2,
+      "endpoint_rule": "crossing",
+      "seed": 2026121113,
+      "sensor_seed": 439012685,
+      "start": [
+        -31.444251937467627,
+        24.44811059124889,
+        -0.5396061365629897
+      ],
+      "goal": [
+        30.13465529813611,
+        -22.41848871140713
+      ],
+      "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+      "map_sha": "5bbb0821a7f629c5f5545f109dd778b4e1499d194e0c14597fa72c83b6fc726d",
+      "physical_sha256": "2aadf572e4648ce017981ed9e8204f3080677de62c675be1eee7abb650d13392",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "straight_m": 77.38501112312906,
+      "direct_max_soft": 0.4972101151943207,
+      "direct_intersects": true,
+      "direct_critical": false,
+      "id": "a6cfd0994c48f0f3a829"
+    },
+    {
+      "recipe": "frozen_sand_bank",
+      "family": "L2_03",
+      "label": "L2_03",
+      "map_id": "L2_03",
+      "level": 2,
+      "endpoint_rule": "crossing",
+      "seed": 2026121114,
+      "sensor_seed": 2691581327,
+      "start": [
+        -23.80101809846152,
+        3.3437316677262103,
+        -0.35943436553282393
+      ],
+      "goal": [
+        1.5168912635420213,
+        -19.385673668414217
+      ],
+      "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+      "map_sha": "e251b2fb5408e7907d01e230a71ccce066d82baba07530ba8a3b265d4b901f49",
+      "physical_sha256": "c394e052a6eca273402f0a8f2d820da5f4e17303b704d883d5589cf59092aed2",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "straight_m": 34.02385047870384,
+      "direct_max_soft": 0.6073505878448486,
+      "direct_intersects": true,
+      "direct_critical": false,
+      "id": "8ded2b4f4c43e1abcd7f"
+    },
+    {
+      "recipe": "frozen_sand_bank",
+      "family": "L2_04",
+      "label": "L2_04",
+      "map_id": "L2_04",
+      "level": 2,
+      "endpoint_rule": "crossing",
+      "seed": 2026121115,
+      "sensor_seed": 1433817824,
+      "start": [
+        -27.41409677590829,
+        29.792651254756002,
+        -0.9455787050122508
+      ],
+      "goal": [
+        32.740319393870614,
+        2.1789216911643265
+      ],
+      "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+      "map_sha": "4788c88b641294c4df934377123ad6f404a1e2fc44292b05319d6baf927a966d",
+      "physical_sha256": "60841f1c34d5fe90d5cdc3831cd60162ce5f60f0415939c1c817dc469cce4fc2",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "straight_m": 66.18966569743448,
+      "direct_max_soft": 0.6983159780502319,
+      "direct_intersects": true,
+      "direct_critical": false,
+      "id": "7dba0f288a9d53fc11e3"
+    },
+    {
+      "recipe": "frozen_sand_bank",
+      "family": "L2_05",
+      "label": "L2_05",
+      "map_id": "L2_05",
+      "level": 2,
+      "endpoint_rule": "crossing",
+      "seed": 2026121116,
+      "sensor_seed": 2608165257,
+      "start": [
+        -28.308778536614124,
+        -25.997555198382564,
+        0.9459188154483418
+      ],
+      "goal": [
+        8.287119816728001,
+        23.213381974309655
+      ],
+      "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+      "map_sha": "cc7288c837043ec956dd1a04ba95b8ba2a4a50b067c13bbcc8eccbfceed99ec9",
+      "physical_sha256": "867bd2a1cbd0a84ef5afaab3b6d522151686b272bf4e3457707559f5c9f650f1",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "straight_m": 61.32679768015618,
+      "direct_max_soft": 0.5104519724845886,
+      "direct_intersects": true,
+      "direct_critical": false,
+      "id": "500cc64508d939b97db4"
+    },
+    {
+      "recipe": "frozen_sand_bank",
+      "family": "L2_06",
+      "label": "L2_06",
+      "map_id": "L2_06",
+      "level": 2,
+      "endpoint_rule": "crossing",
+      "seed": 2026121117,
+      "sensor_seed": 571286804,
+      "start": [
+        -31.536510785153936,
+        -12.681131093524098,
+        0.5926076619016885
+      ],
+      "goal": [
+        8.238920470733273,
+        2.9185231228626236
+      ],
+      "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+      "map_sha": "4829a6b6643ee837ba0a5b7c4d325205a12cc3b6caa426ef64047f735cf13b0a",
+      "physical_sha256": "8a21800bed5be8d27e6a766d8ce6ced83a981511d92f8b635a95c4639ac2354a",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "straight_m": 42.72509968698308,
+      "direct_max_soft": 0.7176491618156433,
+      "direct_intersects": true,
+      "direct_critical": false,
+      "id": "a5a184236c4e6b2d88dc"
+    },
+    {
+      "recipe": "frozen_sand_bank",
+      "family": "L2_07",
+      "label": "L2_07",
+      "map_id": "L2_07",
+      "level": 2,
+      "endpoint_rule": "crossing",
+      "seed": 2026121118,
+      "sensor_seed": 4042426641,
+      "start": [
+        -31.253413068484715,
+        -12.563684358565745,
+        0.040961331771019065
+      ],
+      "goal": [
+        22.432911654183393,
+        12.331164345403948
+      ],
+      "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+      "map_sha": "e2b208a0290f79c83555700eacee2568c44ff536739ac7de50dc6d0e0c13c52f",
+      "physical_sha256": "b74203fa8baafed907150ee9a0a20d839da7db43437919bb4c94f7c04872f55c",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "straight_m": 59.177486886664134,
+      "direct_max_soft": 0.5933337807655334,
+      "direct_intersects": true,
+      "direct_critical": false,
+      "id": "f5f7bbf21d26d06d8a20"
+    },
+    {
+      "recipe": "frozen_sand_bank",
+      "family": "L2_08",
+      "label": "L2_08",
+      "map_id": "L2_08",
+      "level": 2,
+      "endpoint_rule": "crossing",
+      "seed": 2026121119,
+      "sensor_seed": 458261349,
+      "start": [
+        -26.84966981174319,
+        8.762055538245377,
+        -0.18870441428652698
+      ],
+      "goal": [
+        12.70751514503323,
+        8.62114748372224
+      ],
+      "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+      "map_sha": "ffa53535ca9b8971ce5591cdd4cdfcb3e3fdbafd3eea764533601f35d2651cbf",
+      "physical_sha256": "5afa672d231cd2cbdc4b38ee75a5bfdfcce41a7bc2af9f6984aa5fce5a9f258d",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "straight_m": 39.55743592277498,
+      "direct_max_soft": 0.5876952409744263,
+      "direct_intersects": true,
+      "direct_critical": false,
+      "id": "bdc6a411cc0955c2ec96"
+    },
+    {
+      "recipe": "frozen_sand_bank",
+      "family": "L2_09",
+      "label": "L2_09",
+      "map_id": "L2_09",
+      "level": 2,
+      "endpoint_rule": "crossing",
+      "seed": 2026121120,
+      "sensor_seed": 3871275744,
+      "start": [
+        -23.577022435491067,
+        15.041487998543253,
+        -0.4475376829769121
+      ],
+      "goal": [
+        25.88121127199831,
+        18.995315943616696
+      ],
+      "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+      "map_sha": "f31472a6f41f079d7b4242f76e6f780252855b602004ba1f9dcd6a8dce207eb4",
+      "physical_sha256": "4b021edb313af762459c8e38a8b0ae4a7ef9fe85376a8c7f67af590a16fc80bc",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "straight_m": 49.616021977622125,
+      "direct_max_soft": 0.7147842645645142,
+      "direct_intersects": true,
+      "direct_critical": false,
+      "id": "660c40514f6f32c89c11"
+    },
+    {
+      "recipe": "frozen_sand_bank",
+      "family": "L2_10",
+      "label": "L2_10",
+      "map_id": "L2_10",
+      "level": 2,
+      "endpoint_rule": "crossing",
+      "seed": 2026121121,
+      "sensor_seed": 1995168041,
+      "start": [
+        -32.029127796192675,
+        -16.091332285631456,
+        0.2955333146936028
+      ],
+      "goal": [
+        32.820009910997335,
+        -29.44896435352546
+      ],
+      "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+      "map_sha": "049ee39b7ea46ec9280d20ad1751308dfbf1588b5dfbed279980d22057cd9653",
+      "physical_sha256": "3e725f8bed81a5ca569f12461cc6024912bb95fb7c28a665fe02b949b4d7562e",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "straight_m": 66.21055048726996,
+      "direct_max_soft": 0.6808198094367981,
+      "direct_intersects": true,
+      "direct_critical": false,
+      "id": "829dab639230f774cb5e"
+    },
+    {
+      "recipe": "frozen_sand_bank",
+      "family": "L2_11",
+      "label": "L2_11",
+      "map_id": "L2_11",
+      "level": 2,
+      "endpoint_rule": "crossing",
+      "seed": 2026121122,
+      "sensor_seed": 873276211,
+      "start": [
+        -26.51531663061378,
+        -28.609680400479025,
+        1.349656297031629
+      ],
+      "goal": [
+        -2.545700605933817,
+        9.037496600646023
+      ],
+      "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+      "map_sha": "ff6ae1ec87c2269b458e1bb289ff8494c667b3129c727030ea32a7057410038f",
+      "physical_sha256": "6eb488e8de011d556bc55180b934cd3a1addfd11dcb91765fb7a6713a46433d7",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "straight_m": 44.630173969240055,
+      "direct_max_soft": 0.6075723767280579,
+      "direct_intersects": true,
+      "direct_critical": false,
+      "id": "a0090c829c3979db33fa"
+    },
+    {
+      "recipe": "frozen_sand_bank",
+      "family": "L2_12",
+      "label": "L2_12",
+      "map_id": "L2_12",
+      "level": 2,
+      "endpoint_rule": "crossing",
+      "seed": 2026121123,
+      "sensor_seed": 781443323,
+      "start": [
+        -24.11562812909255,
+        -13.171897421726285,
+        0.7337467065889873
+      ],
+      "goal": [
+        31.957242759702304,
+        4.772736158011789
+      ],
+      "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+      "map_sha": "5122f9072b66d70e63307b26fbbbbf0916549ec7595dca4984bacd78393a902f",
+      "physical_sha256": "e335365d7f0f31a9598d81964ecad12ef081016335fa71b2454e97ce75877c74",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "straight_m": 58.87424499747339,
+      "direct_max_soft": 0.45440512895584106,
+      "direct_intersects": true,
+      "direct_critical": false,
+      "id": "81da94a30bcf94ce68c2"
+    },
+    {
+      "recipe": "frozen_sand_bank",
+      "family": "L3_01",
+      "label": "L3_01",
+      "map_id": "L3_01",
+      "level": 3,
+      "endpoint_rule": "crossing",
+      "seed": 2026121124,
+      "sensor_seed": 3324473881,
+      "start": [
+        -31.52113120161733,
+        16.85558624028583,
+        -1.2149639168869242
+      ],
+      "goal": [
+        24.787244856291906,
+        -29.88211239511289
+      ],
+      "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+      "map_sha": "7fcdbd46684e6a9fecba96cf1fa4a89a47955e9612c9853383a73f84f9637a06",
+      "physical_sha256": "fd447a3d15258bbdf33bd1c3b74b94f96b0ca44ad37d50092a8b5de9e280ff29",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "straight_m": 73.17817767621901,
+      "direct_max_soft": 0.9094913601875305,
+      "direct_intersects": true,
+      "direct_critical": true,
+      "id": "30cb845ad800c0797a2f"
+    },
+    {
+      "recipe": "frozen_sand_bank",
+      "family": "L3_02",
+      "label": "L3_02",
+      "map_id": "L3_02",
+      "level": 3,
+      "endpoint_rule": "crossing",
+      "seed": 2026121125,
+      "sensor_seed": 3943384770,
+      "start": [
+        -24.325473479284536,
+        -5.464569064682173,
+        0.1991915765469562
+      ],
+      "goal": [
+        12.845924884160564,
+        -0.5482135749284609
+      ],
+      "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+      "map_sha": "f3de3c60826392b44650b599e01ccfd674da34ce29d8bbc32dc7afbea6970fa5",
+      "physical_sha256": "7e13db5958dd5cd62aacc256e0be16e3ec695bff7fc8a4344a493b2bdf2e78b9",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "straight_m": 37.495111782678556,
+      "direct_max_soft": 0.9620886445045471,
+      "direct_intersects": true,
+      "direct_critical": true,
+      "id": "d82dbfd397152b6bcbd5"
+    },
+    {
+      "recipe": "frozen_sand_bank",
+      "family": "L3_03",
+      "label": "L3_03",
+      "map_id": "L3_03",
+      "level": 3,
+      "endpoint_rule": "crossing",
+      "seed": 2026121126,
+      "sensor_seed": 2313901095,
+      "start": [
+        -31.28101067062262,
+        6.725845053412513,
+        -0.12787436242136635
+      ],
+      "goal": [
+        29.509831800924765,
+        28.024163938966694
+      ],
+      "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+      "map_sha": "153c9120928f87c6e804cc41216444699193c551a7c9b8b9218057784210ed45",
+      "physical_sha256": "396552ca35a9bbc5191611cfb1bdc766faccc1eb79d77c5bb02af6145ac035a9",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "straight_m": 64.41385655083263,
+      "direct_max_soft": 0.9114007353782654,
+      "direct_intersects": true,
+      "direct_critical": true,
+      "id": "417bd099fbfe868b6832"
+    },
+    {
+      "recipe": "frozen_sand_bank",
+      "family": "L3_04",
+      "label": "L3_04",
+      "map_id": "L3_04",
+      "level": 3,
+      "endpoint_rule": "crossing",
+      "seed": 2026121127,
+      "sensor_seed": 1349789623,
+      "start": [
+        -30.765628352558238,
+        29.166545550417183,
+        -1.0235908215735092
+      ],
+      "goal": [
+        20.222544499109397,
+        -28.018134062853544
+      ],
+      "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+      "map_sha": "7e20c7fa36b7a59a25dc917cdf7b0357f8c5d991e62bcfe861c1e6afed7638f7",
+      "physical_sha256": "1481951c94dd8ad6b69e41274b1b54f0b86634c6cb63c8b18783399cce713fb1",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "straight_m": 76.61515093781358,
+      "direct_max_soft": 0.7161176800727844,
+      "direct_intersects": true,
+      "direct_critical": false,
+      "id": "077e7287e08fbebc071c"
+    },
+    {
+      "recipe": "frozen_sand_bank",
+      "family": "L3_05",
+      "label": "L3_05",
+      "map_id": "L3_05",
+      "level": 3,
+      "endpoint_rule": "crossing",
+      "seed": 2026121128,
+      "sensor_seed": 4287222173,
+      "start": [
+        -32.50521460918081,
+        -9.58686369504538,
+        0.05708681347520994
+      ],
+      "goal": [
+        9.586761368157596,
+        -15.605398330418886
+      ],
+      "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+      "map_sha": "4d5167b856368962047a28f7736266453a4369fec325f4de955b1dcc3468079d",
+      "physical_sha256": "d450565cc6d2514fe1b4016cd765932db1e44f652eb5b92f30cf300bcc4c4725",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "straight_m": 42.52007997210288,
+      "direct_max_soft": 0.8981384038925171,
+      "direct_intersects": true,
+      "direct_critical": true,
+      "id": "be3a94b57201e76b03f7"
+    },
+    {
+      "recipe": "frozen_sand_bank",
+      "family": "L3_06",
+      "label": "L3_06",
+      "map_id": "L3_06",
+      "level": 3,
+      "endpoint_rule": "crossing",
+      "seed": 2026121129,
+      "sensor_seed": 3612308836,
+      "start": [
+        -32.06426744709848,
+        -9.10123640354982,
+        -0.2184479480138531
+      ],
+      "goal": [
+        32.56289012050285,
+        -19.84869420016312
+      ],
+      "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+      "map_sha": "5a1d0f19d424df311e6cc399e328c3c2d806a8961e73bad56b1c1bf661d1af10",
+      "physical_sha256": "8a41dc9eccee518b0f338e0ddb6f75e13d0c85707057715119c2a1ff62ae8f7c",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "straight_m": 65.51471090035851,
+      "direct_max_soft": 0.9729678630828857,
+      "direct_intersects": true,
+      "direct_critical": true,
+      "id": "1d01e74a5e2da3f370e1"
+    },
+    {
+      "recipe": "frozen_sand_bank",
+      "family": "L3_07",
+      "label": "L3_07",
+      "map_id": "L3_07",
+      "level": 3,
+      "endpoint_rule": "crossing",
+      "seed": 2026121130,
+      "sensor_seed": 3362399511,
+      "start": [
+        -30.846098432494085,
+        -1.7899711147501165,
+        -0.3883252014019949
+      ],
+      "goal": [
+        19.49474587577805,
+        0.6348084227467332
+      ],
+      "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+      "map_sha": "e644fd8c26914e37b4c90d62f07fba77a736907cee050ddef0dc39a304c1944d",
+      "physical_sha256": "485c08b6450d0744a1ba9012dc2a0812e68b3b1726129c35820cece681f2725b",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "straight_m": 50.39920794491873,
+      "direct_max_soft": 0.8682531118392944,
+      "direct_intersects": true,
+      "direct_critical": true,
+      "id": "6661877034e4d737d760"
+    },
+    {
+      "recipe": "frozen_sand_bank",
+      "family": "L3_08",
+      "label": "L3_08",
+      "map_id": "L3_08",
+      "level": 3,
+      "endpoint_rule": "crossing",
+      "seed": 2026121131,
+      "sensor_seed": 3896288468,
+      "start": [
+        -30.077594682325994,
+        -15.413154483470123,
+        0.9686824349245866
+      ],
+      "goal": [
+        18.45607178508903,
+        28.315808956791884
+      ],
+      "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+      "map_sha": "4f4b9a2eeaa614c0af91f80d2349edbdd2448bf32601097b34b475707a7148f6",
+      "physical_sha256": "a2496b15ed4a3526feb205e4b80a9d43ccce0dfde21609921a65b2fb17830153",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "straight_m": 65.32793448694102,
+      "direct_max_soft": 0.8055838346481323,
+      "direct_intersects": true,
+      "direct_critical": false,
+      "id": "18b017c01fd19ed226fb"
+    },
+    {
+      "recipe": "frozen_sand_bank",
+      "family": "L3_09",
+      "label": "L3_09",
+      "map_id": "L3_09",
+      "level": 3,
+      "endpoint_rule": "crossing",
+      "seed": 2026121132,
+      "sensor_seed": 1903356426,
+      "start": [
+        -25.03664309582289,
+        6.126243447210506,
+        0.03339673412710681
+      ],
+      "goal": [
+        32.420494280484746,
+        30.779369646898687
+      ],
+      "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+      "map_sha": "42f907b24d922b5e5e9aaf7686dc52253f4eba063a69188bc4998f2661f23edf",
+      "physical_sha256": "27251282d2a910499d8b5e658a64d3121e3c72e5c46783fb8ef7327d48ea0498",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "straight_m": 62.52278998011557,
+      "direct_max_soft": 0.9393519759178162,
+      "direct_intersects": true,
+      "direct_critical": true,
+      "id": "a9b5c8432bf521567568"
+    },
+    {
+      "recipe": "frozen_sand_bank",
+      "family": "L3_10",
+      "label": "L3_10",
+      "map_id": "L3_10",
+      "level": 3,
+      "endpoint_rule": "crossing",
+      "seed": 2026121133,
+      "sensor_seed": 2473307476,
+      "start": [
+        -29.953295908204428,
+        29.959095562609562,
+        -0.17482991010492488
+      ],
+      "goal": [
+        22.422589675287377,
+        -4.611587864217157
+      ],
+      "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+      "map_sha": "7b30c8c321c4c63dce75817b87074bff2f94f97a5447277da534d35d5b3bbf50",
+      "physical_sha256": "f2298d4cc6e9778dde2cfc6488ee60be4a63ff5a7ce43873f2e0db1d28dc9510",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "straight_m": 62.756398424805234,
+      "direct_max_soft": 0.7534382939338684,
+      "direct_intersects": true,
+      "direct_critical": false,
+      "id": "951d1542e4156b813913"
+    },
+    {
+      "recipe": "frozen_sand_bank",
+      "family": "L3_11",
+      "label": "L3_11",
+      "map_id": "L3_11",
+      "level": 3,
+      "endpoint_rule": "crossing",
+      "seed": 2026121134,
+      "sensor_seed": 496698,
+      "start": [
+        -31.12498420546872,
+        -28.526886247661473,
+        0.18895520077567568
+      ],
+      "goal": [
+        14.607113074949421,
+        2.534362497621828
+      ],
+      "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+      "map_sha": "25bb2728c74d965c463f6d33a35c0d8d6b44ac27e4de34aaa5d7e7a1233466f1",
+      "physical_sha256": "e399c2ea1b22e0e7f30b3591193c97ac35a3b38bb14ee27c4c35637ef5ab94dd",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "straight_m": 55.2831429577045,
+      "direct_max_soft": 0.9364049434661865,
+      "direct_intersects": true,
+      "direct_critical": true,
+      "id": "008505fe039b22220441"
+    },
+    {
+      "recipe": "frozen_sand_bank",
+      "family": "L3_12",
+      "label": "L3_12",
+      "map_id": "L3_12",
+      "level": 3,
+      "endpoint_rule": "crossing",
+      "seed": 2026121135,
+      "sensor_seed": 803326591,
+      "start": [
+        -23.985478540072467,
+        -12.150044650964567,
+        0.784170731646247
+      ],
+      "goal": [
+        1.5382126213869682,
+        25.966720199313713
+      ],
+      "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+      "map_sha": "cce7e115246add33c782acdec7c9d317cbabab3ee91d0fc0a86efec152c170c2",
+      "physical_sha256": "6c4eeefbb776ea862967e4217c25573767cce233bfbb8b6b97aefcd41037f78a",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "straight_m": 45.87315743609734,
+      "direct_max_soft": 0.9447101354598999,
+      "direct_intersects": true,
+      "direct_critical": true,
+      "id": "8bb917bbb1c90179e2cd"
+    },
+    {
+      "recipe": "frozen_sand_bank",
+      "family": "L4_01",
+      "label": "L4_01",
+      "map_id": "L4_01",
+      "level": 4,
+      "endpoint_rule": "crossing",
+      "seed": 2026121136,
+      "sensor_seed": 2451787233,
+      "start": [
+        -28.139890560271674,
+        4.792349603794477,
+        -0.9582084640181927
+      ],
+      "goal": [
+        5.295106270523849,
+        -22.577358259292318
+      ],
+      "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+      "map_sha": "7ddaefe1615eefe841bc009a86e98b002d413219907c4b459a5334b027861a5e",
+      "physical_sha256": "60ebc6ac1e197825d99f0888f7875d12e5dec25c2c66a672b8843200a3b39f34",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "straight_m": 43.20879449355214,
+      "direct_max_soft": 0.7413329482078552,
+      "direct_intersects": true,
+      "direct_critical": false,
+      "id": "f4d4baf7c2e4ee358b47"
+    },
+    {
+      "recipe": "frozen_sand_bank",
+      "family": "L4_02",
+      "label": "L4_02",
+      "map_id": "L4_02",
+      "level": 4,
+      "endpoint_rule": "crossing",
+      "seed": 2026121137,
+      "sensor_seed": 1378027638,
+      "start": [
+        -31.392069023434747,
+        -1.1108442753587369,
+        -0.1906245645274341
+      ],
+      "goal": [
+        27.883402540076176,
+        2.4036367241250503
+      ],
+      "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+      "map_sha": "c90d5d1da48c30393e8aec5cdefcedfbbfa25c37e704d561269a4aca2733d891",
+      "physical_sha256": "55d42458000f72c1e47f9f54fc24baf4f7ad9ebaeef674cb13c8e31ebf23465c",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "straight_m": 59.37956808341001,
+      "direct_max_soft": 0.2858932912349701,
+      "direct_intersects": true,
+      "direct_critical": false,
+      "id": "5360108a432bfcf988fd"
+    },
+    {
+      "recipe": "frozen_sand_bank",
+      "family": "L4_03",
+      "label": "L4_03",
+      "map_id": "L4_03",
+      "level": 4,
+      "endpoint_rule": "crossing",
+      "seed": 2026121138,
+      "sensor_seed": 1265540668,
+      "start": [
+        -32.83360858292198,
+        -19.70058668098373,
+        0.21585270136446671
+      ],
+      "goal": [
+        3.6154776564604436,
+        6.03760022947224
+      ],
+      "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+      "map_sha": "3c3312c0ba7469591ae6e42263a6dd153792eb288309982f0d21487fb6bd3802",
+      "physical_sha256": "26682da822e3a65cef2588cc07b237e42b11a6de9d924a8e1d75e130a5f79914",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "straight_m": 44.62051269453887,
+      "direct_max_soft": 0.4293424189090729,
+      "direct_intersects": true,
+      "direct_critical": false,
+      "id": "f680cfb6fd07a5cc0675"
+    },
+    {
+      "recipe": "frozen_sand_bank",
+      "family": "L4_04",
+      "label": "L4_04",
+      "map_id": "L4_04",
+      "level": 4,
+      "endpoint_rule": "crossing",
+      "seed": 2026121139,
+      "sensor_seed": 2930115025,
+      "start": [
+        -27.88868130666784,
+        22.17017010554673,
+        -0.7889483117971647
+      ],
+      "goal": [
+        -0.9908157062791467,
+        -26.648878924509457
+      ],
+      "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+      "map_sha": "5cc7c335919fe4dd38c8775e85c7a439f6b06a08efe114f5e93b9a392835c176",
+      "physical_sha256": "6ab7165f3bbc0f90573bda6473edb93a3f290c10daee6623ede012439bc04a06",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "straight_m": 55.738628634508075,
+      "direct_max_soft": 0.7506260871887207,
+      "direct_intersects": true,
+      "direct_critical": false,
+      "id": "f1533e27432127ec3a72"
+    },
+    {
+      "recipe": "frozen_sand_bank",
+      "family": "L4_05",
+      "label": "L4_05",
+      "map_id": "L4_05",
+      "level": 4,
+      "endpoint_rule": "crossing",
+      "seed": 2026121140,
+      "sensor_seed": 3196478437,
+      "start": [
+        -24.858810268269554,
+        26.177962047940746,
+        0.002182373418577674
+      ],
+      "goal": [
+        18.73493947553794,
+        24.975367101401545
+      ],
+      "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+      "map_sha": "1c380d19c6f8622925b4700616e93d42453ebbab1277a887e51d1318b287c64d",
+      "physical_sha256": "768625a0eb55326dac2ca447b4a26e0e925c0e4614c1969cba87cc9807cbc201",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "straight_m": 43.61033422631793,
+      "direct_max_soft": 0.34203192591667175,
+      "direct_intersects": true,
+      "direct_critical": false,
+      "id": "8482958da54f6ff76fca"
+    },
+    {
+      "recipe": "frozen_sand_bank",
+      "family": "L4_06",
+      "label": "L4_06",
+      "map_id": "L4_06",
+      "level": 4,
+      "endpoint_rule": "crossing",
+      "seed": 2026121141,
+      "sensor_seed": 2105513218,
+      "start": [
+        -27.360873418900802,
+        -2.7253012826153906,
+        0.7357777639809653
+      ],
+      "goal": [
+        32.32078949151972,
+        17.93314421302
+      ],
+      "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+      "map_sha": "30de4ae9248e2d80c99cb0e55c9ef1cac03a41fd6d5332feaec54a255aae82e0",
+      "physical_sha256": "3dae56eb45eb927390765ce080674a48622c34b090610268cd1a4fa3e1779553",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "straight_m": 63.15593604760524,
+      "direct_max_soft": 0.9050584435462952,
+      "direct_intersects": true,
+      "direct_critical": true,
+      "id": "62545c7d53c33c55beb0"
+    },
+    {
+      "recipe": "frozen_sand_bank",
+      "family": "L4_07",
+      "label": "L4_07",
+      "map_id": "L4_07",
+      "level": 4,
+      "endpoint_rule": "crossing",
+      "seed": 2026121142,
+      "sensor_seed": 4009839409,
+      "start": [
+        -30.666832500595113,
+        -14.57865868366384,
+        0.9411237032287412
+      ],
+      "goal": [
+        24.358045652869848,
+        9.387819490664256
+      ],
+      "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+      "map_sha": "2f8fed7a775f676e319b72789121c2726f511ea06f6c1c024eb0e52f8a421176",
+      "physical_sha256": "573ccb5c446e3dcf75b4849c7c0f591160d20be880807a676850d56244c47be1",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "straight_m": 60.01774147603532,
+      "direct_max_soft": 0.6505463719367981,
+      "direct_intersects": true,
+      "direct_critical": false,
+      "id": "034393f43ff8d4c9cfb8"
+    },
+    {
+      "recipe": "frozen_sand_bank",
+      "family": "L4_08",
+      "label": "L4_08",
+      "map_id": "L4_08",
+      "level": 4,
+      "endpoint_rule": "crossing",
+      "seed": 2026121143,
+      "sensor_seed": 1683524667,
+      "start": [
+        -27.989184262772135,
+        -23.25404899844368,
+        0.2178693059713691
+      ],
+      "goal": [
+        3.9311919068590395,
+        6.094899830514144
+      ],
+      "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+      "map_sha": "b46d5061b9916203254e33f1f65e3974e18445dab6fa122f58426200a2fb650b",
+      "physical_sha256": "93d5c1aecfa47a2ee8485b460c251cb12b983cf3e19d0c6f1889e14c51fbcbe3",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "straight_m": 43.36209418576947,
+      "direct_max_soft": 0.598203182220459,
+      "direct_intersects": true,
+      "direct_critical": false,
+      "id": "053aa5b5f0fd12f041c5"
+    },
+    {
+      "recipe": "frozen_sand_bank",
+      "family": "L4_09",
+      "label": "L4_09",
+      "map_id": "L4_09",
+      "level": 4,
+      "endpoint_rule": "crossing",
+      "seed": 2026121144,
+      "sensor_seed": 629224667,
+      "start": [
+        -32.61873774522837,
+        -11.873264591403696,
+        0.5042879313514931
+      ],
+      "goal": [
+        4.379202036175162,
+        29.00578215376254
+      ],
+      "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+      "map_sha": "e7fc995061797945b7d041c4141c7cbd14d91cff2763bc2e4c225578e5c475f5",
+      "physical_sha256": "5c92246d662628bfd0f083d8e111fd92996560e6419ef55c3e9ba1c2453c99c2",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "straight_m": 55.13568727114815,
+      "direct_max_soft": 0.3158956468105316,
+      "direct_intersects": true,
+      "direct_critical": false,
+      "id": "7ffc8c61252c39ef1539"
+    },
+    {
+      "recipe": "frozen_sand_bank",
+      "family": "L4_10",
+      "label": "L4_10",
+      "map_id": "L4_10",
+      "level": 4,
+      "endpoint_rule": "crossing",
+      "seed": 2026121145,
+      "sensor_seed": 1618522765,
+      "start": [
+        -25.930068856323878,
+        29.619187390431982,
+        -1.4168612739513953
+      ],
+      "goal": [
+        1.9601809339556517,
+        -12.143840389576226
+      ],
+      "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+      "map_sha": "bf557cd521f8b89b234ea4f7889ab596bf74a9743c1c62f691216daf56b5d925",
+      "physical_sha256": "4e8e1458d52f3a60c6d829e42d410e639aa4bd55a55ad875181d9b6482ffe776",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "straight_m": 50.219682622632384,
+      "direct_max_soft": 0.39024388790130615,
+      "direct_intersects": true,
+      "direct_critical": false,
+      "id": "2627c6c44b7a8dd9496f"
+    },
+    {
+      "recipe": "frozen_sand_bank",
+      "family": "L4_11",
+      "label": "L4_11",
+      "map_id": "L4_11",
+      "level": 4,
+      "endpoint_rule": "crossing",
+      "seed": 2026121146,
+      "sensor_seed": 715506620,
+      "start": [
+        -26.777915096183662,
+        9.378403604749955,
+        -0.28919532802100445
+      ],
+      "goal": [
+        15.133865507464645,
+        -11.586319349501359
+      ],
+      "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+      "map_sha": "8632e195b25935d2edec7ad569f5f96e61f49cc3def238cd663d505306f882c0",
+      "physical_sha256": "3fe86589eaf2c259db0fe40e1ed775214bb3171685fb35a91373ff6df3b99f94",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "straight_m": 46.862745992065626,
+      "direct_max_soft": 0.4004923105239868,
+      "direct_intersects": true,
+      "direct_critical": false,
+      "id": "6fe1a12b4ffdab3f1fd6"
+    },
+    {
+      "recipe": "frozen_sand_bank",
+      "family": "L4_12",
+      "label": "L4_12",
+      "map_id": "L4_12",
+      "level": 4,
+      "endpoint_rule": "crossing",
+      "seed": 2026121147,
+      "sensor_seed": 1495647991,
+      "start": [
+        -25.110232040328693,
+        3.162517781866441,
+        -0.8153441082942303
+      ],
+      "goal": [
+        3.6230245251239985,
+        -27.580141427654457
+      ],
+      "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+      "map_sha": "6e6446c64e66b2bc28da385cc47c23d3cd0968c4a2772dacbe8c87d6449f0f50",
+      "physical_sha256": "22c3ea6795d47c74eb463252c449fb3ef28eb6fd8f8e05c8f9cb1b988e568f15",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "straight_m": 42.079818537261666,
+      "direct_max_soft": 0.35054677724838257,
+      "direct_intersects": true,
+      "direct_critical": false,
+      "id": "64cf4a7abae1dc8cc22b"
+    },
+    {
+      "recipe": "frozen_sand_bank",
+      "family": "L5_01",
+      "label": "L5_01",
+      "map_id": "L5_01",
+      "level": 5,
+      "endpoint_rule": "crossing",
+      "seed": 2026121148,
+      "sensor_seed": 878134118,
+      "start": [
+        -29.782091277242223,
+        15.814818290079316,
+        -0.3308585352417933
+      ],
+      "goal": [
+        9.695624483565396,
+        -0.9613527912067958
+      ],
+      "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+      "map_sha": "6a8029d510a5f999510ddadc7847f41d7246a001c5b76d5a3755c429cb928eb0",
+      "physical_sha256": "d057d5c4b5c08cb497e7b64d6b3abae2f92a4ea6db993f4f72b7f979d714d147",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "straight_m": 42.89440473814386,
+      "direct_max_soft": 0.5804077982902527,
+      "direct_intersects": true,
+      "direct_critical": false,
+      "id": "9c5f294136d3f3e308ae"
+    },
+    {
+      "recipe": "frozen_sand_bank",
+      "family": "L5_02",
+      "label": "L5_02",
+      "map_id": "L5_02",
+      "level": 5,
+      "endpoint_rule": "crossing",
+      "seed": 2026121149,
+      "sensor_seed": 1762498404,
+      "start": [
+        -29.80627874266923,
+        -3.5102972951596954,
+        0.08545221545024201
+      ],
+      "goal": [
+        28.067587994384837,
+        26.133962952723344
+      ],
+      "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+      "map_sha": "aa5b28bac166b377540e9bc008ee501fd8102ce35ecf7ab4699bfe0e67919e04",
+      "physical_sha256": "80c605a7234a6c2e0fc6b2be8af0e72bafb534514f32eb201b8849b1697e5d1f",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "straight_m": 65.02435402787569,
+      "direct_max_soft": 0.9827308058738708,
+      "direct_intersects": true,
+      "direct_critical": true,
+      "id": "0f81fdb5812d20ae9168"
+    },
+    {
+      "recipe": "frozen_sand_bank",
+      "family": "L5_03",
+      "label": "L5_03",
+      "map_id": "L5_03",
+      "level": 5,
+      "endpoint_rule": "crossing",
+      "seed": 2026121150,
+      "sensor_seed": 1223189993,
+      "start": [
+        -27.843479304031682,
+        13.21634677207313,
+        0.16324137680342526
+      ],
+      "goal": [
+        30.466485876661714,
+        -7.812443858206567
+      ],
+      "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+      "map_sha": "30d2c993249eebca48cf50bc9f8af0c6d7b82e89e4652866091627c42350b7bc",
+      "physical_sha256": "32347c80bb3c74f98658c570e45cadee8497e508331ac28da9afbf8fb6b0f2fd",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "straight_m": 61.985982889245335,
+      "direct_max_soft": 0.956785261631012,
+      "direct_intersects": true,
+      "direct_critical": true,
+      "id": "52f21b3214235d6e6789"
+    },
+    {
+      "recipe": "frozen_sand_bank",
+      "family": "L5_04",
+      "label": "L5_04",
+      "map_id": "L5_04",
+      "level": 5,
+      "endpoint_rule": "crossing",
+      "seed": 2026121151,
+      "sensor_seed": 285575570,
+      "start": [
+        -29.755026397055175,
+        5.723694864708278,
+        -0.12596763432322566
+      ],
+      "goal": [
+        10.045300601364044,
+        18.633802466035604
+      ],
+      "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+      "map_sha": "d2a69f8bfeb026892f960b53e9b10c2df5d5c3e1f7d3cf51344a647fff0348e2",
+      "physical_sha256": "a03fb98ea990363abdcd7e98a13d3829fb6f7647f3b028d8fd6a0f43df69ef11",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "straight_m": 41.84180812846103,
+      "direct_max_soft": 0.4745135009288788,
+      "direct_intersects": true,
+      "direct_critical": false,
+      "id": "6a80953d8df3e8419074"
+    },
+    {
+      "recipe": "frozen_sand_bank",
+      "family": "L5_05",
+      "label": "L5_05",
+      "map_id": "L5_05",
+      "level": 5,
+      "endpoint_rule": "crossing",
+      "seed": 2026121152,
+      "sensor_seed": 3770841363,
+      "start": [
+        -24.350684603338067,
+        -22.34355630048813,
+        0.9580418634339802
+      ],
+      "goal": [
+        31.326342975071135,
+        3.670510915631354
+      ],
+      "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+      "map_sha": "7bd9e77470241009b72fd982874c5562a26fbf50e4337a03588fdca3703d91fa",
+      "physical_sha256": "586135850acf638464e191df913048628305a7f8b998bcd9fe52586e19152581",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "straight_m": 61.454561206567256,
+      "direct_max_soft": 0.8698983192443848,
+      "direct_intersects": true,
+      "direct_critical": true,
+      "id": "979b7dc68b167de1d8fc"
+    },
+    {
+      "recipe": "frozen_sand_bank",
+      "family": "L5_06",
+      "label": "L5_06",
+      "map_id": "L5_06",
+      "level": 5,
+      "endpoint_rule": "crossing",
+      "seed": 2026121153,
+      "sensor_seed": 4042894515,
+      "start": [
+        -32.24659409854689,
+        16.606579043594564,
+        -0.09600619648794828
+      ],
+      "goal": [
+        31.479078835326895,
+        -21.58645102422343
+      ],
+      "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+      "map_sha": "4492747cb135822ea27bba034964511ff33f3f289fb74cbfe95756d13fcfb281",
+      "physical_sha256": "6f962f5cfcceb240057cb0b535149ac2129315a7ea7f2c8b737c0e2b160ec27e",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "straight_m": 74.29447446907679,
+      "direct_max_soft": 0.9277841448783875,
+      "direct_intersects": true,
+      "direct_critical": true,
+      "id": "1d7445d55f1884a12d9b"
+    },
+    {
+      "recipe": "frozen_sand_bank",
+      "family": "L5_07",
+      "label": "L5_07",
+      "map_id": "L5_07",
+      "level": 5,
+      "endpoint_rule": "crossing",
+      "seed": 2026121154,
+      "sensor_seed": 3767635385,
+      "start": [
+        -31.95852634977856,
+        -13.44343855745256,
+        0.4875197321489159
+      ],
+      "goal": [
+        24.485538936524577,
+        -7.940092820171127
+      ],
+      "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+      "map_sha": "cfdb455019b0ca54f1168b6602483092d78df1b29d9bdbcacbaefa37e4f26baa",
+      "physical_sha256": "6d82459628ebd087310f626529a78f3b48a5de0d963fe3b967aae5032ed9ed79",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "straight_m": 56.71172119014291,
+      "direct_max_soft": 0.9076328277587891,
+      "direct_intersects": true,
+      "direct_critical": true,
+      "id": "e867582511f7610fbf6c"
+    },
+    {
+      "recipe": "frozen_sand_bank",
+      "family": "L5_08",
+      "label": "L5_08",
+      "map_id": "L5_08",
+      "level": 5,
+      "endpoint_rule": "crossing",
+      "seed": 2026121155,
+      "sensor_seed": 4188711055,
+      "start": [
+        -29.069629761949784,
+        2.2325756485427632,
+        0.10773623526762313
+      ],
+      "goal": [
+        21.040176236370115,
+        9.1630684445187
+      ],
+      "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+      "map_sha": "bdb1893d2c626e874d1276e8dc98f5a8c53ff719c636b5bcb300601abf97319c",
+      "physical_sha256": "97991dac1a78f3a27b000032220ec0caa01d66af1e295abfb5be212c6d9010eb",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "straight_m": 50.58680052725544,
+      "direct_max_soft": 0.9098814725875854,
+      "direct_intersects": true,
+      "direct_critical": true,
+      "id": "3452e53f7cbdfcc458f8"
+    },
+    {
+      "recipe": "frozen_sand_bank",
+      "family": "L5_09",
+      "label": "L5_09",
+      "map_id": "L5_09",
+      "level": 5,
+      "endpoint_rule": "crossing",
+      "seed": 2026121156,
+      "sensor_seed": 1810480775,
+      "start": [
+        -30.292496674302274,
+        -19.207501394513297,
+        0.4475132195572739
+      ],
+      "goal": [
+        12.62221178635144,
+        28.10608508612399
+      ],
+      "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+      "map_sha": "f85d7f1ed3dfc3c66dbcf1abe6435b9f832cc1aee847ee78d0b091313893df02",
+      "physical_sha256": "6c7bc2508e0c92c6a76b2532961d594bb249fc438f66c22ff3d3ebcff204a150",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "straight_m": 63.87681635713889,
+      "direct_max_soft": 0.9670119881629944,
+      "direct_intersects": true,
+      "direct_critical": true,
+      "id": "0a8c14a9e6c1f4d66e65"
+    },
+    {
+      "recipe": "frozen_sand_bank",
+      "family": "L5_10",
+      "label": "L5_10",
+      "map_id": "L5_10",
+      "level": 5,
+      "endpoint_rule": "crossing",
+      "seed": 2026121157,
+      "sensor_seed": 231759006,
+      "start": [
+        -31.106906142062076,
+        -10.084106964787644,
+        0.2163704882638191
+      ],
+      "goal": [
+        5.517690427232875,
+        9.776222104734764
+      ],
+      "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+      "map_sha": "6beb89af781d553feca1ae9f9fc6f576614d9bc221e9969f6e2a30dd3346a406",
+      "physical_sha256": "baf86596dca5d8123f24f06cb26ffd2272346a6455be16dbf46f4f9856bdc264",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "straight_m": 41.66285809463062,
+      "direct_max_soft": 0.37586382031440735,
+      "direct_intersects": true,
+      "direct_critical": false,
+      "id": "66e8c357c1ccb51b6fea"
+    },
+    {
+      "recipe": "frozen_sand_bank",
+      "family": "L5_11",
+      "label": "L5_11",
+      "map_id": "L5_11",
+      "level": 5,
+      "endpoint_rule": "crossing",
+      "seed": 2026121158,
+      "sensor_seed": 3207102611,
+      "start": [
+        -32.765209665137654,
+        -22.974157858224753,
+        0.19320164377804833
+      ],
+      "goal": [
+        -3.2797455480856588,
+        -5.537851319380266
+      ],
+      "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+      "map_sha": "23976ff3147256a9439cbc570c78c2167630b2bef39e301ab8224642de55dc65",
+      "physical_sha256": "8417946fcd36f58d3ad31fdff156a03f5de9d311fffbd9c3e929f22233402dd8",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "straight_m": 34.25518033691418,
+      "direct_max_soft": 0.9417464733123779,
+      "direct_intersects": true,
+      "direct_critical": true,
+      "id": "341313533bc4bf052c1d"
+    },
+    {
+      "recipe": "frozen_sand_bank",
+      "family": "L5_12",
+      "label": "L5_12",
+      "map_id": "L5_12",
+      "level": 5,
+      "endpoint_rule": "crossing",
+      "seed": 2026121159,
+      "sensor_seed": 1202015965,
+      "start": [
+        -32.55368023622001,
+        -17.511755187789106,
+        0.9924755793332743
+      ],
+      "goal": [
+        32.244309067739486,
+        20.6390746239162
+      ],
+      "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc",
+      "map_sha": "ff3cf81a774b23afafb7b8f4fb101d5ff29463e25ea33f3af3b7f4652c59aea6",
+      "physical_sha256": "ba6f30ba54158254340c0fcfa5101e0f8fd0993d2f2fbb7b9e7e5acf43d2b203",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "straight_m": 75.1948484482664,
+      "direct_max_soft": 0.9059502482414246,
+      "direct_intersects": true,
+      "direct_critical": true,
+      "id": "3a7ca422fac00e8aeb4f"
+    }
+  ]
+}

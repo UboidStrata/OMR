@@ -1,0 +1,136 @@
+{
+  "chosen": [
+    "omr_b",
+    "reactive_matched",
+    "nav2_ind_slow",
+    "nav2_shared_soft_lethal",
+    "travsuite_inspired_cautious",
+    "evora_inspired_balanced",
+    "wayfast_inspired_cautious",
+    "salon_inspired_balanced",
+    "step_inspired_balanced"
+  ],
+  "selection_manifest": "4851a4d274f9585b7b031a63",
+  "selection_summary_sha256": "c3e138f791778c837ba93ba6f92e3c2de89b7a1ea8be5d758aa4053c203bf3dc",
+  "model_sha256": "2b2bb8ed7e632622da6abda6315235a6ceb00f7029310a598c0ead0548dd1703",
+  "rule": "qualification first, then prior balanced loss; no retuning OMR or final test selection",
+  "profiles": {
+    "omr_b": {
+      "overrides": {
+        "mobility_avoid_forward_m": 6.0,
+        "mobility_avoid_lateral_m": 3.0,
+        "patch_radius_m": 4.0,
+        "patch_decay_m": 2.0,
+        "corridor_length_m": 4.0,
+        "corridor_decay_m": 2.0,
+        "patch_update": "common",
+        "alarm_propagation": false,
+        "mobility_anchor_fallback_m": 1.5,
+        "mobility_max_backtrack_m": 12.0,
+        "mobility_max_returns": 5,
+        "h_map": 12.0,
+        "switch_margin_s": 5.0
+      },
+      "guard": {
+        "min_speed": 0.38,
+        "min_ratio": 0.38,
+        "min_progress": 0.35,
+        "max_ema": 0.6,
+        "max_raw": 0.72,
+        "trial_s": 1.1,
+        "trial_m": 1.4,
+        "rise": 0.09,
+        "ratio_drop": 0.13,
+        "speed_drop": 0.2,
+        "max_defer_s": 20.0,
+        "max_defer_m": 12.0
+      },
+      "strategy": "omr",
+      "controller": "hybrid_pp",
+      "legacy": null,
+      "local_contact": false,
+      "propagation": "common",
+      "share_map": true,
+      "drop_alarm": null
+    },
+    "reactive_matched": {
+      "overrides": {
+        "mobility_avoid_forward_m": 6.0,
+        "mobility_avoid_lateral_m": 3.0,
+        "patch_radius_m": 4.0,
+        "patch_decay_m": 2.0,
+        "corridor_length_m": 4.0,
+        "corridor_decay_m": 2.0,
+        "patch_update": "common",
+        "alarm_propagation": false,
+        "mobility_anchor_fallback_m": 1.5,
+        "mobility_max_backtrack_m": 12.0,
+        "mobility_max_returns": 5,
+        "h_map": 12.0,
+        "switch_margin_s": 5.0
+      },
+      "guard": {
+        "min_speed": 0.38,
+        "min_ratio": 0.38,
+        "min_progress": 0.35,
+        "max_ema": 0.6,
+        "max_raw": 0.72,
+        "trial_s": 1.1,
+        "trial_m": 1.4,
+        "rise": 0.09,
+        "ratio_drop": 0.13,
+        "speed_drop": 0.2,
+        "max_defer_s": 20.0,
+        "max_defer_m": 12.0
+      },
+      "strategy": "reactive",
+      "controller": "hybrid_pp",
+      "legacy": null,
+      "local_contact": false,
+      "propagation": "common",
+      "share_map": true,
+      "drop_alarm": null
+    },
+    "nav2_ind_slow": {
+      "frontend": "independent",
+      "soft_cost": 95.0,
+      "unknown_cost": 20.0,
+      "hard_contact": true,
+      "hard_semantic": false,
+      "desired_speed": 1.5
+    },
+    "nav2_shared_soft_lethal": {
+      "frontend": "shared",
+      "soft_cost": 85.0,
+      "unknown_cost": 20.0,
+      "hard_contact": true,
+      "hard_semantic": true,
+      "desired_speed": 2.0
+    },
+    "travsuite_inspired_cautious": {
+      "method": "travsuite_inspired",
+      "risk": 1.25,
+      "tail": 0.15
+    },
+    "evora_inspired_balanced": {
+      "method": "evora_inspired",
+      "risk": 0.65,
+      "tail": 0.3
+    },
+    "wayfast_inspired_cautious": {
+      "method": "wayfast_inspired",
+      "risk": 1.25,
+      "tail": 0.15
+    },
+    "salon_inspired_balanced": {
+      "method": "salon_inspired",
+      "risk": 0.65,
+      "tail": 0.3
+    },
+    "step_inspired_balanced": {
+      "method": "step_inspired",
+      "risk": 0.65,
+      "tail": 0.3
+    }
+  }
+}

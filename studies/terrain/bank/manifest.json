@@ -1,0 +1,5446 @@
+{
+  "version": "sand_bank_v2_large",
+  "reference_bank_id": "cfc4617c436ea3360e6fab9d905ed36e7b01a1987f5eb04154558134b9df19e8",
+  "bank_seed": 20261211,
+  "N": 161,
+  "res": 0.5,
+  "extent": [
+    -40,
+    40,
+    -40,
+    40
+  ],
+  "maps": [
+    {
+      "id": "L1_01",
+      "level": 1,
+      "number": 1,
+      "map_seed": 2026121100,
+      "patches": [
+        {
+          "shape": "ellipse",
+          "radii": [
+            15.65797499014305,
+            19.92866473684679
+          ],
+          "angle_rad": -1.7610305083687776,
+          "fade_m": 3.875485364752941,
+          "phases": [
+            1.399783442417793,
+            2.0698205480820353,
+            3.7020078665078797
+          ],
+          "target_area_m2": 980.3105325365887,
+          "id": 1,
+          "center": [
+            -12.5,
+            -9.5
+          ],
+          "peak": 0.4695275590661945,
+          "area_m2": 981.25,
+          "actual_peak": 0.46952757239341736,
+          "v1_area_m2": 282.25,
+          "area_ratio": 3.4765279007971657,
+          "bbox_width_m": 39.5,
+          "bbox_height_m": 31.5
+        }
+      ],
+      "v1_soft_area_m2": 282.25,
+      "start_eligible_m2": 413.0,
+      "goal_eligible_m2": 2299.0,
+      "placement_restart": 0,
+      "file": "L1_01.npz",
+      "sha256": "be2553ab3baea790a6bacd0be60be4c052c745fbf36f260735036cef7088af93",
+      "fields": {
+        "H": "6200a2313aa296f79429b111373e171059f7d2bfafcd3bc4b848a96d7a3a7afc",
+        "soft": "c1e4292070531afd924429888330b93567035b77c1743685ff30a49209a6b816",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "45d40f985d95070baa42f7732f1658af60feca3671fdbbdb0e47ef3f907b9b1f"
+      },
+      "soft_area_m2": 981.25,
+      "critical_area_m2": 0.0
+    },
+    {
+      "id": "L1_02",
+      "level": 1,
+      "number": 2,
+      "map_seed": 2026121101,
+      "patches": [
+        {
+          "shape": "rectangle",
+          "radii": [
+            9.524077305986117,
+            25.46291950783205
+          ],
+          "angle_rad": 0.09646179486457548,
+          "fade_m": 3.3275899432946474,
+          "phases": [
+            2.4504767410354624,
+            1.7168965759483645,
+            1.5988860338920814
+          ],
+          "target_area_m2": 970.0432553147775,
+          "id": 1,
+          "center": [
+            12.0,
+            -10.0
+          ],
+          "peak": 0.36222410069940486,
+          "area_m2": 971.25,
+          "actual_peak": 0.36222410202026367,
+          "v1_area_m2": 220.25,
+          "area_ratio": 4.409761634506243,
+          "bbox_width_m": 23.5,
+          "bbox_height_m": 52.5
+        }
+      ],
+      "v1_soft_area_m2": 220.25,
+      "start_eligible_m2": 635.25,
+      "goal_eligible_m2": 1833.0,
+      "placement_restart": 0,
+      "file": "L1_02.npz",
+      "sha256": "0cc3dfbae41cbd0948ad245c15b96cc22cc90ffa3512f2cb7b8532fafc7a659f",
+      "fields": {
+        "H": "18bdee06ed1e2fca5e00b3ec3b567fd8c2211e03d4ed4b2ab92b86525a4e59f8",
+        "soft": "bc64475657823d437666b0819a5f07900497b5bd2214afdf9dcb6cda884be9a7",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "658f8954f6d3da7e9c7403b135da24664b4c988239c9618eea829f2ba5fbc1b1"
+      },
+      "soft_area_m2": 971.25,
+      "critical_area_m2": 0.0
+    },
+    {
+      "id": "L1_03",
+      "level": 1,
+      "number": 3,
+      "map_seed": 2026121102,
+      "patches": [
+        {
+          "shape": "hexagon",
+          "radii": [
+            21.417703337255897,
+            17.581290978709834
+          ],
+          "angle_rad": 1.3089215464429138,
+          "fade_m": 4.101856729604447,
+          "phases": [
+            4.113729937683599,
+            3.4878208149406835,
+            1.5359226695794643
+          ],
+          "target_area_m2": 978.2791718678136,
+          "id": 1,
+          "center": [
+            -18.5,
+            -12.0
+          ],
+          "peak": 0.4480158172476426,
+          "area_m2": 978.75,
+          "actual_peak": 0.44801580905914307,
+          "v1_area_m2": 172.5,
+          "area_ratio": 5.673913043478261,
+          "bbox_width_m": 33.5,
+          "bbox_height_m": 40.5
+        }
+      ],
+      "v1_soft_area_m2": 172.5,
+      "start_eligible_m2": 299.75,
+      "goal_eligible_m2": 2549.75,
+      "placement_restart": 0,
+      "file": "L1_03.npz",
+      "sha256": "0366d1d09d0cf38daae904bc3247d7f550a6bea0342576e8a27f5d68d496540e",
+      "fields": {
+        "H": "9608e6b6ae33499447201f85e6df0e55e98c6d8afcecbc533e2ba044a9e8e169",
+        "soft": "e7cb72b988e067063888c0943b6a19c398822f6f2afe9ee4a7d4c2a194a393f1",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "7bdd360639f842bf5bedf01834f2477d618940810b32ae5b023bf3cf6c090a3d"
+      },
+      "soft_area_m2": 978.75,
+      "critical_area_m2": 0.0
+    },
+    {
+      "id": "L1_04",
+      "level": 1,
+      "number": 4,
+      "map_seed": 2026121103,
+      "patches": [
+        {
+          "shape": "irregular_blob",
+          "radii": [
+            18.865067887293005,
+            15.67881396607834
+          ],
+          "angle_rad": -0.5786100987057754,
+          "fade_m": 3.665960850563033,
+          "phases": [
+            3.7173805006582965,
+            0.04543744890319709,
+            2.1999593671840296
+          ],
+          "target_area_m2": 961.2911420524932,
+          "id": 1,
+          "center": [
+            1.0,
+            18.5
+          ],
+          "peak": 0.3250636174461515,
+          "area_m2": 948.0,
+          "actual_peak": 0.3250636160373688,
+          "v1_area_m2": 194.75,
+          "area_ratio": 4.867779204107831,
+          "bbox_width_m": 39.5,
+          "bbox_height_m": 38.5
+        }
+      ],
+      "v1_soft_area_m2": 194.75,
+      "start_eligible_m2": 635.25,
+      "goal_eligible_m2": 1969.75,
+      "placement_restart": 0,
+      "file": "L1_04.npz",
+      "sha256": "a1fafc2c7f57d4b8a618f2c59391fb4a9d4a6078aa40cf83f25e0d980b007bed",
+      "fields": {
+        "H": "ebbddd1f08149a9f7d6dfc4853d04a4a17ca2b82021cf3340535370175565491",
+        "soft": "c9be8995d26349c8f8ac5282b0a8329b8c4190f2df33693458a1d4c69546493f",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "45e5481935a2b716d4f26e18e24cb52b715a410c01c75582a9e09565d7426dbf"
+      },
+      "soft_area_m2": 948.0,
+      "critical_area_m2": 0.0
+    },
+    {
+      "id": "L1_05",
+      "level": 1,
+      "number": 5,
+      "map_seed": 2026121104,
+      "patches": [
+        {
+          "shape": "crescent",
+          "radii": [
+            22.657543574640425,
+            19.626307258195403
+          ],
+          "angle_rad": -2.852844140923454,
+          "fade_m": 3.1643867254622693,
+          "phases": [
+            5.098732236639487,
+            0.5767636254034623,
+            3.913031789878698
+          ],
+          "target_area_m2": 864.1610781100109,
+          "id": 1,
+          "center": [
+            14.0,
+            16.5
+          ],
+          "peak": 0.4467686204922856,
+          "area_m2": 866.25,
+          "actual_peak": 0.4467686116695404,
+          "v1_area_m2": 129.5,
+          "area_ratio": 6.6891891891891895,
+          "bbox_width_m": 43.0,
+          "bbox_height_m": 39.5
+        }
+      ],
+      "v1_soft_area_m2": 129.5,
+      "start_eligible_m2": 635.25,
+      "goal_eligible_m2": 2031.5,
+      "placement_restart": 0,
+      "file": "L1_05.npz",
+      "sha256": "67baa46b7ae1d337b3183e0008226272e2d4a60c818551da6d80c0812504a7a6",
+      "fields": {
+        "H": "0887b417aeae1f063ac9d60ca53dba982d12fd8c4dcf361d3ca6b34608070448",
+        "soft": "8d96716182d5808f675e730bf98c14a06c3c0dd8f8225059e81d8b88228a2d5a",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "d9a5f468d7fce9043e0c5703e178dd66f31b07e18b8374d439bfac34559e5419"
+      },
+      "soft_area_m2": 866.25,
+      "critical_area_m2": 0.0
+    },
+    {
+      "id": "L1_06",
+      "level": 1,
+      "number": 6,
+      "map_seed": 2026121105,
+      "patches": [
+        {
+          "shape": "lobed_blob",
+          "radii": [
+            17.144632716789573,
+            17.12978430504775
+          ],
+          "angle_rad": 0.0789276795253917,
+          "fade_m": 3.8875802437478457,
+          "phases": [
+            2.7676540414899375,
+            3.479264542845414,
+            5.606260353176418
+          ],
+          "target_area_m2": 827.604675729831,
+          "id": 1,
+          "center": [
+            1.0,
+            15.5
+          ],
+          "peak": 0.38446419927913084,
+          "area_m2": 827.5,
+          "actual_peak": 0.38446420431137085,
+          "v1_area_m2": 165.0,
+          "area_ratio": 5.015151515151516,
+          "bbox_width_m": 35.5,
+          "bbox_height_m": 32.0
+        }
+      ],
+      "v1_soft_area_m2": 165.0,
+      "start_eligible_m2": 635.25,
+      "goal_eligible_m2": 2005.0,
+      "placement_restart": 0,
+      "file": "L1_06.npz",
+      "sha256": "b820f64a06809e94ade5b15fec8e7cda9033d9ce2044be58b21115a2948851ab",
+      "fields": {
+        "H": "466e097f59c2e639ffb204b82981d05acb81336855c392335bbdbe192a1b084e",
+        "soft": "391dd161e69768082e03f98ff783dd1773b692bbefab35001b412798fd20e982",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "e33dc7d045ae558f02ecdcd28832411725015f00f3d153c88615dec876864684"
+      },
+      "soft_area_m2": 827.5,
+      "critical_area_m2": 0.0
+    },
+    {
+      "id": "L1_07",
+      "level": 1,
+      "number": 7,
+      "map_seed": 2026121106,
+      "patches": [
+        {
+          "shape": "ellipse",
+          "radii": [
+            15.68416060856598,
+            16.85678431698493
+          ],
+          "angle_rad": 1.354996592950089,
+          "fade_m": 3.706266085218506,
+          "phases": [
+            4.309656576629408,
+            0.7208199840154368,
+            0.7906427038362823
+          ],
+          "target_area_m2": 830.5884424176929,
+          "id": 1,
+          "center": [
+            19.5,
+            15.0
+          ],
+          "peak": 0.3736591541044578,
+          "area_m2": 832.75,
+          "actual_peak": 0.3736591637134552,
+          "v1_area_m2": 171.75,
+          "area_ratio": 4.848617176128093,
+          "bbox_width_m": 33.5,
+          "bbox_height_m": 31.5
+        }
+      ],
+      "v1_soft_area_m2": 171.75,
+      "start_eligible_m2": 635.25,
+      "goal_eligible_m2": 1977.0,
+      "placement_restart": 0,
+      "file": "L1_07.npz",
+      "sha256": "da12f32e3f337313cdb3b874c441f034e3a71dbfdc3a0c233f4e6cce0b403478",
+      "fields": {
+        "H": "744d20c657a6998caab7b510ca666357db4a716b040e6f697ce9e1f35c088534",
+        "soft": "8d7f708aa4960c1e6719d29c75de1d77639f6bc9e59fc9a206eb0a96a50d8663",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "815b0b538899e363d79c26b109fc4cbbe0de18ae86211dac5d1840f27993f5f4"
+      },
+      "soft_area_m2": 832.75,
+      "critical_area_m2": 0.0
+    },
+    {
+      "id": "L1_08",
+      "level": 1,
+      "number": 8,
+      "map_seed": 2026121107,
+      "patches": [
+        {
+          "shape": "rectangle",
+          "radii": [
+            8.58671360283666,
+            26.244392388160772
+          ],
+          "angle_rad": -0.07257205590621904,
+          "fade_m": 4.448994214481245,
+          "phases": [
+            0.955234557328936,
+            5.554168682610159,
+            0.9395354235370336
+          ],
+          "target_area_m2": 901.4123244704118,
+          "id": 1,
+          "center": [
+            -3.0,
+            -9.5
+          ],
+          "peak": 0.4598716336438953,
+          "area_m2": 901.25,
+          "actual_peak": 0.4598716199398041,
+          "v1_area_m2": 282.5,
+          "area_ratio": 3.190265486725664,
+          "bbox_width_m": 20.5,
+          "bbox_height_m": 53.5
+        }
+      ],
+      "v1_soft_area_m2": 282.5,
+      "start_eligible_m2": 635.25,
+      "goal_eligible_m2": 1971.0,
+      "placement_restart": 0,
+      "file": "L1_08.npz",
+      "sha256": "e6f80c85c03e067a9ea4c41fcdae5fbd54b6c81e897112ff4e17eb8a3d9098e1",
+      "fields": {
+        "H": "e78d1feaddf492cbf832124f4ca76de32bfe724949f3551e66d3d3e4bfef867d",
+        "soft": "2db562c2fdea0f6e2dbbd1aeb7db086ffb3399e42100aa00a9f84c0d89827982",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "0da5d4cba637ed5652caafd85a002f7384dd26e9f2d35497c4641e0705cab611"
+      },
+      "soft_area_m2": 901.25,
+      "critical_area_m2": 0.0
+    },
+    {
+      "id": "L1_09",
+      "level": 1,
+      "number": 9,
+      "map_seed": 2026121108,
+      "patches": [
+        {
+          "shape": "hexagon",
+          "radii": [
+            19.16538356833683,
+            16.342409086367358
+          ],
+          "angle_rad": 1.920484830014546,
+          "fade_m": 3.251201863964262,
+          "phases": [
+            3.7558079619404077,
+            1.4677128126074193,
+            0.8182956323059548
+          ],
+          "target_area_m2": 813.7157832072072,
+          "id": 1,
+          "center": [
+            0.5,
+            -16.5
+          ],
+          "peak": 0.3642882216354088,
+          "area_m2": 813.25,
+          "actual_peak": 0.36428821086883545,
+          "v1_area_m2": 255.25,
+          "area_ratio": 3.186092066601371,
+          "bbox_width_m": 30.5,
+          "bbox_height_m": 36.5
+        }
+      ],
+      "v1_soft_area_m2": 255.25,
+      "start_eligible_m2": 635.25,
+      "goal_eligible_m2": 2016.75,
+      "placement_restart": 0,
+      "file": "L1_09.npz",
+      "sha256": "dbd81c10db4a03d3a02c551416227377908fce64bcb4779db21e04c33322f8f0",
+      "fields": {
+        "H": "bc9cacc819e856a393ecccf068d97c18eb18fcf5b47f61cd7120141c38882a96",
+        "soft": "7b8044b13734845589da5f63b1f52153bc6204bbd0f9819417e8474d0b460967",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "3f112c12dbb7e4be61a73af5cd89db52c42eede74cac366434d450e8aa1ad8d7"
+      },
+      "soft_area_m2": 813.25,
+      "critical_area_m2": 0.0
+    },
+    {
+      "id": "L1_10",
+      "level": 1,
+      "number": 10,
+      "map_seed": 2026121109,
+      "patches": [
+        {
+          "shape": "irregular_blob",
+          "radii": [
+            17.283142869928927,
+            19.11072193422202
+          ],
+          "angle_rad": 1.496919967748478,
+          "fade_m": 3.7995444606291593,
+          "phases": [
+            3.6019138838453597,
+            3.612063403832498,
+            0.14017253068977023
+          ],
+          "target_area_m2": 1073.453346994092,
+          "id": 1,
+          "center": [
+            -12.0,
+            14.5
+          ],
+          "peak": 0.44934675418277154,
+          "area_m2": 1059.5,
+          "actual_peak": 0.44934675097465515,
+          "v1_area_m2": 166.0,
+          "area_ratio": 6.382530120481928,
+          "bbox_width_m": 42.0,
+          "bbox_height_m": 37.5
+        }
+      ],
+      "v1_soft_area_m2": 166.0,
+      "start_eligible_m2": 423.5,
+      "goal_eligible_m2": 2238.75,
+      "placement_restart": 0,
+      "file": "L1_10.npz",
+      "sha256": "d656082424e8abe4d319be05f1810d67beb87501e33b905fd56b9d1fce9263e6",
+      "fields": {
+        "H": "26e962bcb3abeb2bff458d1f2c3b96a1a978b2acd74b86985f6fa89dd82a6f3a",
+        "soft": "e3566a30dd2a7f18a33a1399833dd49f535827fed1e6b76ce1952d498a06fa38",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "552471511f1adf27442975b3da9e3b299a1f589bea2d7192298d5676be6bcf25"
+      },
+      "soft_area_m2": 1059.5,
+      "critical_area_m2": 0.0
+    },
+    {
+      "id": "L1_11",
+      "level": 1,
+      "number": 11,
+      "map_seed": 2026121110,
+      "patches": [
+        {
+          "shape": "crescent",
+          "radii": [
+            20.88654994615258,
+            20.653694422624454
+          ],
+          "angle_rad": -1.1591283591114305,
+          "fade_m": 3.048108377688782,
+          "phases": [
+            5.113891433539401,
+            5.779369489521846,
+            2.034111009940565
+          ],
+          "target_area_m2": 839.5758064635057,
+          "id": 1,
+          "center": [
+            -15.5,
+            12.0
+          ],
+          "peak": 0.44488571660398346,
+          "area_m2": 841.0,
+          "actual_peak": 0.4448857307434082,
+          "v1_area_m2": 113.5,
+          "area_ratio": 7.409691629955947,
+          "bbox_width_m": 41.5,
+          "bbox_height_m": 41.0
+        }
+      ],
+      "v1_soft_area_m2": 113.5,
+      "start_eligible_m2": 274.0,
+      "goal_eligible_m2": 2535.75,
+      "placement_restart": 0,
+      "file": "L1_11.npz",
+      "sha256": "09d7994208980e68e8c46a3d0dc9f938fbb11fa471d7726fdb5749c192e6c770",
+      "fields": {
+        "H": "e90eb3048a4d2dd4bf996d78fb68d24cff589fcaf92faa7dc587738e039cf810",
+        "soft": "dc6d00c1cbe21238ec9d2af745a4dc5302cff066ee62a5e4575bc3d7bd7ae79c",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "8e6e8cc261490b9aaa5457aaf4f5c58917db82ca7655880d947ecffff7123536"
+      },
+      "soft_area_m2": 841.0,
+      "critical_area_m2": 0.0
+    },
+    {
+      "id": "L1_12",
+      "level": 1,
+      "number": 12,
+      "map_seed": 2026121111,
+      "patches": [
+        {
+          "shape": "lobed_blob",
+          "radii": [
+            17.406545166432927,
+            17.468500110052478
+          ],
+          "angle_rad": -0.3117100424527557,
+          "fade_m": 4.175661636705261,
+          "phases": [
+            2.7368065541121434,
+            4.000201512564001,
+            4.661020355141112
+          ],
+          "target_area_m2": 857.8024762055788,
+          "id": 1,
+          "center": [
+            12.5,
+            -17.0
+          ],
+          "peak": 0.4564790902324327,
+          "area_m2": 856.25,
+          "actual_peak": 0.45647910237312317,
+          "v1_area_m2": 253.5,
+          "area_ratio": 3.3777120315581852,
+          "bbox_width_m": 37.0,
+          "bbox_height_m": 30.5
+        }
+      ],
+      "v1_soft_area_m2": 253.5,
+      "start_eligible_m2": 635.25,
+      "goal_eligible_m2": 1929.0,
+      "placement_restart": 0,
+      "file": "L1_12.npz",
+      "sha256": "2dad850484e9de4c40793742d35685a47e1e2262fa691f2b58a2de3ed5e2ff92",
+      "fields": {
+        "H": "4f5f2cd1780a9483b924d96c79ac9587a6770cd7e269a0da0836721fce8bd472",
+        "soft": "5f5544123cc09e0ad7fcd3e1943078df007ed754dcd1c8043cfe062105440545",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "eb6b71dcd5fe3a4cd6528090600a980d520ae96585ca6dddb15a4aa0205a9e3a"
+      },
+      "soft_area_m2": 856.25,
+      "critical_area_m2": 0.0
+    },
+    {
+      "id": "L2_01",
+      "level": 2,
+      "number": 1,
+      "map_seed": 2026121112,
+      "patches": [
+        {
+          "shape": "ellipse",
+          "radii": [
+            15.481870890409459,
+            18.026681380650274
+          ],
+          "angle_rad": -2.079558230059156,
+          "fade_m": 3.177817388836123,
+          "phases": [
+            5.115932265443849,
+            5.339356624528898,
+            1.6635829044325399
+          ],
+          "target_area_m2": 876.7768951939879,
+          "id": 1,
+          "center": [
+            18.5,
+            17.5
+          ],
+          "peak": 0.7212498502281753,
+          "area_m2": 877.75,
+          "actual_peak": 0.7212498784065247,
+          "v1_area_m2": 222.0,
+          "area_ratio": 3.953828828828829,
+          "bbox_width_m": 34.5,
+          "bbox_height_m": 32.5
+        }
+      ],
+      "v1_soft_area_m2": 222.0,
+      "start_eligible_m2": 635.25,
+      "goal_eligible_m2": 1938.75,
+      "placement_restart": 0,
+      "file": "L2_01.npz",
+      "sha256": "a961ca2a2ba36bfd701059ef808b2c495aa1a192cdc9694f206d4a591507fb6e",
+      "fields": {
+        "H": "48aba43562f0f3fae69b45aee240104237b146a457070eb1b98a63c50fa0feed",
+        "soft": "f9676396e1472763ae0bdf98713c2a26894ca62994862f2c63560887316aabe8",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "cfced85e7bbc9057153dddcf93beeadc7b9a4742f62b4316ba9927fd0878f799"
+      },
+      "soft_area_m2": 877.75,
+      "critical_area_m2": 0.0
+    },
+    {
+      "id": "L2_02",
+      "level": 2,
+      "number": 2,
+      "map_seed": 2026121113,
+      "patches": [
+        {
+          "shape": "rectangle",
+          "radii": [
+            8.457763072747133,
+            24.62099757754705
+          ],
+          "angle_rad": -0.07727455320648555,
+          "fade_m": 3.3410663249607366,
+          "phases": [
+            4.171136060237908,
+            0.16385775408552425,
+            2.8653665782377624
+          ],
+          "target_area_m2": 832.9542565022962,
+          "id": 1,
+          "center": [
+            22.0,
+            11.0
+          ],
+          "peak": 0.6124559206635349,
+          "area_m2": 833.75,
+          "actual_peak": 0.6124559044837952,
+          "v1_area_m2": 271.0,
+          "area_ratio": 3.0765682656826567,
+          "bbox_width_m": 20.5,
+          "bbox_height_m": 50.5
+        }
+      ],
+      "v1_soft_area_m2": 271.0,
+      "start_eligible_m2": 635.25,
+      "goal_eligible_m2": 1968.75,
+      "placement_restart": 0,
+      "file": "L2_02.npz",
+      "sha256": "5bbb0821a7f629c5f5545f109dd778b4e1499d194e0c14597fa72c83b6fc726d",
+      "fields": {
+        "H": "d2f26f506a9ac5f5322a80be357058fa85cdc1d7826b7f3e39df83444a2b6ce9",
+        "soft": "79917e3cad92b8f433230820faaa9f4e5fbeba8f1f3b6d7665e0d7944d632890",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "784e5cdf0eb940deb6212777a14120fa7c02dd78e10df9ca8012a6c046f77361"
+      },
+      "soft_area_m2": 833.75,
+      "critical_area_m2": 0.0
+    },
+    {
+      "id": "L2_03",
+      "level": 2,
+      "number": 3,
+      "map_seed": 2026121114,
+      "patches": [
+        {
+          "shape": "hexagon",
+          "radii": [
+            17.35874664906526,
+            19.40110962221502
+          ],
+          "angle_rad": -1.4313858823431946,
+          "fade_m": 4.454431423214873,
+          "phases": [
+            6.145527227031986,
+            0.4813452750762748,
+            4.81079699261035
+          ],
+          "target_area_m2": 874.9517033779235,
+          "id": 1,
+          "center": [
+            -16.0,
+            -14.5
+          ],
+          "peak": 0.6110932484587736,
+          "area_m2": 875.25,
+          "actual_peak": 0.6110932230949402,
+          "v1_area_m2": 176.75,
+          "area_ratio": 4.951909476661952,
+          "bbox_width_m": 38.5,
+          "bbox_height_m": 32.5
+        }
+      ],
+      "v1_soft_area_m2": 176.75,
+      "start_eligible_m2": 376.75,
+      "goal_eligible_m2": 2467.5,
+      "placement_restart": 0,
+      "file": "L2_03.npz",
+      "sha256": "e251b2fb5408e7907d01e230a71ccce066d82baba07530ba8a3b265d4b901f49",
+      "fields": {
+        "H": "3a04a67464749515c2134d8fce9d14402f0b76e5a81b5069c038ec00c2d3b9d5",
+        "soft": "39bdab28b3ef2b61e7ae93e9283f66c6d6488bee366a0366b762b16beeaa4e77",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "7259ba32208362ddb199d61eaeb35b4027c044b40ea6b95063b1b39a71c19087"
+      },
+      "soft_area_m2": 875.25,
+      "critical_area_m2": 0.0
+    },
+    {
+      "id": "L2_04",
+      "level": 2,
+      "number": 4,
+      "map_seed": 2026121115,
+      "patches": [
+        {
+          "shape": "irregular_blob",
+          "radii": [
+            16.803938911634567,
+            18.776656504242812
+          ],
+          "angle_rad": -1.3260096960101002,
+          "fade_m": 3.3390724138682972,
+          "phases": [
+            1.7039171204918557,
+            4.708593789463429,
+            0.6459121296173232
+          ],
+          "target_area_m2": 1025.4458138016369,
+          "id": 1,
+          "center": [
+            -16.5,
+            9.5
+          ],
+          "peak": 0.6983160048449293,
+          "area_m2": 1012.75,
+          "actual_peak": 0.6983159780502319,
+          "v1_area_m2": 181.75,
+          "area_ratio": 5.5722145804676755,
+          "bbox_width_m": 42.0,
+          "bbox_height_m": 38.0
+        }
+      ],
+      "v1_soft_area_m2": 181.75,
+      "start_eligible_m2": 283.0,
+      "goal_eligible_m2": 2439.25,
+      "placement_restart": 0,
+      "file": "L2_04.npz",
+      "sha256": "4788c88b641294c4df934377123ad6f404a1e2fc44292b05319d6baf927a966d",
+      "fields": {
+        "H": "0b0b319ced9d84f6136373def44ce028a8e90d1584baf50948169a10eff698b8",
+        "soft": "b615aa2b98ac9d347356db13a58c8110409b3a6a5590b09735bd9d97eec35d06",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "2a956e4dc5536629e941d2ef86520f4f1a96c8af84fc5835ecc01ff4fd9c2dee"
+      },
+      "soft_area_m2": 1012.75,
+      "critical_area_m2": 0.0
+    },
+    {
+      "id": "L2_05",
+      "level": 2,
+      "number": 5,
+      "map_seed": 2026121116,
+      "patches": [
+        {
+          "shape": "crescent",
+          "radii": [
+            20.400464096310483,
+            23.432974536899156
+          ],
+          "angle_rad": -0.4828771914588721,
+          "fade_m": 3.900608657372257,
+          "phases": [
+            1.3900231214156737,
+            3.654535679693291,
+            2.1628578390186806
+          ],
+          "target_area_m2": 931.08219918884,
+          "id": 1,
+          "center": [
+            5.0,
+            -11.5
+          ],
+          "peak": 0.735955154449183,
+          "area_m2": 933.75,
+          "actual_peak": 0.7359551787376404,
+          "v1_area_m2": 129.75,
+          "area_ratio": 7.196531791907514,
+          "bbox_width_m": 42.0,
+          "bbox_height_m": 45.5
+        }
+      ],
+      "v1_soft_area_m2": 129.75,
+      "start_eligible_m2": 635.25,
+      "goal_eligible_m2": 1912.75,
+      "placement_restart": 0,
+      "file": "L2_05.npz",
+      "sha256": "cc7288c837043ec956dd1a04ba95b8ba2a4a50b067c13bbcc8eccbfceed99ec9",
+      "fields": {
+        "H": "93f8ba5816effa2aeea3a19c6ee3da72ccb6876dd649328ccb0c08959b710b00",
+        "soft": "025a587171c86d8139a02d061bf2712b33c35f872cff0abbd79346586f25bcbe",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "3190727be1f5e8fed54be938e0ca7aa02fd2a29b64b53929fdaf4176661127e6"
+      },
+      "soft_area_m2": 933.75,
+      "critical_area_m2": 0.0
+    },
+    {
+      "id": "L2_06",
+      "level": 2,
+      "number": 6,
+      "map_seed": 2026121117,
+      "patches": [
+        {
+          "shape": "lobed_blob",
+          "radii": [
+            18.61341891385379,
+            19.193139997065504
+          ],
+          "angle_rad": -1.2329153706859741,
+          "fade_m": 3.8191870393639022,
+          "phases": [
+            1.786692054009588,
+            3.30046191509554,
+            5.697500089924649
+          ],
+          "target_area_m2": 1007.4724362259951,
+          "id": 1,
+          "center": [
+            -4.5,
+            -13.0
+          ],
+          "peak": 0.7345954386602352,
+          "area_m2": 1005.5,
+          "actual_peak": 0.7345954179763794,
+          "v1_area_m2": 196.25,
+          "area_ratio": 5.123566878980892,
+          "bbox_width_m": 36.5,
+          "bbox_height_m": 37.0
+        }
+      ],
+      "v1_soft_area_m2": 196.25,
+      "start_eligible_m2": 631.25,
+      "goal_eligible_m2": 2014.5,
+      "placement_restart": 0,
+      "file": "L2_06.npz",
+      "sha256": "4829a6b6643ee837ba0a5b7c4d325205a12cc3b6caa426ef64047f735cf13b0a",
+      "fields": {
+        "H": "234a2a6c67bea999160b4ba0a0e7fa9c64c1abd31e7d24e30606b51d104528a5",
+        "soft": "ae3be8243e0b95aa8d85f7a6d0cd8d8b0cfbaf1c962adbd57d1fc708c81b0708",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "eb40b4db90190a80cbfb921053f6f26592eb8a67a8de2da3b2e8edd43c6a8f90"
+      },
+      "soft_area_m2": 1005.5,
+      "critical_area_m2": 0.0
+    },
+    {
+      "id": "L2_07",
+      "level": 2,
+      "number": 7,
+      "map_seed": 2026121118,
+      "patches": [
+        {
+          "shape": "ellipse",
+          "radii": [
+            17.594819063492867,
+            17.079538328769782
+          ],
+          "angle_rad": -1.3303593568256777,
+          "fade_m": 3.3610983693347425,
+          "phases": [
+            1.3491885096183474,
+            4.547926146878533,
+            0.9676980596548996
+          ],
+          "target_area_m2": 944.084364408279,
+          "id": 1,
+          "center": [
+            -2.5,
+            17.0
+          ],
+          "peak": 0.6487180317781971,
+          "area_m2": 945.75,
+          "actual_peak": 0.6487180590629578,
+          "v1_area_m2": 209.5,
+          "area_ratio": 4.514319809069212,
+          "bbox_width_m": 34.5,
+          "bbox_height_m": 35.5
+        }
+      ],
+      "v1_soft_area_m2": 209.5,
+      "start_eligible_m2": 635.25,
+      "goal_eligible_m2": 2023.0,
+      "placement_restart": 0,
+      "file": "L2_07.npz",
+      "sha256": "e2b208a0290f79c83555700eacee2568c44ff536739ac7de50dc6d0e0c13c52f",
+      "fields": {
+        "H": "2618256f0cd3ddde40115b58c2133fe51a67d289bcfa33e9ac884755c37bbeb4",
+        "soft": "0863da8163fde6151f67061b815a3d8ddb2efd78c439da9dcdd62b32eb4fcceb",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "ddaf3cf32603596aa7add41bde5d3fd973097f09a874a79330342f6d99b7a4f9"
+      },
+      "soft_area_m2": 945.75,
+      "critical_area_m2": 0.0
+    },
+    {
+      "id": "L2_08",
+      "level": 2,
+      "number": 8,
+      "map_seed": 2026121119,
+      "patches": [
+        {
+          "shape": "rectangle",
+          "radii": [
+            8.792655128038506,
+            22.759082064677703
+          ],
+          "angle_rad": -0.027463403919313276,
+          "fade_m": 3.433103158599145,
+          "phases": [
+            5.403119960940945,
+            0.3719252638223663,
+            0.3851447820251868
+          ],
+          "target_area_m2": 800.4510385017503,
+          "id": 1,
+          "center": [
+            -16.5,
+            13.5
+          ],
+          "peak": 0.6032275264828582,
+          "area_m2": 799.75,
+          "actual_peak": 0.6032275557518005,
+          "v1_area_m2": 196.25,
+          "area_ratio": 4.07515923566879,
+          "bbox_width_m": 18.5,
+          "bbox_height_m": 45.5
+        }
+      ],
+      "v1_soft_area_m2": 196.25,
+      "start_eligible_m2": 488.5,
+      "goal_eligible_m2": 2616.75,
+      "placement_restart": 0,
+      "file": "L2_08.npz",
+      "sha256": "ffa53535ca9b8971ce5591cdd4cdfcb3e3fdbafd3eea764533601f35d2651cbf",
+      "fields": {
+        "H": "9b4487cb6ea7071e5951b91c18efa017294d05dc336c8b42c4a79e46f66244d1",
+        "soft": "f7979adcaa02176933805a0ce55fed29d710e81367062b196e08cf9355e4934a",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "76ee3c4676ffa66b3711d3d9d937db72cbc0c46d402da34c7519a8356aef91a6"
+      },
+      "soft_area_m2": 799.75,
+      "critical_area_m2": 0.0
+    },
+    {
+      "id": "L2_09",
+      "level": 2,
+      "number": 9,
+      "map_seed": 2026121120,
+      "patches": [
+        {
+          "shape": "hexagon",
+          "radii": [
+            19.297330653438134,
+            18.759893822464115
+          ],
+          "angle_rad": 2.91471527822016,
+          "fade_m": 3.084983085385171,
+          "phases": [
+            1.2929910276302774,
+            4.734067183992343,
+            1.7057274947174212
+          ],
+          "target_area_m2": 940.5172409520208,
+          "id": 1,
+          "center": [
+            -0.5,
+            14.0
+          ],
+          "peak": 0.7305761596726242,
+          "area_m2": 940.25,
+          "actual_peak": 0.7305761575698853,
+          "v1_area_m2": 231.0,
+          "area_ratio": 4.07034632034632,
+          "bbox_width_m": 36.5,
+          "bbox_height_m": 36.5
+        }
+      ],
+      "v1_soft_area_m2": 231.0,
+      "start_eligible_m2": 635.25,
+      "goal_eligible_m2": 1894.25,
+      "placement_restart": 0,
+      "file": "L2_09.npz",
+      "sha256": "f31472a6f41f079d7b4242f76e6f780252855b602004ba1f9dcd6a8dce207eb4",
+      "fields": {
+        "H": "39a9e1faaaf74a9fdd6c9a7f3d60b134376cfa4858fb176ec698ed0b36ec2f30",
+        "soft": "089edbf96f56263268e221df15f27f01ec61d3cb9496fa7d5fe6efdcf94c68dd",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "cf0898fee7d3eecc2243445198d0692c007351086aa88e1a2e9f32da7562a142"
+      },
+      "soft_area_m2": 940.25,
+      "critical_area_m2": 0.0
+    },
+    {
+      "id": "L2_10",
+      "level": 2,
+      "number": 10,
+      "map_seed": 2026121121,
+      "patches": [
+        {
+          "shape": "irregular_blob",
+          "radii": [
+            16.97145940893951,
+            15.62773426896049
+          ],
+          "angle_rad": -2.2586303311831104,
+          "fade_m": 4.561421780207929,
+          "phases": [
+            3.1563115505549812,
+            3.1449189592772657,
+            0.6237789833276804
+          ],
+          "target_area_m2": 861.9827378479067,
+          "id": 1,
+          "center": [
+            19.5,
+            -15.5
+          ],
+          "peak": 0.6986283375359696,
+          "area_m2": 852.0,
+          "actual_peak": 0.6986283659934998,
+          "v1_area_m2": 256.75,
+          "area_ratio": 3.31840311587147,
+          "bbox_width_m": 33.5,
+          "bbox_height_m": 40.5
+        }
+      ],
+      "v1_soft_area_m2": 256.75,
+      "start_eligible_m2": 635.25,
+      "goal_eligible_m2": 1949.0,
+      "placement_restart": 0,
+      "file": "L2_10.npz",
+      "sha256": "049ee39b7ea46ec9280d20ad1751308dfbf1588b5dfbed279980d22057cd9653",
+      "fields": {
+        "H": "5204677ef622e515befeb08bb0d68a267f995248fc62ae34515f6fd6ad0430e1",
+        "soft": "51744b293362e624f08be59be68e276d410b091cca89ca8e8cbae466392b59fa",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "25d2e978d5e0967e22fe51c5817becf76eaa35a194e8bce69a5a6687175f6a09"
+      },
+      "soft_area_m2": 852.0,
+      "critical_area_m2": 0.0
+    },
+    {
+      "id": "L2_11",
+      "level": 2,
+      "number": 11,
+      "map_seed": 2026121122,
+      "patches": [
+        {
+          "shape": "crescent",
+          "radii": [
+            20.023856917214182,
+            26.29130140022923
+          ],
+          "angle_rad": -1.9968373479256043,
+          "fade_m": 3.614731161983453,
+          "phases": [
+            0.5240235562240264,
+            1.3200041111273781,
+            6.125602360729552
+          ],
+          "target_area_m2": 1025.2429733490617,
+          "id": 1,
+          "center": [
+            -11.0,
+            -15.5
+          ],
+          "peak": 0.6469715527153175,
+          "area_m2": 1027.25,
+          "actual_peak": 0.6469715237617493,
+          "v1_area_m2": 219.75,
+          "area_ratio": 4.674630261660979,
+          "bbox_width_m": 50.5,
+          "bbox_height_m": 42.0
+        }
+      ],
+      "v1_soft_area_m2": 219.75,
+      "start_eligible_m2": 409.5,
+      "goal_eligible_m2": 2177.5,
+      "placement_restart": 0,
+      "file": "L2_11.npz",
+      "sha256": "ff6ae1ec87c2269b458e1bb289ff8494c667b3129c727030ea32a7057410038f",
+      "fields": {
+        "H": "b43f141939c9785716ac9d210b03314ebb92ecc21c0d5cf9fb213f20981ae194",
+        "soft": "67d2395dcc8dd280d2c2f8922a5d6d2182855074ef6b4c54a26270fbf74e404d",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "48882893e0be888dab007924e43bbb34b44673165f2611f990772b65d2227915"
+      },
+      "soft_area_m2": 1027.25,
+      "critical_area_m2": 0.0
+    },
+    {
+      "id": "L2_12",
+      "level": 2,
+      "number": 12,
+      "map_seed": 2026121123,
+      "patches": [
+        {
+          "shape": "lobed_blob",
+          "radii": [
+            17.679350078332668,
+            20.782877275450506
+          ],
+          "angle_rad": 2.5975715026739445,
+          "fade_m": 3.759261508335316,
+          "phases": [
+            0.5395705793593869,
+            5.625002864504592,
+            6.234602814274875
+          ],
+          "target_area_m2": 1036.2291708668001,
+          "id": 1,
+          "center": [
+            17.5,
+            -15.5
+          ],
+          "peak": 0.773642684949906,
+          "area_m2": 1034.25,
+          "actual_peak": 0.7736426591873169,
+          "v1_area_m2": 267.0,
+          "area_ratio": 3.8735955056179776,
+          "bbox_width_m": 39.0,
+          "bbox_height_m": 34.0
+        }
+      ],
+      "v1_soft_area_m2": 267.0,
+      "start_eligible_m2": 635.25,
+      "goal_eligible_m2": 1726.75,
+      "placement_restart": 0,
+      "file": "L2_12.npz",
+      "sha256": "5122f9072b66d70e63307b26fbbbbf0916549ec7595dca4984bacd78393a902f",
+      "fields": {
+        "H": "ca80e0c270dc418ace590d3c2b9640de18c597f04b7cf7ca2fb1ec3612df6635",
+        "soft": "ab6cd6c3b13490125dae76b2b8d9e41e36225860dfcad96efa854e1bc9a423a5",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "221c85cd520d59a3a16c187b374fa49a10577ed36af8f403b45a99904778652f"
+      },
+      "soft_area_m2": 1034.25,
+      "critical_area_m2": 0.0
+    },
+    {
+      "id": "L3_01",
+      "level": 3,
+      "number": 1,
+      "map_seed": 2026121124,
+      "patches": [
+        {
+          "shape": "ellipse",
+          "radii": [
+            17.2444112142168,
+            17.364925843194047
+          ],
+          "angle_rad": -1.8946784046753153,
+          "fade_m": 4.500479507157381,
+          "phases": [
+            5.92476027491068,
+            2.131261753226064,
+            2.0999667700412985
+          ],
+          "target_area_m2": 940.7433917133152,
+          "id": 1,
+          "center": [
+            19.0,
+            -11.5
+          ],
+          "peak": 0.9418395665790668,
+          "area_m2": 941.25,
+          "actual_peak": 0.9418395757675171,
+          "v1_area_m2": 129.5,
+          "area_ratio": 7.268339768339768,
+          "bbox_width_m": 34.5,
+          "bbox_height_m": 34.5
+        }
+      ],
+      "v1_soft_area_m2": 129.5,
+      "start_eligible_m2": 635.25,
+      "goal_eligible_m2": 1847.5,
+      "placement_restart": 0,
+      "file": "L3_01.npz",
+      "sha256": "7fcdbd46684e6a9fecba96cf1fa4a89a47955e9612c9853383a73f84f9637a06",
+      "fields": {
+        "H": "27ea32f241bc3e99f7863c4bc2f26f2c1d006753e46987e1602937dc00626160",
+        "soft": "6130da3d3145abe22961de93babe347f39115e9b56b3545758dddf7f31f85b4d",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "31d1c542b816057a86337f290ee32bbe045b28ad900d67ac44b462164132e62e"
+      },
+      "soft_area_m2": 941.25,
+      "critical_area_m2": 538.5
+    },
+    {
+      "id": "L3_02",
+      "level": 3,
+      "number": 2,
+      "map_seed": 2026121125,
+      "patches": [
+        {
+          "shape": "rectangle",
+          "radii": [
+            9.389528696636411,
+            25.322756624107807
+          ],
+          "angle_rad": -0.10925732114439608,
+          "fade_m": 4.583616557661735,
+          "phases": [
+            1.6228807189130572,
+            2.5341838192900408,
+            3.499000300687686
+          ],
+          "target_area_m2": 951.075,
+          "id": 1,
+          "center": [
+            -12.5,
+            -10.0
+          ],
+          "peak": 0.9620886425698099,
+          "area_m2": 951.25,
+          "actual_peak": 0.9620886445045471,
+          "v1_area_m2": 352.25,
+          "area_ratio": 2.7004968062455643,
+          "bbox_width_m": 24.5,
+          "bbox_height_m": 52.5
+        }
+      ],
+      "v1_soft_area_m2": 352.25,
+      "start_eligible_m2": 607.5,
+      "goal_eligible_m2": 2352.0,
+      "placement_restart": 0,
+      "file": "L3_02.npz",
+      "sha256": "f3de3c60826392b44650b599e01ccfd674da34ce29d8bbc32dc7afbea6970fa5",
+      "fields": {
+        "H": "8c85c6e4fc38db0fabf337ffb8d804598c019811dd9ad394bafa4927f8513614",
+        "soft": "f3b923ccd3fca6f3dab28ac9effd90995a7d91f725beb452e09318507f1dd272",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "a617f1b2f77975a79ca589dc96317652da0b37511d872e24b1df47c000de9a56"
+      },
+      "soft_area_m2": 951.25,
+      "critical_area_m2": 432.25
+    },
+    {
+      "id": "L3_03",
+      "level": 3,
+      "number": 3,
+      "map_seed": 2026121126,
+      "patches": [
+        {
+          "shape": "hexagon",
+          "radii": [
+            18.906617398908768,
+            21.910954149667766
+          ],
+          "angle_rad": -0.5504994084931178,
+          "fade_m": 3.4431043246090254,
+          "phases": [
+            2.299965585487912,
+            5.27587289303416,
+            3.9337333571824122
+          ],
+          "target_area_m2": 1076.2527460233766,
+          "id": 1,
+          "center": [
+            1.5,
+            17.5
+          ],
+          "peak": 0.9367378183200391,
+          "area_m2": 1076.75,
+          "actual_peak": 0.9367378354072571,
+          "v1_area_m2": 155.25,
+          "area_ratio": 6.935587761674718,
+          "bbox_width_m": 39.5,
+          "bbox_height_m": 37.5
+        }
+      ],
+      "v1_soft_area_m2": 155.25,
+      "start_eligible_m2": 635.25,
+      "goal_eligible_m2": 1834.25,
+      "placement_restart": 0,
+      "file": "L3_03.npz",
+      "sha256": "153c9120928f87c6e804cc41216444699193c551a7c9b8b9218057784210ed45",
+      "fields": {
+        "H": "e447e03e987b7fc243ba4b028b2423f6063802a00173c420d0bd1a40c7c34a8a",
+        "soft": "dc8af67f51c3360e4921454cff5f4edfe0602c38648e58cd94265b5a3c4f70bd",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "37adffdbc87e0a21d4cb755d0f478b0dde9a7a0e016327285d7bc530e8f72a81"
+      },
+      "soft_area_m2": 1076.75,
+      "critical_area_m2": 662.5
+    },
+    {
+      "id": "L3_04",
+      "level": 3,
+      "number": 4,
+      "map_seed": 2026121127,
+      "patches": [
+        {
+          "shape": "irregular_blob",
+          "radii": [
+            16.074243120653247,
+            15.910338618376644
+          ],
+          "angle_rad": -0.9886580687990829,
+          "fade_m": 4.580401041877419,
+          "phases": [
+            1.0289947749335722,
+            3.6548375770676915,
+            3.0201735371222598
+          ],
+          "target_area_m2": 819.6331495857238,
+          "id": 1,
+          "center": [
+            2.5,
+            9.5
+          ],
+          "peak": 0.9498225790397479,
+          "area_m2": 820.0,
+          "actual_peak": 0.9498226046562195,
+          "v1_area_m2": 150.0,
+          "area_ratio": 5.466666666666667,
+          "bbox_width_m": 32.5,
+          "bbox_height_m": 38.5
+        }
+      ],
+      "v1_soft_area_m2": 150.0,
+      "start_eligible_m2": 635.25,
+      "goal_eligible_m2": 1938.75,
+      "placement_restart": 0,
+      "file": "L3_04.npz",
+      "sha256": "7e20c7fa36b7a59a25dc917cdf7b0357f8c5d991e62bcfe861c1e6afed7638f7",
+      "fields": {
+        "H": "2ef837adf550245225aa38126a384477f7a05ea556cd4dca7ed678b53f630600",
+        "soft": "cb65d254b0aa551fa8f6d9e20be4a16a5d9ef106373109adf78d5201fc3ce607",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "7514025c017367adbba481133b18ac9a9dcbc312e5cce7402b99a98664298ef8"
+      },
+      "soft_area_m2": 820.0,
+      "critical_area_m2": 394.0
+    },
+    {
+      "id": "L3_05",
+      "level": 3,
+      "number": 5,
+      "map_seed": 2026121128,
+      "patches": [
+        {
+          "shape": "crescent",
+          "radii": [
+            21.242603556950552,
+            21.457024835164507
+          ],
+          "angle_rad": -1.183470986873573,
+          "fade_m": 3.8196832814247474,
+          "phases": [
+            1.0879634636926165,
+            5.833998108183051,
+            5.507428125041795
+          ],
+          "target_area_m2": 886.9830283451802,
+          "id": 1,
+          "center": [
+            15.0,
+            -10.0
+          ],
+          "peak": 0.9217714358659181,
+          "area_m2": 887.75,
+          "actual_peak": 0.9217714071273804,
+          "v1_area_m2": 92.75,
+          "area_ratio": 9.571428571428571,
+          "bbox_width_m": 42.5,
+          "bbox_height_m": 42.0
+        }
+      ],
+      "v1_soft_area_m2": 92.75,
+      "start_eligible_m2": 635.25,
+      "goal_eligible_m2": 1832.25,
+      "placement_restart": 0,
+      "file": "L3_05.npz",
+      "sha256": "4d5167b856368962047a28f7736266453a4369fec325f4de955b1dcc3468079d",
+      "fields": {
+        "H": "9197a7826f2db03c7afbe3a8c7f82f6025b4a09844c09a5c19a2331461a87709",
+        "soft": "d272990d406ca545468e0fd3e5e4300af27d6eceffffd98614574212402a0007",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "13f141c5a5446451ed5957727c932aede82e6520abda57ebf727c060e2d11458"
+      },
+      "soft_area_m2": 887.75,
+      "critical_area_m2": 363.5
+    },
+    {
+      "id": "L3_06",
+      "level": 3,
+      "number": 6,
+      "map_seed": 2026121129,
+      "patches": [
+        {
+          "shape": "lobed_blob",
+          "radii": [
+            16.13480114710582,
+            18.171756043777357
+          ],
+          "angle_rad": -2.2705148900974574,
+          "fade_m": 3.5597220593119188,
+          "phases": [
+            2.77894108918019,
+            0.7733673455004186,
+            1.9965968102123606
+          ],
+          "target_area_m2": 826.57357272267,
+          "id": 1,
+          "center": [
+            -6.0,
+            -18.0
+          ],
+          "peak": 0.9729678890307545,
+          "area_m2": 826.5,
+          "actual_peak": 0.9729678630828857,
+          "v1_area_m2": 175.0,
+          "area_ratio": 4.722857142857142,
+          "bbox_width_m": 30.0,
+          "bbox_height_m": 35.5
+        }
+      ],
+      "v1_soft_area_m2": 175.0,
+      "start_eligible_m2": 631.75,
+      "goal_eligible_m2": 2229.5,
+      "placement_restart": 0,
+      "file": "L3_06.npz",
+      "sha256": "5a1d0f19d424df311e6cc399e328c3c2d806a8961e73bad56b1c1bf661d1af10",
+      "fields": {
+        "H": "0bd8b8be7b9c99b72caa343abfa3226b151ad8bbf41c058b96bfd662ea59550b",
+        "soft": "dbda02debf7373bd92cbc561851dcda2e3b700ad63ec62f64fe33168f24dbfe7",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "8d72427cd76eae9ed4e17b745adf1ae91efaf632e59f20450eec144c763556de"
+      },
+      "soft_area_m2": 826.5,
+      "critical_area_m2": 525.75
+    },
+    {
+      "id": "L3_07",
+      "level": 3,
+      "number": 7,
+      "map_seed": 2026121130,
+      "patches": [
+        {
+          "shape": "ellipse",
+          "radii": [
+            17.320800832960945,
+            18.686670235626014
+          ],
+          "angle_rad": -0.5442971871177691,
+          "fade_m": 3.682786243955425,
+          "phases": [
+            4.081647036394874,
+            1.627133043103174,
+            6.261604544791028
+          ],
+          "target_area_m2": 1016.8333043718692,
+          "id": 1,
+          "center": [
+            -18.5,
+            14.0
+          ],
+          "peak": 0.9156768733267564,
+          "area_m2": 1017.75,
+          "actual_peak": 0.9156768918037415,
+          "v1_area_m2": 153.0,
+          "area_ratio": 6.651960784313726,
+          "bbox_width_m": 35.5,
+          "bbox_height_m": 36.5
+        }
+      ],
+      "v1_soft_area_m2": 153.0,
+      "start_eligible_m2": 293.75,
+      "goal_eligible_m2": 2496.75,
+      "placement_restart": 0,
+      "file": "L3_07.npz",
+      "sha256": "e644fd8c26914e37b4c90d62f07fba77a736907cee050ddef0dc39a304c1944d",
+      "fields": {
+        "H": "25b66a3919ae172a4c248e429cefaef3567491c876f9b83a2a7e67c4ea5c0336",
+        "soft": "88c31c790090ec87245f41d43f01c24e70ef4450eb3fd20ee2ac5e28eb72009b",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "cbd0fd53f05cafc8db6b1a244c7ac92bb3f669546bed4bd64ab3561589c965a6"
+      },
+      "soft_area_m2": 1017.75,
+      "critical_area_m2": 524.25
+    },
+    {
+      "id": "L3_08",
+      "level": 3,
+      "number": 8,
+      "map_seed": 2026121131,
+      "patches": [
+        {
+          "shape": "rectangle",
+          "radii": [
+            8.576381223377213,
+            26.504997733863714
+          ],
+          "angle_rad": -0.04313447611852317,
+          "fade_m": 4.402919322202149,
+          "phases": [
+            3.986450485591365,
+            5.060102904023493,
+            3.1762851405896595
+          ],
+          "target_area_m2": 909.2678595614574,
+          "id": 1,
+          "center": [
+            6.0,
+            -9.5
+          ],
+          "peak": 0.96188842045361,
+          "area_m2": 910.25,
+          "actual_peak": 0.9618884325027466,
+          "v1_area_m2": 333.25,
+          "area_ratio": 2.7314328582145535,
+          "bbox_width_m": 19.5,
+          "bbox_height_m": 53.5
+        }
+      ],
+      "v1_soft_area_m2": 333.25,
+      "start_eligible_m2": 635.25,
+      "goal_eligible_m2": 1899.0,
+      "placement_restart": 0,
+      "file": "L3_08.npz",
+      "sha256": "4f4b9a2eeaa614c0af91f80d2349edbdd2448bf32601097b34b475707a7148f6",
+      "fields": {
+        "H": "e14c6677c1dd6aa2c65e7d4f89abe9e79d54a455e10f953159e064852b9ce9b9",
+        "soft": "da2ce5a9d2da83df99cdd45004f37401cb1d207c277cb6734a80c1850b8c05b3",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "5ada31cfbd0310a869f04c6e648e7ccd367f6064997f8a029c6aef6db5210db2"
+      },
+      "soft_area_m2": 910.25,
+      "critical_area_m2": 414.5
+    },
+    {
+      "id": "L3_09",
+      "level": 3,
+      "number": 9,
+      "map_seed": 2026121132,
+      "patches": [
+        {
+          "shape": "hexagon",
+          "radii": [
+            20.766317506908845,
+            17.364696847081188
+          ],
+          "angle_rad": -0.03699695988342233,
+          "fade_m": 4.56009331377202,
+          "phases": [
+            3.227264591508284,
+            3.7532182652768546,
+            6.034844504172695
+          ],
+          "target_area_m2": 936.8408995417624,
+          "id": 1,
+          "center": [
+            13.0,
+            19.0
+          ],
+          "peak": 0.9393519750967015,
+          "area_m2": 937.25,
+          "actual_peak": 0.9393519759178162,
+          "v1_area_m2": 140.0,
+          "area_ratio": 6.694642857142857,
+          "bbox_width_m": 36.5,
+          "bbox_height_m": 34.5
+        }
+      ],
+      "v1_soft_area_m2": 140.0,
+      "start_eligible_m2": 635.25,
+      "goal_eligible_m2": 1863.75,
+      "placement_restart": 0,
+      "file": "L3_09.npz",
+      "sha256": "42f907b24d922b5e5e9aaf7686dc52253f4eba063a69188bc4998f2661f23edf",
+      "fields": {
+        "H": "a76dc48632950dc11e60d8b1ae74cf261a9e8de0b428f22c6c5741b48eef268b",
+        "soft": "62325f1c9f7ef975e29e102816c7abfc4a340e7a2caa5b65dfa0d58c07ec8e50",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "6b399e02760aa204144c2baae82ba0966d37bdfc3fc70be5adf24b1af10ea6b8"
+      },
+      "soft_area_m2": 937.25,
+      "critical_area_m2": 449.0
+    },
+    {
+      "id": "L3_10",
+      "level": 3,
+      "number": 10,
+      "map_seed": 2026121133,
+      "patches": [
+        {
+          "shape": "irregular_blob",
+          "radii": [
+            17.285204826036082,
+            15.376695429128375
+          ],
+          "angle_rad": -2.4575008284214688,
+          "fade_m": 4.581167408553506,
+          "phases": [
+            2.030329709057745,
+            5.291537600079113,
+            2.4305695871386437
+          ],
+          "target_area_m2": 863.8153226301845,
+          "id": 1,
+          "center": [
+            16.0,
+            15.0
+          ],
+          "peak": 0.9283579992574447,
+          "area_m2": 854.0,
+          "actual_peak": 0.9283580183982849,
+          "v1_area_m2": 248.25,
+          "area_ratio": 3.4400805639476335,
+          "bbox_width_m": 36.5,
+          "bbox_height_m": 34.0
+        }
+      ],
+      "v1_soft_area_m2": 248.25,
+      "start_eligible_m2": 635.25,
+      "goal_eligible_m2": 1874.75,
+      "placement_restart": 0,
+      "file": "L3_10.npz",
+      "sha256": "7b30c8c321c4c63dce75817b87074bff2f94f97a5447277da534d35d5b3bbf50",
+      "fields": {
+        "H": "2cf0620ef2e15ac589a0ce593b6e4a0df4af39cf76c3627d54d093d370ffb1ab",
+        "soft": "d6dbdc06855623d838079ec6ac5e4ef13fe507a1be325df00de6dc3029e4de81",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "8f81e96abdea0bcebfca1e665a7d54bee1b0e40249f45f584976d8aee8c715d3"
+      },
+      "soft_area_m2": 854.0,
+      "critical_area_m2": 375.75
+    },
+    {
+      "id": "L3_11",
+      "level": 3,
+      "number": 11,
+      "map_seed": 2026121134,
+      "patches": [
+        {
+          "shape": "crescent",
+          "radii": [
+            21.444201864853913,
+            22.58739649840622
+          ],
+          "angle_rad": -2.4096718894208156,
+          "fade_m": 3.0703756468756107,
+          "phases": [
+            2.494932925356935,
+            2.482217556378228,
+            1.895540035982145
+          ],
+          "target_area_m2": 945.0766159208104,
+          "id": 1,
+          "center": [
+            -14.5,
+            -14.0
+          ],
+          "peak": 0.9487959690695194,
+          "area_m2": 942.5,
+          "actual_peak": 0.9487959742546082,
+          "v1_area_m2": 109.75,
+          "area_ratio": 8.5876993166287,
+          "bbox_width_m": 43.5,
+          "bbox_height_m": 44.5
+        }
+      ],
+      "v1_soft_area_m2": 109.75,
+      "start_eligible_m2": 466.0,
+      "goal_eligible_m2": 2172.0,
+      "placement_restart": 0,
+      "file": "L3_11.npz",
+      "sha256": "25bb2728c74d965c463f6d33a35c0d8d6b44ac27e4de34aaa5d7e7a1233466f1",
+      "fields": {
+        "H": "aeee406630f8d5dc9f6e8592df887544426e04013764a4d4b27ec052d149b754",
+        "soft": "71e34b55a22051491e589997ec464e3eaa4eb16d667d7ed42a9cbf6198220971",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "9c64eb6b70ed71dfcffcec403c12a2c3d5c49c561b59ce74aa0137f690e02a8b"
+      },
+      "soft_area_m2": 942.5,
+      "critical_area_m2": 520.5
+    },
+    {
+      "id": "L3_12",
+      "level": 3,
+      "number": 12,
+      "map_seed": 2026121135,
+      "patches": [
+        {
+          "shape": "lobed_blob",
+          "radii": [
+            17.475709743013397,
+            21.772131134971243
+          ],
+          "angle_rad": 1.25810999337146,
+          "fade_m": 4.200115446283618,
+          "phases": [
+            0.5797896477161949,
+            3.53730701926039,
+            4.959581375775863
+          ],
+          "target_area_m2": 1071.2320326203712,
+          "id": 1,
+          "center": [
+            -18.5,
+            14.0
+          ],
+          "peak": 0.9447101490008192,
+          "area_m2": 1072.75,
+          "actual_peak": 0.9447101354598999,
+          "v1_area_m2": 144.5,
+          "area_ratio": 7.423875432525952,
+          "bbox_width_m": 38.0,
+          "bbox_height_m": 38.5
+        }
+      ],
+      "v1_soft_area_m2": 144.5,
+      "start_eligible_m2": 299.75,
+      "goal_eligible_m2": 2458.0,
+      "placement_restart": 0,
+      "file": "L3_12.npz",
+      "sha256": "cce7e115246add33c782acdec7c9d317cbabab3ee91d0fc0a86efec152c170c2",
+      "fields": {
+        "H": "c2929d266ab5fabf8835e45b82c7e39595c914600bfd4b7ccdea4981b59b0c4b",
+        "soft": "8d49eff6b3f4f7ccb4b3b71e70c6d93356936fdecfeb14ebfb6aec79f17a407b",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "f98d32d78eef7e4c93c5f68c6beb8f6316590a0e2209b2ff9e5d1fab8165d0ac"
+      },
+      "soft_area_m2": 1072.75,
+      "critical_area_m2": 668.0
+    },
+    {
+      "id": "L4_01",
+      "level": 4,
+      "number": 1,
+      "map_seed": 2026121136,
+      "patches": [
+        {
+          "shape": "ellipse",
+          "radii": [
+            13.562600117650733,
+            15.328533831753596
+          ],
+          "angle_rad": 1.3414574642260213,
+          "fade_m": 2.532971580823731,
+          "phases": [
+            1.7177027848794506,
+            4.857058017766361,
+            3.4340601066286833
+          ],
+          "target_area_m2": 653.1206970741622,
+          "id": 1,
+          "center": [
+            18.5,
+            4.5
+          ],
+          "peak": 0.40595999441156017,
+          "area_m2": 652.75,
+          "actual_peak": 0.40595999360084534,
+          "v1_area_m2": 74.75,
+          "area_ratio": 8.732441471571907,
+          "bbox_width_m": 30.5,
+          "bbox_height_m": 27.5
+        },
+        {
+          "shape": "rectangle",
+          "radii": [
+            7.510756179070007,
+            21.40664391412702
+          ],
+          "angle_rad": 0.10054999740267145,
+          "fade_m": 2.9762318276187005,
+          "phases": [
+            5.228007166302911,
+            3.9155604358430187,
+            4.991449012425975
+          ],
+          "target_area_m2": 643.1203322047235,
+          "id": 2,
+          "center": [
+            -16.5,
+            -2.5
+          ],
+          "peak": 0.7697383759084355,
+          "area_m2": 643.25,
+          "actual_peak": 0.7697383761405945,
+          "v1_area_m2": 193.75,
+          "area_ratio": 3.32,
+          "bbox_width_m": 19.5,
+          "bbox_height_m": 44.5
+        }
+      ],
+      "v1_soft_area_m2": 268.5,
+      "start_eligible_m2": 509.25,
+      "goal_eligible_m2": 1869.0,
+      "placement_restart": 2,
+      "file": "L4_01.npz",
+      "sha256": "7ddaefe1615eefe841bc009a86e98b002d413219907c4b459a5334b027861a5e",
+      "fields": {
+        "H": "33ee6c71c62a7e9eb3a39b70e602d5b8ce7b101e692501109a63d1a64df8e07e",
+        "soft": "0305afe966ab86e8edb2a446bae5965e91d68def91b6a48af705c06e6a17a744",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "3beb70b53161dc1aa14a5882de6fc6d80de32223bddfcc5f6f87d802ea80f4aa"
+      },
+      "soft_area_m2": 1296.0,
+      "critical_area_m2": 0.0
+    },
+    {
+      "id": "L4_02",
+      "level": 4,
+      "number": 2,
+      "map_seed": 2026121137,
+      "patches": [
+        {
+          "shape": "rectangle",
+          "radii": [
+            6.253211162713393,
+            19.01099950567835
+          ],
+          "angle_rad": -0.015947069112930062,
+          "fade_m": 3.273502161411016,
+          "phases": [
+            1.0032079847889155,
+            4.0754392467980125,
+            0.9785787934738069
+          ],
+          "target_area_m2": 475.5191772929866,
+          "id": 1,
+          "center": [
+            18.5,
+            -16.5
+          ],
+          "peak": 0.3733423704552448,
+          "area_m2": 475.75,
+          "actual_peak": 0.373342365026474,
+          "v1_area_m2": 156.25,
+          "area_ratio": 3.0448,
+          "bbox_width_m": 13.5,
+          "bbox_height_m": 38.5
+        },
+        {
+          "shape": "hexagon",
+          "radii": [
+            13.082916731985188,
+            16.93150709558742
+          ],
+          "angle_rad": -1.4244778406453917,
+          "fade_m": 2.839240642412664,
+          "phases": [
+            4.946725232588619,
+            3.224517125165987,
+            4.602050041202288
+          ],
+          "target_area_m2": 575.4920664493679,
+          "id": 2,
+          "center": [
+            -17.0,
+            10.5
+          ],
+          "peak": 0.7684401360934564,
+          "area_m2": 576.25,
+          "actual_peak": 0.7684401273727417,
+          "v1_area_m2": 136.75,
+          "area_ratio": 4.213893967093236,
+          "bbox_width_m": 33.5,
+          "bbox_height_m": 24.5
+        },
+        {
+          "shape": "irregular_blob",
+          "radii": [
+            11.327768754980111,
+            13.380496676375245
+          ],
+          "angle_rad": 1.7545136144274665,
+          "fade_m": 2.343358338887089,
+          "phases": [
+            4.907079113190303,
+            4.987647084390249,
+            0.9583191708041454
+          ],
+          "target_area_m2": 485.7555169899455,
+          "id": 3,
+          "center": [
+            19.5,
+            22.5
+          ],
+          "peak": 0.9637049179068398,
+          "area_m2": 484.0,
+          "actual_peak": 0.9637049436569214,
+          "v1_area_m2": 118.75,
+          "area_ratio": 4.07578947368421,
+          "bbox_width_m": 29.5,
+          "bbox_height_m": 23.5
+        }
+      ],
+      "v1_soft_area_m2": 411.75,
+      "start_eligible_m2": 433.0,
+      "goal_eligible_m2": 1580.75,
+      "placement_restart": 0,
+      "file": "L4_02.npz",
+      "sha256": "c90d5d1da48c30393e8aec5cdefcedfbbfa25c37e704d561269a4aca2733d891",
+      "fields": {
+        "H": "2d6f8a85b868df07a801e553c9e41a7e3e22ad10314899947d89f9de700da00f",
+        "soft": "c3f4eb44c528fcde7f32e643baff3807e795d7b53e06347b163c19f8374111f5",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "98a029ca5f346ee3c042f87799c62480f63a5d4e8bb5597dbfbf138f8b236ea4"
+      },
+      "soft_area_m2": 1536.0,
+      "critical_area_m2": 284.75
+    },
+    {
+      "id": "L4_03",
+      "level": 4,
+      "number": 3,
+      "map_seed": 2026121138,
+      "patches": [
+        {
+          "shape": "hexagon",
+          "radii": [
+            15.327574974957644,
+            13.674605357447213
+          ],
+          "angle_rad": -1.8190517737690253,
+          "fade_m": 2.720050283289206,
+          "phases": [
+            5.345745832627649,
+            3.8665150331994047,
+            3.098620361078431
+          ],
+          "target_area_m2": 544.5370039822586,
+          "id": 1,
+          "center": [
+            -16.0,
+            19.0
+          ],
+          "peak": 0.4203841143649183,
+          "area_m2": 544.75,
+          "actual_peak": 0.42038410902023315,
+          "v1_area_m2": 69.0,
+          "area_ratio": 7.894927536231884,
+          "bbox_width_m": 26.5,
+          "bbox_height_m": 28.5
+        },
+        {
+          "shape": "irregular_blob",
+          "radii": [
+            12.315631850363857,
+            14.200057372814433
+          ],
+          "angle_rad": -0.7233780969240602,
+          "fade_m": 2.394908436853749,
+          "phases": [
+            0.790063836302265,
+            2.1024968888318667,
+            1.2358989852668227
+          ],
+          "target_area_m2": 559.6169736206153,
+          "id": 2,
+          "center": [
+            15.5,
+            15.5
+          ],
+          "peak": 0.6906412699699664,
+          "area_m2": 559.75,
+          "actual_peak": 0.6906412839889526,
+          "v1_area_m2": 174.5,
+          "area_ratio": 3.207736389684814,
+          "bbox_width_m": 27.5,
+          "bbox_height_m": 29.0
+        },
+        {
+          "shape": "crescent",
+          "radii": [
+            14.075545781908678,
+            18.31910151518229
+          ],
+          "angle_rad": -2.466298116220567,
+          "fade_m": 3.438203803759561,
+          "phases": [
+            1.3166356007007411,
+            2.8306958988714594,
+            6.091256964673523
+          ],
+          "target_area_m2": 504.2363787938537,
+          "id": 3,
+          "center": [
+            15.5,
+            -17.0
+          ],
+          "peak": 0.9203503120841913,
+          "area_m2": 501.0,
+          "actual_peak": 0.9203503131866455,
+          "v1_area_m2": 72.25,
+          "area_ratio": 6.9342560553633215,
+          "bbox_width_m": 31.5,
+          "bbox_height_m": 33.5
+        },
+        {
+          "shape": "lobed_blob",
+          "radii": [
+            12.703707310597828,
+            16.87744927465418
+          ],
+          "angle_rad": -1.7984026900074288,
+          "fade_m": 2.448196807507466,
+          "phases": [
+            5.9776065869875,
+            5.553356124587437,
+            2.761372810269413
+          ],
+          "target_area_m2": 607.0242611441498,
+          "id": 4,
+          "center": [
+            -18.0,
+            -10.0
+          ],
+          "peak": 0.4414743433518883,
+          "area_m2": 604.75,
+          "actual_peak": 0.4414743483066559,
+          "v1_area_m2": 127.25,
+          "area_ratio": 4.7524557956777995,
+          "bbox_width_m": 30.5,
+          "bbox_height_m": 28.0
+        }
+      ],
+      "v1_soft_area_m2": 443.0,
+      "start_eligible_m2": 283.25,
+      "goal_eligible_m2": 1101.0,
+      "placement_restart": 2,
+      "file": "L4_03.npz",
+      "sha256": "3c3312c0ba7469591ae6e42263a6dd153792eb288309982f0d21487fb6bd3802",
+      "fields": {
+        "H": "97fa874721c3b1fd419c665b3ead8e9d5f587d5d99433f0571de665a199e9c62",
+        "soft": "cca541fbd1f34c2a3a6ce8ce164cb15bac0ee0a4df1c7f4699a8c05ff6b4b1b3",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "4c9742e27522bc4620641a1e29b1eb9eb171cf06198f6e79a80310f30a823a87"
+      },
+      "soft_area_m2": 2210.25,
+      "critical_area_m2": 155.5
+    },
+    {
+      "id": "L4_04",
+      "level": 4,
+      "number": 4,
+      "map_seed": 2026121139,
+      "patches": [
+        {
+          "shape": "irregular_blob",
+          "radii": [
+            12.917235202722562,
+            14.531168761472168
+          ],
+          "angle_rad": 3.0253173555839616,
+          "fade_m": 2.9181015775707735,
+          "phases": [
+            3.155370920109057,
+            5.177791578820387,
+            2.522857750471774
+          ],
+          "target_area_m2": 610.0332051527698,
+          "id": 1,
+          "center": [
+            -18.0,
+            -19.5
+          ],
+          "peak": 0.37010433392604886,
+          "area_m2": 603.5,
+          "actual_peak": 0.3701043426990509,
+          "v1_area_m2": 148.25,
+          "area_ratio": 4.070826306913997,
+          "bbox_width_m": 31.0,
+          "bbox_height_m": 31.5
+        },
+        {
+          "shape": "crescent",
+          "radii": [
+            14.173714356252098,
+            18.35837542000651
+          ],
+          "angle_rad": 1.9311754794371083,
+          "fade_m": 2.663826971601465,
+          "phases": [
+            6.168277366499988,
+            4.0755002597191226,
+            0.5395656372002225
+          ],
+          "target_area_m2": 508.4309368335462,
+          "id": 2,
+          "center": [
+            -13.0,
+            15.0
+          ],
+          "peak": 0.7506260745990545,
+          "area_m2": 506.0,
+          "actual_peak": 0.7506260871887207,
+          "v1_area_m2": 96.0,
+          "area_ratio": 5.270833333333333,
+          "bbox_width_m": 35.5,
+          "bbox_height_m": 29.5
+        }
+      ],
+      "v1_soft_area_m2": 244.25,
+      "start_eligible_m2": 297.25,
+      "goal_eligible_m2": 2283.0,
+      "placement_restart": 0,
+      "file": "L4_04.npz",
+      "sha256": "5cc7c335919fe4dd38c8775e85c7a439f6b06a08efe114f5e93b9a392835c176",
+      "fields": {
+        "H": "43783154348e69e3616559a2cbb5a87a86f4a373f26e6ae4b8f8ec84776f8b2f",
+        "soft": "2fd26f87615d943a51d2df12d026ee9da91e3ea4ba641b76c17f816d50f6c0ec",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "de77598b5408754fb3ceabf8c8d42f9ca54a3a5ac18a6ad0833c65d551a1f7c7"
+      },
+      "soft_area_m2": 1109.5,
+      "critical_area_m2": 0.0
+    },
+    {
+      "id": "L4_05",
+      "level": 4,
+      "number": 5,
+      "map_seed": 2026121140,
+      "patches": [
+        {
+          "shape": "crescent",
+          "radii": [
+            14.545733843513329,
+            19.376618263777566
+          ],
+          "angle_rad": -2.578737845300554,
+          "fade_m": 3.298409480439069,
+          "phases": [
+            6.132257670407376,
+            2.159304068472931,
+            2.422722735061295
+          ],
+          "target_area_m2": 550.1660488336514,
+          "id": 1,
+          "center": [
+            -7.0,
+            12.0
+          ],
+          "peak": 0.3507957042151278,
+          "area_m2": 551.5,
+          "actual_peak": 0.350795716047287,
+          "v1_area_m2": 72.25,
+          "area_ratio": 7.633217993079585,
+          "bbox_width_m": 32.5,
+          "bbox_height_m": 36.5
+        },
+        {
+          "shape": "lobed_blob",
+          "radii": [
+            12.448089820635063,
+            15.360071387085998
+          ],
+          "angle_rad": 0.9718808228364031,
+          "fade_m": 2.412129652462159,
+          "phases": [
+            4.223143504602915,
+            1.6342058476826593,
+            1.6521436917910388
+          ],
+          "target_area_m2": 539.8536917188366,
+          "id": 2,
+          "center": [
+            16.5,
+            -16.0
+          ],
+          "peak": 0.7411836042844702,
+          "area_m2": 540.5,
+          "actual_peak": 0.7411835789680481,
+          "v1_area_m2": 144.0,
+          "area_ratio": 3.7534722222222223,
+          "bbox_width_m": 25.0,
+          "bbox_height_m": 28.5
+        },
+        {
+          "shape": "ellipse",
+          "radii": [
+            11.666422391787538,
+            14.416058099073338
+          ],
+          "angle_rad": 0.9599878403141089,
+          "fade_m": 2.9539453108161595,
+          "phases": [
+            5.110732671125487,
+            1.0587805286381486,
+            3.056884867082699
+          ],
+          "target_area_m2": 528.3650628156447,
+          "id": 3,
+          "center": [
+            -20.0,
+            -14.0
+          ],
+          "peak": 0.9346243820787721,
+          "area_m2": 530.25,
+          "actual_peak": 0.9346243739128113,
+          "v1_area_m2": 71.75,
+          "area_ratio": 7.390243902439025,
+          "bbox_width_m": 27.5,
+          "bbox_height_m": 25.5
+        }
+      ],
+      "v1_soft_area_m2": 288.0,
+      "start_eligible_m2": 392.25,
+      "goal_eligible_m2": 1492.25,
+      "placement_restart": 0,
+      "file": "L4_05.npz",
+      "sha256": "1c380d19c6f8622925b4700616e93d42453ebbab1277a887e51d1318b287c64d",
+      "fields": {
+        "H": "0724495e76c81c718681546031e6d1a39332f89a01f66851d14b12859220389a",
+        "soft": "7efdcae9ae79c685be93f74bf0c925719d16969089f6293271be98c5a1345a63",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "21091633b33b866f54ec6dbb8489acf6bb7583bc3326695c61f29cb302bb807a"
+      },
+      "soft_area_m2": 1622.25,
+      "critical_area_m2": 289.25
+    },
+    {
+      "id": "L4_06",
+      "level": 4,
+      "number": 6,
+      "map_seed": 2026121141,
+      "patches": [
+        {
+          "shape": "lobed_blob",
+          "radii": [
+            11.46533647136084,
+            15.330389697797358
+          ],
+          "angle_rad": -2.4104908219125636,
+          "fade_m": 3.221809302409541,
+          "phases": [
+            0.2934962619914436,
+            3.48700847526549,
+            1.819131398665382
+          ],
+          "target_area_m2": 495.2707730449258,
+          "id": 1,
+          "center": [
+            -20.0,
+            -20.0
+          ],
+          "peak": 0.36374186838100675,
+          "area_m2": 495.0,
+          "actual_peak": 0.3637418746948242,
+          "v1_area_m2": 84.0,
+          "area_ratio": 5.892857142857143,
+          "bbox_width_m": 23.5,
+          "bbox_height_m": 27.5
+        },
+        {
+          "shape": "ellipse",
+          "radii": [
+            13.065951633508941,
+            14.620057764556783
+          ],
+          "angle_rad": -2.3886298911157486,
+          "fade_m": 2.3308767942160054,
+          "phases": [
+            0.32556200829503873,
+            0.8101294469008108,
+            4.901084827503144
+          ],
+          "target_area_m2": 600.1226349611675,
+          "id": 2,
+          "center": [
+            -18.5,
+            10.5
+          ],
+          "peak": 0.7586076811208363,
+          "area_m2": 598.25,
+          "actual_peak": 0.7586076855659485,
+          "v1_area_m2": 110.5,
+          "area_ratio": 5.414027149321267,
+          "bbox_width_m": 27.5,
+          "bbox_height_m": 27.5
+        },
+        {
+          "shape": "rectangle",
+          "radii": [
+            7.478813687878021,
+            21.845981332627776
+          ],
+          "angle_rad": -0.03550208196916492,
+          "fade_m": 3.384886769845956,
+          "phases": [
+            2.8560461428222053,
+            2.1887366062516067,
+            3.3364807052857532
+          ],
+          "target_area_m2": 653.5280968623374,
+          "id": 3,
+          "center": [
+            6.5,
+            -6.0
+          ],
+          "peak": 0.9050584297182006,
+          "area_m2": 654.25,
+          "actual_peak": 0.9050584435462952,
+          "v1_area_m2": 185.25,
+          "area_ratio": 3.5317139001349527,
+          "bbox_width_m": 16.5,
+          "bbox_height_m": 44.5
+        },
+        {
+          "shape": "hexagon",
+          "radii": [
+            11.970062139674688,
+            15.732218224909193
+          ],
+          "angle_rad": 0.0340011846601449,
+          "fade_m": 3.254648289584801,
+          "phases": [
+            2.316028322515405,
+            0.746289478656516,
+            4.141486822903943
+          ],
+          "target_area_m2": 489.2440060829286,
+          "id": 4,
+          "center": [
+            25.5,
+            -18.5
+          ],
+          "peak": 0.39574192988705764,
+          "area_m2": 489.25,
+          "actual_peak": 0.39574193954467773,
+          "v1_area_m2": 86.75,
+          "area_ratio": 5.639769452449568,
+          "bbox_width_m": 21.5,
+          "bbox_height_m": 31.5
+        }
+      ],
+      "v1_soft_area_m2": 466.5,
+      "start_eligible_m2": 184.5,
+      "goal_eligible_m2": 1293.0,
+      "placement_restart": 2,
+      "file": "L4_06.npz",
+      "sha256": "30de4ae9248e2d80c99cb0e55c9ef1cac03a41fd6d5332feaec54a255aae82e0",
+      "fields": {
+        "H": "5f70ed9a2881f5209bc282c38efbe24e77a861e3f82429262a211b588652d5f0",
+        "soft": "ddac455dcb7d68f1651bfae9f209818b4efe6a034a6cdc0883cc67942739d7eb",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "2c9dd1634fb464b330e41a7430ed6298792728416d5240c8392d8178205862d7"
+      },
+      "soft_area_m2": 2236.75,
+      "critical_area_m2": 287.25
+    },
+    {
+      "id": "L4_07",
+      "level": 4,
+      "number": 7,
+      "map_seed": 2026121142,
+      "patches": [
+        {
+          "shape": "ellipse",
+          "radii": [
+            14.248920510244991,
+            13.545247812539007
+          ],
+          "angle_rad": -2.87895719307811,
+          "fade_m": 3.438212228017833,
+          "phases": [
+            4.961493576286769,
+            1.4116248650733925,
+            4.974957934182207
+          ],
+          "target_area_m2": 606.3435907893789,
+          "id": 1,
+          "center": [
+            -16.5,
+            17.0
+          ],
+          "peak": 0.47639952629650684,
+          "area_m2": 606.25,
+          "actual_peak": 0.4763995409011841,
+          "v1_area_m2": 128.75,
+          "area_ratio": 4.70873786407767,
+          "bbox_width_m": 28.5,
+          "bbox_height_m": 27.5
+        },
+        {
+          "shape": "rectangle",
+          "radii": [
+            7.976411188041447,
+            20.79647574295128
+          ],
+          "angle_rad": 0.043568296767824255,
+          "fade_m": 2.7774716005410816,
+          "phases": [
+            1.4758400233029383,
+            2.157433927504879,
+            2.5193689063891895
+          ],
+          "target_area_m2": 663.5249671516366,
+          "id": 2,
+          "center": [
+            12.5,
+            -12.5
+          ],
+          "peak": 0.6750498568203045,
+          "area_m2": 664.75,
+          "actual_peak": 0.6750498414039612,
+          "v1_area_m2": 225.25,
+          "area_ratio": 2.951165371809101,
+          "bbox_width_m": 17.5,
+          "bbox_height_m": 42.5
+        }
+      ],
+      "v1_soft_area_m2": 354.0,
+      "start_eligible_m2": 461.25,
+      "goal_eligible_m2": 1835.25,
+      "placement_restart": 0,
+      "file": "L4_07.npz",
+      "sha256": "2f8fed7a775f676e319b72789121c2726f511ea06f6c1c024eb0e52f8a421176",
+      "fields": {
+        "H": "45c86ec9f456fd8e9d48e8b826d2c688d580fce2727460bef059808e4eb917c2",
+        "soft": "cebbca49d6f77af8379e086144adab4b1479e6cdc57e5866e43c089e58cdae3a",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "151f27060fdab2593d1232dcc6f5e609283c327f1b871a4e5eaf91465bc07c5b"
+      },
+      "soft_area_m2": 1271.0,
+      "critical_area_m2": 0.0
+    },
+    {
+      "id": "L4_08",
+      "level": 4,
+      "number": 8,
+      "map_seed": 2026121143,
+      "patches": [
+        {
+          "shape": "rectangle",
+          "radii": [
+            6.699564916418699,
+            18.751271869429633
+          ],
+          "angle_rad": 0.05392839900299523,
+          "fade_m": 2.3682649573754233,
+          "phases": [
+            3.3549362508155496,
+            3.292987428188312,
+            5.498487605925965
+          ],
+          "target_area_m2": 502.50145261863855,
+          "id": 1,
+          "center": [
+            14.5,
+            14.5
+          ],
+          "peak": 0.36345281212189245,
+          "area_m2": 502.25,
+          "actual_peak": 0.36345282196998596,
+          "v1_area_m2": 142.5,
+          "area_ratio": 3.524561403508772,
+          "bbox_width_m": 15.5,
+          "bbox_height_m": 38.5
+        },
+        {
+          "shape": "hexagon",
+          "radii": [
+            17.538939178797605,
+            14.500716050563826
+          ],
+          "angle_rad": -1.918300995464822,
+          "fade_m": 2.8520387960774434,
+          "phases": [
+            0.22511699067550317,
+            4.860082256641049,
+            1.0917153482440067
+          ],
+          "target_area_m2": 660.7420054818984,
+          "id": 2,
+          "center": [
+            -13.0,
+            18.5
+          ],
+          "peak": 0.6277909609824371,
+          "area_m2": 660.75,
+          "actual_peak": 0.6277909874916077,
+          "v1_area_m2": 98.5,
+          "area_ratio": 6.708121827411167,
+          "bbox_width_m": 27.5,
+          "bbox_height_m": 33.5
+        },
+        {
+          "shape": "irregular_blob",
+          "radii": [
+            11.639442030672033,
+            14.47781340033761
+          ],
+          "angle_rad": 1.6085628870337363,
+          "fade_m": 2.846586514215775,
+          "phases": [
+            5.048647359115209,
+            2.5645627505322106,
+            0.9760638332578179
+          ],
+          "target_area_m2": 547.6694268633781,
+          "id": 3,
+          "center": [
+            -8.5,
+            -23.0
+          ],
+          "peak": 0.9612045330986599,
+          "area_m2": 540.5,
+          "actual_peak": 0.9612045288085938,
+          "v1_area_m2": 114.0,
+          "area_ratio": 4.741228070175438,
+          "bbox_width_m": 30.5,
+          "bbox_height_m": 26.5
+        }
+      ],
+      "v1_soft_area_m2": 355.0,
+      "start_eligible_m2": 531.0,
+      "goal_eligible_m2": 1542.0,
+      "placement_restart": 0,
+      "file": "L4_08.npz",
+      "sha256": "b46d5061b9916203254e33f1f65e3974e18445dab6fa122f58426200a2fb650b",
+      "fields": {
+        "H": "2e523b0452ec0e3ac87cf2ac1d8340fe04e6f041af4c4521461d6ec96dc2299c",
+        "soft": "ace6603c0a95688836cde604d4babd7dd073d1ec9801e9bce6275633345925f6",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "82b41d0853501c49a2952c61e7c24c7f9f09a6d7f58eafbd4fa34c964e446415"
+      },
+      "soft_area_m2": 1703.5,
+      "critical_area_m2": 316.75
+    },
+    {
+      "id": "L4_09",
+      "level": 4,
+      "number": 9,
+      "map_seed": 2026121144,
+      "patches": [
+        {
+          "shape": "hexagon",
+          "radii": [
+            15.684601001295562,
+            14.82159020408566
+          ],
+          "angle_rad": 2.8009815001018756,
+          "fade_m": 2.35763705040382,
+          "phases": [
+            4.629855456400758,
+            2.0511629790827888,
+            2.998732488230402
+          ],
+          "target_area_m2": 603.9589527879539,
+          "id": 1,
+          "center": [
+            5.0,
+            10.0
+          ],
+          "peak": 0.3580171669893032,
+          "area_m2": 603.75,
+          "actual_peak": 0.3580171763896942,
+          "v1_area_m2": 128.75,
+          "area_ratio": 4.689320388349515,
+          "bbox_width_m": 30.5,
+          "bbox_height_m": 27.5
+        },
+        {
+          "shape": "irregular_blob",
+          "radii": [
+            12.378508266854839,
+            14.753105573603492
+          ],
+          "angle_rad": 0.14608378522749677,
+          "fade_m": 3.231384804071819,
+          "phases": [
+            6.255648670400176,
+            3.4206419993433386,
+            4.08238918332986
+          ],
+          "target_area_m2": 583.0423616047274,
+          "id": 2,
+          "center": [
+            -16.5,
+            -19.0
+          ],
+          "peak": 0.6114634112653485,
+          "area_m2": 585.25,
+          "actual_peak": 0.6114634275436401,
+          "v1_area_m2": 83.25,
+          "area_ratio": 7.03003003003003,
+          "bbox_width_m": 26.0,
+          "bbox_height_m": 33.5
+        },
+        {
+          "shape": "crescent",
+          "radii": [
+            14.556249663518345,
+            19.09193433290634
+          ],
+          "angle_rad": -1.2504005812822763,
+          "fade_m": 2.9426636677351974,
+          "phases": [
+            4.6414760817128435,
+            2.320805067843245,
+            3.5013389491990563
+          ],
+          "target_area_m2": 540.6308355573328,
+          "id": 3,
+          "center": [
+            17.5,
+            -19.5
+          ],
+          "peak": 0.9330599557620509,
+          "area_m2": 541.25,
+          "actual_peak": 0.9330599308013916,
+          "v1_area_m2": 84.5,
+          "area_ratio": 6.405325443786983,
+          "bbox_width_m": 37.5,
+          "bbox_height_m": 30.0
+        },
+        {
+          "shape": "lobed_blob",
+          "radii": [
+            13.71686590150892,
+            13.481453727424418
+          ],
+          "angle_rad": -1.1781710377533507,
+          "fade_m": 3.4679893078225756,
+          "phases": [
+            4.1702109183392935,
+            2.369123670157767,
+            0.061897817747866034
+          ],
+          "target_area_m2": 521.2027602801876,
+          "id": 4,
+          "center": [
+            -23.5,
+            18.5
+          ],
+          "peak": 0.35199045234996745,
+          "area_m2": 521.75,
+          "actual_peak": 0.3519904613494873,
+          "v1_area_m2": 109.25,
+          "area_ratio": 4.775743707093821,
+          "bbox_width_m": 26.5,
+          "bbox_height_m": 26.5
+        }
+      ],
+      "v1_soft_area_m2": 405.75,
+      "start_eligible_m2": 226.0,
+      "goal_eligible_m2": 1254.5,
+      "placement_restart": 2,
+      "file": "L4_09.npz",
+      "sha256": "e7fc995061797945b7d041c4141c7cbd14d91cff2763bc2e4c225578e5c475f5",
+      "fields": {
+        "H": "4ad94d7329d43f7fa56945defe2f2a9e825b9683d103f340db0f07471cb9be1a",
+        "soft": "796faf9ae1bdb7ee23e8d52a6b0b9284b0a75fefbf2edaf3cc3caf2c321d117e",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "6e13ea6b08c8312212ff91da17186d301e13b00d4698aee2ec8ddb52e85de352"
+      },
+      "soft_area_m2": 2252.0,
+      "critical_area_m2": 235.25
+    },
+    {
+      "id": "L4_10",
+      "level": 4,
+      "number": 10,
+      "map_seed": 2026121145,
+      "patches": [
+        {
+          "shape": "irregular_blob",
+          "radii": [
+            12.60371532058835,
+            12.443761381792344
+          ],
+          "angle_rad": -0.8181175533908873,
+          "fade_m": 3.3308666912609652,
+          "phases": [
+            1.914689964261429,
+            0.9508277638511696,
+            1.514216879275957
+          ],
+          "target_area_m2": 509.7222844136858,
+          "id": 1,
+          "center": [
+            -20.5,
+            0.0
+          ],
+          "peak": 0.4131988458906156,
+          "area_m2": 504.25,
+          "actual_peak": 0.413198858499527,
+          "v1_area_m2": 121.75,
+          "area_ratio": 4.1416837782340865,
+          "bbox_width_m": 28.0,
+          "bbox_height_m": 27.0
+        },
+        {
+          "shape": "crescent",
+          "radii": [
+            14.836702999051413,
+            17.00175018224948
+          ],
+          "angle_rad": -1.1508551458831056,
+          "fade_m": 3.052269871569341,
+          "phases": [
+            3.632159969129,
+            2.9625584459563385,
+            5.611927554059491
+          ],
+          "target_area_m2": 492.7282076604231,
+          "id": 2,
+          "center": [
+            19.0,
+            15.5
+          ],
+          "peak": 0.6733232570313683,
+          "area_m2": 493.0,
+          "actual_peak": 0.6733232736587524,
+          "v1_area_m2": 81.0,
+          "area_ratio": 6.08641975308642,
+          "bbox_width_m": 33.5,
+          "bbox_height_m": 30.0
+        }
+      ],
+      "v1_soft_area_m2": 202.75,
+      "start_eligible_m2": 415.75,
+      "goal_eligible_m2": 2143.25,
+      "placement_restart": 0,
+      "file": "L4_10.npz",
+      "sha256": "bf557cd521f8b89b234ea4f7889ab596bf74a9743c1c62f691216daf56b5d925",
+      "fields": {
+        "H": "aa819b834c4280c2327fc72f77dbd45c6baf6bd1cd8daa9a10e83e8526e94941",
+        "soft": "642e79b0108997f715bc444b5659d9b678647c0b06e31c4fc674d6630ae13d6d",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "aea0d4e157868beea99e91a15d4b62f1b028c506116b68ff6d19dce22a6bf33f"
+      },
+      "soft_area_m2": 997.25,
+      "critical_area_m2": 0.0
+    },
+    {
+      "id": "L4_11",
+      "level": 4,
+      "number": 11,
+      "map_seed": 2026121146,
+      "patches": [
+        {
+          "shape": "crescent",
+          "radii": [
+            19.92001760666421,
+            16.551080259511746
+          ],
+          "angle_rad": 0.7296184147039932,
+          "fade_m": 2.752883264217171,
+          "phases": [
+            3.6079136334153357,
+            4.627935696491237,
+            4.479085060354842
+          ],
+          "target_area_m2": 643.6632578400684,
+          "id": 1,
+          "center": [
+            10.5,
+            -15.0
+          ],
+          "peak": 0.40589621916330454,
+          "area_m2": 639.75,
+          "actual_peak": 0.40589621663093567,
+          "v1_area_m2": 61.0,
+          "area_ratio": 10.487704918032787,
+          "bbox_width_m": 36.5,
+          "bbox_height_m": 36.5
+        },
+        {
+          "shape": "lobed_blob",
+          "radii": [
+            12.85903419708692,
+            14.903789701550169
+          ],
+          "angle_rad": -2.4293548906669598,
+          "fade_m": 3.1800929446061184,
+          "phases": [
+            1.3276945919405807,
+            4.135304660094869,
+            3.6105538579867327
+          ],
+          "target_area_m2": 540.2507210487091,
+          "id": 2,
+          "center": [
+            -14.0,
+            22.5
+          ],
+          "peak": 0.7381246742362969,
+          "area_m2": 540.75,
+          "actual_peak": 0.738124668598175,
+          "v1_area_m2": 89.0,
+          "area_ratio": 6.075842696629214,
+          "bbox_width_m": 24.0,
+          "bbox_height_m": 28.5
+        },
+        {
+          "shape": "ellipse",
+          "radii": [
+            12.507081118221846,
+            12.89525350712648
+          ],
+          "angle_rad": 2.5149280115258543,
+          "fade_m": 2.8543406299814844,
+          "phases": [
+            5.6497537299296265,
+            3.7762789708358424,
+            0.14576451268525822
+          ],
+          "target_area_m2": 506.6822887195597,
+          "id": 3,
+          "center": [
+            21.0,
+            16.5
+          ],
+          "peak": 0.9182156027992809,
+          "area_m2": 508.25,
+          "actual_peak": 0.9182156324386597,
+          "v1_area_m2": 160.5,
+          "area_ratio": 3.1666666666666665,
+          "bbox_width_m": 25.5,
+          "bbox_height_m": 25.5
+        }
+      ],
+      "v1_soft_area_m2": 310.5,
+      "start_eligible_m2": 552.0,
+      "goal_eligible_m2": 1269.75,
+      "placement_restart": 0,
+      "file": "L4_11.npz",
+      "sha256": "8632e195b25935d2edec7ad569f5f96e61f49cc3def238cd663d505306f882c0",
+      "fields": {
+        "H": "f597e36cf3babdd8d5a05d550b02107a0adfbc9673f2fb2e2df809b1406ee477",
+        "soft": "c5bafe2963c716c47c553ecf99a3c79da99f05e7283e14fca8a1a15a913bb56e",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "cc0f004f8affed5aa6bcc7c373e378b3c38f19bb38c8afac6da3928dc06b5a07"
+      },
+      "soft_area_m2": 1688.75,
+      "critical_area_m2": 185.75
+    },
+    {
+      "id": "L4_12",
+      "level": 4,
+      "number": 12,
+      "map_seed": 2026121147,
+      "patches": [
+        {
+          "shape": "lobed_blob",
+          "radii": [
+            15.070974131512175,
+            12.550391840192532
+          ],
+          "angle_rad": -0.6630241669033312,
+          "fade_m": 3.44366585608636,
+          "phases": [
+            4.858645498762508,
+            0.2848477136261866,
+            2.449505878154738
+          ],
+          "target_area_m2": 533.8419509292453,
+          "id": 1,
+          "center": [
+            -19.0,
+            24.5
+          ],
+          "peak": 0.46983121686348367,
+          "area_m2": 533.0,
+          "actual_peak": 0.4698312282562256,
+          "v1_area_m2": 130.5,
+          "area_ratio": 4.084291187739463,
+          "bbox_width_m": 30.0,
+          "bbox_height_m": 23.5
+        },
+        {
+          "shape": "ellipse",
+          "radii": [
+            12.761595890370875,
+            14.323689221853616
+          ],
+          "angle_rad": 2.4643971317688536,
+          "fade_m": 2.460372015486947,
+          "phases": [
+            6.091801316073405,
+            4.646196134797295,
+            3.985195343968063
+          ],
+          "target_area_m2": 574.26156535714,
+          "id": 2,
+          "center": [
+            21.0,
+            -12.0
+          ],
+          "peak": 0.71208285822058,
+          "area_m2": 574.75,
+          "actual_peak": 0.7120828628540039,
+          "v1_area_m2": 96.25,
+          "area_ratio": 5.9714285714285715,
+          "bbox_width_m": 26.5,
+          "bbox_height_m": 27.5
+        },
+        {
+          "shape": "rectangle",
+          "radii": [
+            6.389485971592797,
+            19.012839775617035
+          ],
+          "angle_rad": -0.10786260956673253,
+          "fade_m": 2.872274940100441,
+          "phases": [
+            2.461020480681745,
+            2.572226356802477,
+            1.1099092299501843
+          ],
+          "target_area_m2": 485.9290921057863,
+          "id": 3,
+          "center": [
+            5.0,
+            15.5
+          ],
+          "peak": 0.9751217657669494,
+          "area_m2": 485.75,
+          "actual_peak": 0.9751217365264893,
+          "v1_area_m2": 90.25,
+          "area_ratio": 5.382271468144045,
+          "bbox_width_m": 16.5,
+          "bbox_height_m": 39.5
+        },
+        {
+          "shape": "hexagon",
+          "radii": [
+            15.778933178392082,
+            15.666602246187681
+          ],
+          "angle_rad": -1.9726053219281157,
+          "fade_m": 2.9462645068730096,
+          "phases": [
+            2.754904298057749,
+            1.828096336709659,
+            4.47441952053205
+          ],
+          "target_area_m2": 642.2314973951609,
+          "id": 4,
+          "center": [
+            -21.0,
+            -13.5
+          ],
+          "peak": 0.3505467645848684,
+          "area_m2": 642.25,
+          "actual_peak": 0.35054677724838257,
+          "v1_area_m2": 110.25,
+          "area_ratio": 5.825396825396825,
+          "bbox_width_m": 28.5,
+          "bbox_height_m": 31.5
+        }
+      ],
+      "v1_soft_area_m2": 427.25,
+      "start_eligible_m2": 211.0,
+      "goal_eligible_m2": 1317.5,
+      "placement_restart": 3,
+      "file": "L4_12.npz",
+      "sha256": "6e6446c64e66b2bc28da385cc47c23d3cd0968c4a2772dacbe8c87d6449f0f50",
+      "fields": {
+        "H": "7d44057d37d9fa3fca34b3167e64cf28c9902d6bdbbfa0ab6093d2f5459799bc",
+        "soft": "7d8b2d827956319a365626279102099a7d5c91e944b92dfbb2dc12920b4b4e26",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "44dfadaa5839fef4f64f5857de5426ae5f99ff8c886efb97fbeec4b07f6b1202"
+      },
+      "soft_area_m2": 2235.75,
+      "critical_area_m2": 253.0
+    },
+    {
+      "id": "L5_01",
+      "level": 5,
+      "number": 1,
+      "map_seed": 2026121148,
+      "patches": [
+        {
+          "shape": "ellipse",
+          "radii": [
+            10.871821958301279,
+            9.434681520473648
+          ],
+          "angle_rad": 0.9420261513597907,
+          "fade_m": 2.664984979229701,
+          "phases": [
+            1.1290298934738916,
+            0.491588906858499,
+            2.9589877794331665
+          ],
+          "target_area_m2": 322.24,
+          "id": 1,
+          "center": [
+            -22.5,
+            -2.0
+          ],
+          "peak": 0.9722546775872996,
+          "area_m2": 320.75,
+          "actual_peak": 0.9722546935081482,
+          "v1_area_m2": 152.0,
+          "area_ratio": 2.1101973684210527,
+          "bbox_width_m": 19.5,
+          "bbox_height_m": 20.5
+        },
+        {
+          "shape": "rectangle",
+          "radii": [
+            4.933043073476503,
+            13.904230218009763
+          ],
+          "angle_rad": 0.014030501241701215,
+          "fade_m": 2.317645332883974,
+          "phases": [
+            0.3210594670461208,
+            1.3692755709826534,
+            4.000617292816377
+          ],
+          "target_area_m2": 274.73036954467915,
+          "id": 2,
+          "center": [
+            26.5,
+            8.0
+          ],
+          "peak": 0.9442036868918706,
+          "area_m2": 279.25,
+          "actual_peak": 0.9442036747932434,
+          "v1_area_m2": 123.75,
+          "area_ratio": 2.2565656565656567,
+          "bbox_width_m": 10.5,
+          "bbox_height_m": 28.5
+        },
+        {
+          "shape": "hexagon",
+          "radii": [
+            10.825696215100068,
+            10.822266613573202
+          ],
+          "angle_rad": -1.2419710098439045,
+          "fade_m": 2.8973751777166052,
+          "phases": [
+            1.8611392213646916,
+            1.8970564580471794,
+            1.8107309388518404
+          ],
+          "target_area_m2": 304.37796672370973,
+          "id": 3,
+          "center": [
+            12.5,
+            -15.0
+          ],
+          "peak": 0.90843551467607,
+          "area_m2": 305.25,
+          "actual_peak": 0.9084355235099792,
+          "v1_area_m2": 124.5,
+          "area_ratio": 2.4518072289156625,
+          "bbox_width_m": 20.5,
+          "bbox_height_m": 21.5
+        },
+        {
+          "shape": "irregular_blob",
+          "radii": [
+            8.455603293541103,
+            11.041734819100643
+          ],
+          "angle_rad": 0.05557978575190248,
+          "fade_m": 2.6965669414364895,
+          "phases": [
+            1.2292178971285648,
+            2.576070690760789,
+            2.7846411009668115
+          ],
+          "target_area_m2": 303.43472023408333,
+          "id": 4,
+          "center": [
+            -8.5,
+            17.0
+          ],
+          "peak": 0.966543014590641,
+          "area_m2": 300.25,
+          "actual_peak": 0.9665430188179016,
+          "v1_area_m2": 85.75,
+          "area_ratio": 3.501457725947522,
+          "bbox_width_m": 20.0,
+          "bbox_height_m": 23.5
+        },
+        {
+          "shape": "crescent",
+          "radii": [
+            10.940394606902915,
+            13.319977774154049
+          ],
+          "angle_rad": 1.438667856844126,
+          "fade_m": 3.3909757833038565,
+          "phases": [
+            4.557745318759429,
+            0.8085617575375882,
+            5.847245322811502
+          ],
+          "target_area_m2": 284.74553689741595,
+          "id": 5,
+          "center": [
+            -22.5,
+            -25.0
+          ],
+          "peak": 0.6524488925823131,
+          "area_m2": 283.75,
+          "actual_peak": 0.6524488925933838,
+          "v1_area_m2": 44.75,
+          "area_ratio": 6.340782122905028,
+          "bbox_width_m": 26.5,
+          "bbox_height_m": 19.5
+        }
+      ],
+      "v1_soft_area_m2": 530.75,
+      "start_eligible_m2": 337.0,
+      "goal_eligible_m2": 1683.5,
+      "placement_restart": 0,
+      "file": "L5_01.npz",
+      "sha256": "6a8029d510a5f999510ddadc7847f41d7246a001c5b76d5a3755c429cb928eb0",
+      "fields": {
+        "H": "a4ed135fb2a5bef033558a5601a269261b32c8a3cb0e59fc26826699557b4749",
+        "soft": "e487265780ac1d7c2a22db389b0817c9df09e0042565de08756b153514305ab3",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "78178574ab2819d0b3bf0b5e3221f6c6f6bb9aa3a289e47211030b47378e6384"
+      },
+      "soft_area_m2": 1489.25,
+      "critical_area_m2": 593.25
+    },
+    {
+      "id": "L5_02",
+      "level": 5,
+      "number": 2,
+      "map_seed": 2026121149,
+      "patches": [
+        {
+          "shape": "rectangle",
+          "radii": [
+            5.067054046740186,
+            15.48039536907312
+          ],
+          "angle_rad": -0.01383003860213533,
+          "fade_m": 2.3655187904012354,
+          "phases": [
+            4.9670641921493734,
+            0.33867683230756634,
+            2.8426099773540745
+          ],
+          "target_area_m2": 313.76,
+          "id": 1,
+          "center": [
+            -11.0,
+            5.5
+          ],
+          "peak": 0.9085789044717161,
+          "area_m2": 313.25,
+          "actual_peak": 0.9085789322853088,
+          "v1_area_m2": 148.0,
+          "area_ratio": 2.116554054054054,
+          "bbox_width_m": 10.5,
+          "bbox_height_m": 31.5
+        },
+        {
+          "shape": "hexagon",
+          "radii": [
+            10.66321683525638,
+            11.666621731903865
+          ],
+          "angle_rad": -1.3325703353961722,
+          "fade_m": 3.2629391504206033,
+          "phases": [
+            4.602950054973712,
+            1.4168255762730206,
+            4.227337264762958
+          ],
+          "target_area_m2": 323.2008574472092,
+          "id": 2,
+          "center": [
+            8.5,
+            22.0
+          ],
+          "peak": 0.982730819990487,
+          "area_m2": 323.25,
+          "actual_peak": 0.9827308058738708,
+          "v1_area_m2": 122.75,
+          "area_ratio": 2.6334012219959266,
+          "bbox_width_m": 22.5,
+          "bbox_height_m": 20.5
+        },
+        {
+          "shape": "irregular_blob",
+          "radii": [
+            10.783671347869637,
+            9.108380841199855
+          ],
+          "angle_rad": -2.8134406958211122,
+          "fade_m": 2.9351424495921328,
+          "phases": [
+            4.86838010158645,
+            5.131894336347866,
+            4.124131729750759
+          ],
+          "target_area_m2": 313.3055966413502,
+          "id": 3,
+          "center": [
+            8.5,
+            -0.5
+          ],
+          "peak": 0.9135462263648081,
+          "area_m2": 314.25,
+          "actual_peak": 0.9135462045669556,
+          "v1_area_m2": 87.25,
+          "area_ratio": 3.6017191977077365,
+          "bbox_width_m": 23.5,
+          "bbox_height_m": 20.5
+        },
+        {
+          "shape": "crescent",
+          "radii": [
+            13.070639568240697,
+            12.036085928661223
+          ],
+          "angle_rad": -2.7094920037063743,
+          "fade_m": 2.5086998023400486,
+          "phases": [
+            3.1748549669151833,
+            3.336277743999129,
+            2.7505103901892296
+          ],
+          "target_area_m2": 308.1429128566889,
+          "id": 4,
+          "center": [
+            18.0,
+            -23.5
+          ],
+          "peak": 0.9142877437177069,
+          "area_m2": 307.5,
+          "actual_peak": 0.9142877459526062,
+          "v1_area_m2": 80.0,
+          "area_ratio": 3.84375,
+          "bbox_width_m": 25.5,
+          "bbox_height_m": 24.5
+        },
+        {
+          "shape": "lobed_blob",
+          "radii": [
+            10.531500188736253,
+            11.360884851144174
+          ],
+          "angle_rad": 1.2730935848391365,
+          "fade_m": 2.9726971537831997,
+          "phases": [
+            1.0886551556582604,
+            2.2210800184272617,
+            2.251985313189711
+          ],
+          "target_area_m2": 337.08000000000004,
+          "id": 5,
+          "center": [
+            -18.0,
+            -22.5
+          ],
+          "peak": 0.43609255434289973,
+          "area_m2": 338.0,
+          "actual_peak": 0.4360925555229187,
+          "v1_area_m2": 159.0,
+          "area_ratio": 2.1257861635220126,
+          "bbox_width_m": 20.0,
+          "bbox_height_m": 23.0
+        },
+        {
+          "shape": "ellipse",
+          "radii": [
+            9.63769446950333,
+            8.76534550997955
+          ],
+          "angle_rad": 1.0711916832770862,
+          "fade_m": 2.805783014088358,
+          "phases": [
+            0.739388618470386,
+            3.358863327318099,
+            5.391071845639337
+          ],
+          "target_area_m2": 265.3945906538344,
+          "id": 6,
+          "center": [
+            -27.0,
+            21.0
+          ],
+          "peak": 0.7049184781869071,
+          "area_m2": 263.25,
+          "actual_peak": 0.7049185037612915,
+          "v1_area_m2": 92.25,
+          "area_ratio": 2.8536585365853657,
+          "bbox_width_m": 17.5,
+          "bbox_height_m": 18.5
+        }
+      ],
+      "v1_soft_area_m2": 689.25,
+      "start_eligible_m2": 346.5,
+      "goal_eligible_m2": 1286.0,
+      "placement_restart": 0,
+      "file": "L5_02.npz",
+      "sha256": "aa5b28bac166b377540e9bc008ee501fd8102ce35ecf7ab4699bfe0e67919e04",
+      "fields": {
+        "H": "664ed1044698ba5361a16863c9e91e5e71617453fd6b2c85b50c22bcdfcf4c71",
+        "soft": "0a5162aa18dcdeca6854db417a1e3b05e8ddb0b2f1517c9f5c33f7b42382b533",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "cf23d9e5138f7e503cf30a8485c859c48feb830939123543f7e7b8c18cf828a8"
+      },
+      "soft_area_m2": 1859.5,
+      "critical_area_m2": 480.0
+    },
+    {
+      "id": "L5_03",
+      "level": 5,
+      "number": 3,
+      "map_seed": 2026121150,
+      "patches": [
+        {
+          "shape": "hexagon",
+          "radii": [
+            10.271631473110762,
+            10.324033992584617
+          ],
+          "angle_rad": 0.9512781480079839,
+          "fade_m": 2.7784575898953277,
+          "phases": [
+            4.5545418293509705,
+            4.402222114163779,
+            1.3820443282406103
+          ],
+          "target_area_m2": 275.50405912303813,
+          "id": 1,
+          "center": [
+            24.0,
+            1.0
+          ],
+          "peak": 0.9859172723460203,
+          "area_m2": 275.75,
+          "actual_peak": 0.9859172701835632,
+          "v1_area_m2": 63.0,
+          "area_ratio": 4.376984126984127,
+          "bbox_width_m": 18.5,
+          "bbox_height_m": 20.5
+        },
+        {
+          "shape": "irregular_blob",
+          "radii": [
+            8.861592480916041,
+            9.705737041102937
+          ],
+          "angle_rad": -1.655431995351145,
+          "fade_m": 2.825075651090936,
+          "phases": [
+            0.29597436331059174,
+            0.5536874459831145,
+            5.949533668972832
+          ],
+          "target_area_m2": 275.61103648405765,
+          "id": 2,
+          "center": [
+            16.0,
+            21.0
+          ],
+          "peak": 0.9514986527028088,
+          "area_m2": 274.25,
+          "actual_peak": 0.9514986276626587,
+          "v1_area_m2": 107.5,
+          "area_ratio": 2.5511627906976746,
+          "bbox_width_m": 21.0,
+          "bbox_height_m": 20.5
+        },
+        {
+          "shape": "crescent",
+          "radii": [
+            10.820070061836455,
+            12.268423292100504
+          ],
+          "angle_rad": -1.9320814602862058,
+          "fade_m": 2.3125359048168552,
+          "phases": [
+            1.4351344458938615,
+            2.5250791333395135,
+            4.501652568128286
+          ],
+          "target_area_m2": 258.33309847601106,
+          "id": 3,
+          "center": [
+            -13.0,
+            -1.0
+          ],
+          "peak": 0.9477722675726398,
+          "area_m2": 258.5,
+          "actual_peak": 0.9477722644805908,
+          "v1_area_m2": 42.0,
+          "area_ratio": 6.154761904761905,
+          "bbox_width_m": 24.5,
+          "bbox_height_m": 21.5
+        },
+        {
+          "shape": "lobed_blob",
+          "radii": [
+            10.425400165544358,
+            10.463110911585273
+          ],
+          "angle_rad": -1.3737090236364735,
+          "fade_m": 3.237144349666588,
+          "phases": [
+            4.844801265156997,
+            4.437340345061601,
+            4.406753991063322
+          ],
+          "target_area_m2": 307.4316205925587,
+          "id": 4,
+          "center": [
+            -14.0,
+            -19.0
+          ],
+          "peak": 0.987895817744051,
+          "area_m2": 306.75,
+          "actual_peak": 0.9878958463668823,
+          "v1_area_m2": 92.75,
+          "area_ratio": 3.307277628032345,
+          "bbox_width_m": 19.5,
+          "bbox_height_m": 21.0
+        },
+        {
+          "shape": "ellipse",
+          "radii": [
+            8.147509285669924,
+            10.407009295561693
+          ],
+          "angle_rad": 2.694359298467724,
+          "fade_m": 3.1359230939730542,
+          "phases": [
+            4.091138098430718,
+            3.4926598743982606,
+            6.26009874793556
+          ],
+          "target_area_m2": 266.37942631377797,
+          "id": 5,
+          "center": [
+            25.0,
+            -20.0
+          ],
+          "peak": 0.9707280309568487,
+          "area_m2": 265.75,
+          "actual_peak": 0.9707280397415161,
+          "v1_area_m2": 81.75,
+          "area_ratio": 3.2507645259938838,
+          "bbox_width_m": 17.5,
+          "bbox_height_m": 20.5
+        },
+        {
+          "shape": "rectangle",
+          "radii": [
+            5.8657533910390836,
+            14.818215871943202
+          ],
+          "angle_rad": 0.043499970999769016,
+          "fade_m": 2.8621027820089964,
+          "phases": [
+            3.6512499994862697,
+            5.577406073743673,
+            0.02727193813779213
+          ],
+          "target_area_m2": 347.68,
+          "id": 6,
+          "center": [
+            8.0,
+            -19.5
+          ],
+          "peak": 0.7031322509847412,
+          "area_m2": 347.25,
+          "actual_peak": 0.7031322717666626,
+          "v1_area_m2": 164.0,
+          "area_ratio": 2.1173780487804876,
+          "bbox_width_m": 13.5,
+          "bbox_height_m": 30.5
+        },
+        {
+          "shape": "hexagon",
+          "radii": [
+            9.781641171890017,
+            12.513033389175638
+          ],
+          "angle_rad": -1.1226633613992294,
+          "fade_m": 2.722533343986327,
+          "phases": [
+            3.682984311204091,
+            5.489008212421932,
+            0.3760851181512584
+          ],
+          "target_area_m2": 317.99001071529716,
+          "id": 7,
+          "center": [
+            -14.5,
+            21.5
+          ],
+          "peak": 0.7594722708711199,
+          "area_m2": 318.25,
+          "actual_peak": 0.7594722509384155,
+          "v1_area_m2": 86.5,
+          "area_ratio": 3.679190751445087,
+          "bbox_width_m": 22.5,
+          "bbox_height_m": 20.5
+        }
+      ],
+      "v1_soft_area_m2": 637.5,
+      "start_eligible_m2": 512.75,
+      "goal_eligible_m2": 833.25,
+      "placement_restart": 4,
+      "file": "L5_03.npz",
+      "sha256": "30d2c993249eebca48cf50bc9f8af0c6d7b82e89e4652866091627c42350b7bc",
+      "fields": {
+        "H": "c486b7e5985745fc8ca1930d03a353e1e87932f504c36a8aebb2e4db582980bb",
+        "soft": "105b422ca9ceb1b713a9e424cbc1c74f65c75465973c0954c71f1d86f194a453",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "534cdf4dfa6d03c4e93bfadd0b7261301ab7d3678df761659e1d310d37cfd04e"
+      },
+      "soft_area_m2": 2046.5,
+      "critical_area_m2": 654.5
+    },
+    {
+      "id": "L5_04",
+      "level": 5,
+      "number": 4,
+      "map_seed": 2026121151,
+      "patches": [
+        {
+          "shape": "irregular_blob",
+          "radii": [
+            8.13191983881594,
+            10.673177280871009
+          ],
+          "angle_rad": 1.311970759976524,
+          "fade_m": 3.4646614182771436,
+          "phases": [
+            3.4027235146347863,
+            0.3778343098610483,
+            5.9217332949963675
+          ],
+          "target_area_m2": 282.07862173892215,
+          "id": 1,
+          "center": [
+            20.5,
+            0.0
+          ],
+          "peak": 0.9177145277615714,
+          "area_m2": 279.25,
+          "actual_peak": 0.917714536190033,
+          "v1_area_m2": 127.0,
+          "area_ratio": 2.1988188976377954,
+          "bbox_width_m": 23.5,
+          "bbox_height_m": 17.5
+        },
+        {
+          "shape": "crescent",
+          "radii": [
+            10.588387923572482,
+            12.603599876168676
+          ],
+          "angle_rad": -3.0000608988490747,
+          "fade_m": 3.177973339601631,
+          "phases": [
+            2.659804957370564,
+            4.111675361857797,
+            4.386134121981632
+          ],
+          "target_area_m2": 259.49588149977615,
+          "id": 2,
+          "center": [
+            -27.0,
+            22.5
+          ],
+          "peak": 0.9124843993702805,
+          "area_m2": 261.5,
+          "actual_peak": 0.9124844074249268,
+          "v1_area_m2": 63.75,
+          "area_ratio": 4.101960784313725,
+          "bbox_width_m": 20.0,
+          "bbox_height_m": 25.5
+        },
+        {
+          "shape": "lobed_blob",
+          "radii": [
+            9.354548784588639,
+            11.287696054208979
+          ],
+          "angle_rad": 1.2404286150323163,
+          "fade_m": 2.5404666716481508,
+          "phases": [
+            5.046319663263499,
+            3.985139447163244,
+            3.275348826762111
+          ],
+          "target_area_m2": 297.4385206351615,
+          "id": 3,
+          "center": [
+            22.0,
+            21.5
+          ],
+          "peak": 0.9267979261753657,
+          "area_m2": 296.75,
+          "actual_peak": 0.9267979264259338,
+          "v1_area_m2": 106.75,
+          "area_ratio": 2.7798594847775178,
+          "bbox_width_m": 20.0,
+          "bbox_height_m": 20.0
+        },
+        {
+          "shape": "ellipse",
+          "radii": [
+            9.171402961895835,
+            10.846618038456262
+          ],
+          "angle_rad": 2.675953278154595,
+          "fade_m": 3.1833844125453012,
+          "phases": [
+            3.4141273039435416,
+            3.28948430637119,
+            5.3879685328983715
+          ],
+          "target_area_m2": 312.5215682022895,
+          "id": 4,
+          "center": [
+            26.5,
+            -21.0
+          ],
+          "peak": 0.9535260424098254,
+          "area_m2": 311.75,
+          "actual_peak": 0.9535260200500488,
+          "v1_area_m2": 112.75,
+          "area_ratio": 2.764966740576497,
+          "bbox_width_m": 19.5,
+          "bbox_height_m": 21.5
+        },
+        {
+          "shape": "rectangle",
+          "radii": [
+            6.650908349777246,
+            18.36816771112048
+          ],
+          "angle_rad": -0.05452080783398146,
+          "fade_m": 3.13889342889445,
+          "phases": [
+            0.6197678305521422,
+            3.619952913497242,
+            0.07892252352394159
+          ],
+          "target_area_m2": 488.66,
+          "id": 5,
+          "center": [
+            -21.5,
+            -10.0
+          ],
+          "peak": 0.9609338938266523,
+          "area_m2": 489.75,
+          "actual_peak": 0.9609338641166687,
+          "v1_area_m2": 230.5,
+          "area_ratio": 2.1247288503253796,
+          "bbox_width_m": 15.5,
+          "bbox_height_m": 37.5
+        },
+        {
+          "shape": "hexagon",
+          "radii": [
+            10.207064974771162,
+            11.955652535715313
+          ],
+          "angle_rad": -0.6065917608088851,
+          "fade_m": 2.5193420437735443,
+          "phases": [
+            0.706424548788607,
+            4.97124025851158,
+            0.31179079321210074
+          ],
+          "target_area_m2": 317.03945359987216,
+          "id": 6,
+          "center": [
+            -4.5,
+            24.0
+          ],
+          "peak": 0.9539216401013686,
+          "area_m2": 314.25,
+          "actual_peak": 0.9539216160774231,
+          "v1_area_m2": 61.25,
+          "area_ratio": 5.130612244897959,
+          "bbox_width_m": 21.5,
+          "bbox_height_m": 19.5
+        },
+        {
+          "shape": "irregular_blob",
+          "radii": [
+            10.18508756437688,
+            9.708738900338128
+          ],
+          "angle_rad": 0.5160195646337167,
+          "fade_m": 2.5918633824891613,
+          "phases": [
+            2.2619864456623993,
+            0.6457291115036268,
+            5.94491680777044
+          ],
+          "target_area_m2": 321.37415647875173,
+          "id": 7,
+          "center": [
+            -1.5,
+            -1.5
+          ],
+          "peak": 0.4109697079844088,
+          "area_m2": 317.75,
+          "actual_peak": 0.41096970438957214,
+          "v1_area_m2": 116.75,
+          "area_ratio": 2.721627408993576,
+          "bbox_width_m": 22.5,
+          "bbox_height_m": 22.0
+        },
+        {
+          "shape": "crescent",
+          "radii": [
+            11.616240638600454,
+            11.332724372083105
+          ],
+          "angle_rad": -1.5542967852168847,
+          "fade_m": 3.4981757109046736,
+          "phases": [
+            6.065788546302991,
+            0.7105900124904307,
+            2.4532667920192694
+          ],
+          "target_area_m2": 258.2039556576705,
+          "id": 8,
+          "center": [
+            4.0,
+            -25.5
+          ],
+          "peak": 0.7671298496222647,
+          "area_m2": 257.5,
+          "actual_peak": 0.7671298384666443,
+          "v1_area_m2": 52.0,
+          "area_ratio": 4.951923076923077,
+          "bbox_width_m": 22.5,
+          "bbox_height_m": 21.5
+        }
+      ],
+      "v1_soft_area_m2": 870.75,
+      "start_eligible_m2": 214.75,
+      "goal_eligible_m2": 684.75,
+      "placement_restart": 340,
+      "file": "L5_04.npz",
+      "sha256": "d2a69f8bfeb026892f960b53e9b10c2df5d5c3e1f7d3cf51344a647fff0348e2",
+      "fields": {
+        "H": "fb4f56f2943d4f67f29c906a2c1d792346d46d3d0b1882f353a11e83483822df",
+        "soft": "7b635bc179dcadf9f1fa5b48c62251317592d1a185c8f41cdca35781a4d35b9c",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "c7d420f1088ef15cc7842293adeb1fda02d9cdd04768ec9ca11479c2fe6177ef"
+      },
+      "soft_area_m2": 2528.5,
+      "critical_area_m2": 892.25
+    },
+    {
+      "id": "L5_05",
+      "level": 5,
+      "number": 5,
+      "map_seed": 2026121152,
+      "patches": [
+        {
+          "shape": "crescent",
+          "radii": [
+            11.249623411852362,
+            12.766625044135646
+          ],
+          "angle_rad": 1.5856571544634113,
+          "fade_m": 2.6845762261223087,
+          "phases": [
+            0.1003425139592956,
+            6.054156470314503,
+            2.6355284170947293
+          ],
+          "target_area_m2": 281.03074825883044,
+          "id": 1,
+          "center": [
+            -10.0,
+            -17.5
+          ],
+          "peak": 0.983017736871866,
+          "area_m2": 279.75,
+          "actual_peak": 0.9830177426338196,
+          "v1_area_m2": 102.25,
+          "area_ratio": 2.7359413202933984,
+          "bbox_width_m": 25.5,
+          "bbox_height_m": 20.5
+        },
+        {
+          "shape": "lobed_blob",
+          "radii": [
+            9.623465013007998,
+            10.643540007993154
+          ],
+          "angle_rad": 0.8189178190370248,
+          "fade_m": 2.753988428676548,
+          "phases": [
+            4.623710092504935,
+            3.156265152120155,
+            4.056167825687064
+          ],
+          "target_area_m2": 289.059552219887,
+          "id": 2,
+          "center": [
+            25.0,
+            -18.5
+          ],
+          "peak": 0.9176153306772127,
+          "area_m2": 289.0,
+          "actual_peak": 0.9176153540611267,
+          "v1_area_m2": 108.25,
+          "area_ratio": 2.6697459584295613,
+          "bbox_width_m": 17.5,
+          "bbox_height_m": 21.0
+        },
+        {
+          "shape": "ellipse",
+          "radii": [
+            9.69514861989114,
+            9.020192471584355
+          ],
+          "angle_rad": 2.0500310582751426,
+          "fade_m": 3.4448713961704023,
+          "phases": [
+            2.274811844957151,
+            4.131613757864083,
+            0.840121734462036
+          ],
+          "target_area_m2": 274.73889561048406,
+          "id": 3,
+          "center": [
+            25.5,
+            13.0
+          ],
+          "peak": 0.9180707666330894,
+          "area_m2": 276.75,
+          "actual_peak": 0.9180707931518555,
+          "v1_area_m2": 110.25,
+          "area_ratio": 2.510204081632653,
+          "bbox_width_m": 18.5,
+          "bbox_height_m": 19.5
+        },
+        {
+          "shape": "rectangle",
+          "radii": [
+            5.875950590242049,
+            15.807229583285842
+          ],
+          "angle_rad": -0.05896007410835587,
+          "fade_m": 3.457490107474271,
+          "phases": [
+            3.696519751136219,
+            2.91169506730096,
+            5.853394234947942
+          ],
+          "target_area_m2": 371.53000000000003,
+          "id": 4,
+          "center": [
+            7.5,
+            7.0
+          ],
+          "peak": 0.9107434052904987,
+          "area_m2": 373.25,
+          "actual_peak": 0.9107434153556824,
+          "v1_area_m2": 175.25,
+          "area_ratio": 2.12981455064194,
+          "bbox_width_m": 13.5,
+          "bbox_height_m": 32.5
+        },
+        {
+          "shape": "hexagon",
+          "radii": [
+            10.870781594291183,
+            11.344719519421288
+          ],
+          "angle_rad": 3.1075925445221753,
+          "fade_m": 3.258387496572216,
+          "phases": [
+            1.5456064158805791,
+            4.409306007354958,
+            3.212466373386025
+          ],
+          "target_area_m2": 320.4008652384259,
+          "id": 5,
+          "center": [
+            -20.0,
+            23.0
+          ],
+          "peak": 0.5307828637928105,
+          "area_m2": 320.25,
+          "actual_peak": 0.5307828783988953,
+          "v1_area_m2": 83.75,
+          "area_ratio": 3.8238805970149254,
+          "bbox_width_m": 19.5,
+          "bbox_height_m": 22.5
+        }
+      ],
+      "v1_soft_area_m2": 579.75,
+      "start_eligible_m2": 502.25,
+      "goal_eligible_m2": 1349.5,
+      "placement_restart": 0,
+      "file": "L5_05.npz",
+      "sha256": "7bd9e77470241009b72fd982874c5562a26fbf50e4337a03588fdca3703d91fa",
+      "fields": {
+        "H": "dfd79df64bcd7be1815eed1d43faa8fc8389f56212b6be9ed1610baa16405018",
+        "soft": "07aec0ab9f7e677459f30b7f9dcd6336036dd0064e6e024fca36fdbfe72a49f5",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "4147595cf4c7a46c72eaf32db057a57a0f253451baf2f19950f24440301b95ac"
+      },
+      "soft_area_m2": 1539.0,
+      "critical_area_m2": 403.75
+    },
+    {
+      "id": "L5_06",
+      "level": 5,
+      "number": 6,
+      "map_seed": 2026121153,
+      "patches": [
+        {
+          "shape": "lobed_blob",
+          "radii": [
+            8.348883409181315,
+            11.001604775001896
+          ],
+          "angle_rad": 2.5465648150446842,
+          "fade_m": 3.0301903677301483,
+          "phases": [
+            5.4546255967225905,
+            5.309934221480456,
+            4.027699586640091
+          ],
+          "target_area_m2": 258.3567411395811,
+          "id": 1,
+          "center": [
+            -25.5,
+            -25.5
+          ],
+          "peak": 0.9475877629280943,
+          "area_m2": 259.5,
+          "actual_peak": 0.947587788105011,
+          "v1_area_m2": 68.75,
+          "area_ratio": 3.7745454545454544,
+          "bbox_width_m": 19.0,
+          "bbox_height_m": 17.5
+        },
+        {
+          "shape": "ellipse",
+          "radii": [
+            8.988688211197905,
+            10.654662730986521
+          ],
+          "angle_rad": 0.645042295764108,
+          "fade_m": 2.8702736413471914,
+          "phases": [
+            3.411075643942478,
+            5.347355280317904,
+            1.50651796547035
+          ],
+          "target_area_m2": 300.8748563624889,
+          "id": 2,
+          "center": [
+            1.0,
+            -18.0
+          ],
+          "peak": 0.9328139022308326,
+          "area_m2": 302.25,
+          "actual_peak": 0.9328138828277588,
+          "v1_area_m2": 99.25,
+          "area_ratio": 3.045340050377834,
+          "bbox_width_m": 19.5,
+          "bbox_height_m": 20.5
+        },
+        {
+          "shape": "rectangle",
+          "radii": [
+            5.766084247782237,
+            16.981628396716754
+          ],
+          "angle_rad": -0.013979913457560528,
+          "fade_m": 2.861307297253088,
+          "phases": [
+            1.9131288151165067,
+            5.36865030694743,
+            5.357614175289725
+          ],
+          "target_area_m2": 391.67,
+          "id": 3,
+          "center": [
+            -23.5,
+            11.5
+          ],
+          "peak": 0.9651969396103052,
+          "area_m2": 389.75,
+          "actual_peak": 0.965196967124939,
+          "v1_area_m2": 184.75,
+          "area_ratio": 2.1096075778078482,
+          "bbox_width_m": 11.5,
+          "bbox_height_m": 34.5
+        },
+        {
+          "shape": "hexagon",
+          "radii": [
+            10.801051182868505,
+            9.949929211513378
+          ],
+          "angle_rad": 1.6699821706723519,
+          "fade_m": 2.928119487830384,
+          "phases": [
+            5.1508289878791835,
+            1.4348814200152813,
+            5.0553332143603935
+          ],
+          "target_area_m2": 279.2062667772746,
+          "id": 4,
+          "center": [
+            24.0,
+            -6.5
+          ],
+          "peak": 0.9446023484783391,
+          "area_m2": 279.75,
+          "actual_peak": 0.944602370262146,
+          "v1_area_m2": 104.25,
+          "area_ratio": 2.683453237410072,
+          "bbox_width_m": 19.5,
+          "bbox_height_m": 19.5
+        },
+        {
+          "shape": "irregular_blob",
+          "radii": [
+            8.949784297153677,
+            11.024041573982883
+          ],
+          "angle_rad": 2.9822207041441944,
+          "fade_m": 3.0470871413082854,
+          "phases": [
+            2.191125729633527,
+            5.193846871826734,
+            0.09070147401705247
+          ],
+          "target_area_m2": 320.65408105250435,
+          "id": 5,
+          "center": [
+            5.5,
+            20.5
+          ],
+          "peak": 0.6193473915369135,
+          "area_m2": 316.5,
+          "actual_peak": 0.6193473935127258,
+          "v1_area_m2": 91.25,
+          "area_ratio": 3.4684931506849317,
+          "bbox_width_m": 18.5,
+          "bbox_height_m": 25.5
+        },
+        {
+          "shape": "crescent",
+          "radii": [
+            11.210366265278614,
+            11.715461921735807
+          ],
+          "angle_rad": 1.590927784030229,
+          "fade_m": 2.856395565312803,
+          "phases": [
+            1.1880431023414488,
+            4.865614152818988,
+            4.0363292684976795
+          ],
+          "target_area_m2": 255.2967810526987,
+          "id": 6,
+          "center": [
+            5.0,
+            4.5
+          ],
+          "peak": 0.44945737272717634,
+          "area_m2": 257.25,
+          "actual_peak": 0.4494573771953583,
+          "v1_area_m2": 80.5,
+          "area_ratio": 3.1956521739130435,
+          "bbox_width_m": 23.5,
+          "bbox_height_m": 20.5
+        }
+      ],
+      "v1_soft_area_m2": 628.75,
+      "start_eligible_m2": 193.75,
+      "goal_eligible_m2": 1335.25,
+      "placement_restart": 0,
+      "file": "L5_06.npz",
+      "sha256": "4492747cb135822ea27bba034964511ff33f3f289fb74cbfe95756d13fcfb281",
+      "fields": {
+        "H": "405d2d7484de85765172e8760f092cc95a317e1c8d9655885c9e424b554f7af1",
+        "soft": "d1b0e077414844f673c7117780acdd87e9c67560d57bb89fdbac664d0e433d7a",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "89a15de5234ba0a0ded291ec768b5e58b80f555879d3c29271a9418985c0d3b7"
+      },
+      "soft_area_m2": 1805.0,
+      "critical_area_m2": 566.25
+    },
+    {
+      "id": "L5_07",
+      "level": 5,
+      "number": 7,
+      "map_seed": 2026121154,
+      "patches": [
+        {
+          "shape": "ellipse",
+          "radii": [
+            8.466794435884365,
+            9.635281961014448
+          ],
+          "angle_rad": 2.4062975182014466,
+          "fade_m": 3.028974149067001,
+          "phases": [
+            3.4251898646992696,
+            4.231582613651983,
+            1.8054839303023238
+          ],
+          "target_area_m2": 256.2909769274029,
+          "id": 1,
+          "center": [
+            26.0,
+            12.5
+          ],
+          "peak": 0.9161538060096226,
+          "area_m2": 256.25,
+          "actual_peak": 0.9161537885665894,
+          "v1_area_m2": 118.0,
+          "area_ratio": 2.1716101694915255,
+          "bbox_width_m": 18.5,
+          "bbox_height_m": 18.5
+        },
+        {
+          "shape": "rectangle",
+          "radii": [
+            5.730745813936934,
+            16.7626523874746
+          ],
+          "angle_rad": 0.0017354986268377781,
+          "fade_m": 3.4053445854563344,
+          "phases": [
+            2.636006946448476,
+            2.608099351561596,
+            0.05603817812359015
+          ],
+          "target_area_m2": 384.25,
+          "id": 2,
+          "center": [
+            14.5,
+            -16.0
+          ],
+          "peak": 0.9102024673368547,
+          "area_m2": 385.25,
+          "actual_peak": 0.9102024435997009,
+          "v1_area_m2": 181.25,
+          "area_ratio": 2.12551724137931,
+          "bbox_width_m": 11.5,
+          "bbox_height_m": 33.5
+        },
+        {
+          "shape": "hexagon",
+          "radii": [
+            11.613913472265315,
+            10.416686723918898
+          ],
+          "angle_rad": -1.4237475029576698,
+          "fade_m": 2.498934016256235,
+          "phases": [
+            0.31901501415101696,
+            4.053960701688996,
+            2.6190169416054263
+          ],
+          "target_area_m2": 314.3021385295926,
+          "id": 3,
+          "center": [
+            -19.5,
+            -4.0
+          ],
+          "peak": 0.9562013644651759,
+          "area_m2": 314.75,
+          "actual_peak": 0.9562013745307922,
+          "v1_area_m2": 117.5,
+          "area_ratio": 2.678723404255319,
+          "bbox_width_m": 20.5,
+          "bbox_height_m": 21.5
+        },
+        {
+          "shape": "irregular_blob",
+          "radii": [
+            9.01181761949565,
+            11.07658568579691
+          ],
+          "angle_rad": 2.0852835890740886,
+          "fade_m": 3.008733950440888,
+          "phases": [
+            0.9878449404253458,
+            3.5512286015160264,
+            1.3943938166602823
+          ],
+          "target_area_m2": 318.91107813426186,
+          "id": 4,
+          "center": [
+            -24.5,
+            22.5
+          ],
+          "peak": 0.9884121595220347,
+          "area_m2": 320.5,
+          "actual_peak": 0.9884121417999268,
+          "v1_area_m2": 94.75,
+          "area_ratio": 3.3825857519788918,
+          "bbox_width_m": 22.5,
+          "bbox_height_m": 22.0
+        },
+        {
+          "shape": "crescent",
+          "radii": [
+            13.867859393623947,
+            11.627749363527686
+          ],
+          "angle_rad": 0.9369367840254039,
+          "fade_m": 3.244661992706392,
+          "phases": [
+            4.827915937226018,
+            2.722532325956814,
+            5.757622851570879
+          ],
+          "target_area_m2": 313.75841322842206,
+          "id": 5,
+          "center": [
+            5.0,
+            19.5
+          ],
+          "peak": 0.9667806244372087,
+          "area_m2": 313.0,
+          "actual_peak": 0.9667806029319763,
+          "v1_area_m2": 89.5,
+          "area_ratio": 3.4972067039106145,
+          "bbox_width_m": 24.5,
+          "bbox_height_m": 26.0
+        },
+        {
+          "shape": "lobed_blob",
+          "radii": [
+            9.661172480822938,
+            10.454216502407585
+          ],
+          "angle_rad": -2.757154418880683,
+          "fade_m": 2.404751403380195,
+          "phases": [
+            4.305655320928549,
+            0.6491517781240254,
+            5.75681176053043
+          ],
+          "target_area_m2": 284.2800397910789,
+          "id": 6,
+          "center": [
+            -1.5,
+            -11.5
+          ],
+          "peak": 0.5884975502595797,
+          "area_m2": 284.5,
+          "actual_peak": 0.5884975790977478,
+          "v1_area_m2": 93.0,
+          "area_ratio": 3.0591397849462365,
+          "bbox_width_m": 19.0,
+          "bbox_height_m": 20.0
+        },
+        {
+          "shape": "ellipse",
+          "radii": [
+            10.385871828648545,
+            9.421304309089448
+          ],
+          "angle_rad": 1.0121698415276823,
+          "fade_m": 2.346505283483439,
+          "phases": [
+            3.732287265585587,
+            0.5266362125089934,
+            5.150446005117129
+          ],
+          "target_area_m2": 307.40000000000003,
+          "id": 7,
+          "center": [
+            -19.5,
+            -25.5
+          ],
+          "peak": 0.6234445403229283,
+          "area_m2": 308.75,
+          "actual_peak": 0.6234445571899414,
+          "v1_area_m2": 145.0,
+          "area_ratio": 2.1293103448275863,
+          "bbox_width_m": 19.5,
+          "bbox_height_m": 20.5
+        }
+      ],
+      "v1_soft_area_m2": 839.0,
+      "start_eligible_m2": 218.0,
+      "goal_eligible_m2": 1163.25,
+      "placement_restart": 0,
+      "file": "L5_07.npz",
+      "sha256": "cfdb455019b0ca54f1168b6602483092d78df1b29d9bdbcacbaefa37e4f26baa",
+      "fields": {
+        "H": "cf06c93b0f6eddeac9b5e894d9a6277bceaeaf34875ba3c9f8d9b8c5b2cb4a11",
+        "soft": "d7924a6ce8a3bfe5cdbbe7f856bf1bbe9eb97b9c9f36ccc6dfd680559ca16465",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "8ef4f0ae4b9e8612736f418a62b0a7228ae1056a064c2a90b223da01eec5af9f"
+      },
+      "soft_area_m2": 2183.0,
+      "critical_area_m2": 629.5
+    },
+    {
+      "id": "L5_08",
+      "level": 5,
+      "number": 8,
+      "map_seed": 2026121155,
+      "patches": [
+        {
+          "shape": "rectangle",
+          "radii": [
+            4.746803361878569,
+            14.457338502558917
+          ],
+          "angle_rad": 0.09954545908475315,
+          "fade_m": 2.951501616918545,
+          "phases": [
+            3.025110345561907,
+            1.042755920428066,
+            2.9345598881460857
+          ],
+          "target_area_m2": 274.5045720310526,
+          "id": 1,
+          "center": [
+            1.0,
+            20.0
+          ],
+          "peak": 0.903529261754071,
+          "area_m2": 274.75,
+          "actual_peak": 0.9035292863845825,
+          "v1_area_m2": 107.5,
+          "area_ratio": 2.555813953488372,
+          "bbox_width_m": 12.5,
+          "bbox_height_m": 29.5
+        },
+        {
+          "shape": "hexagon",
+          "radii": [
+            11.467726867979163,
+            10.835818859742878
+          ],
+          "angle_rad": -1.3760786489376988,
+          "fade_m": 2.388892278287555,
+          "phases": [
+            2.2840176754396717,
+            2.9526781335377117,
+            2.655859441496512
+          ],
+          "target_area_m2": 322.8332243713659,
+          "id": 2,
+          "center": [
+            -17.0,
+            25.0
+          ],
+          "peak": 0.9637684512066543,
+          "area_m2": 322.75,
+          "actual_peak": 0.9637684226036072,
+          "v1_area_m2": 122.0,
+          "area_ratio": 2.6454918032786887,
+          "bbox_width_m": 21.5,
+          "bbox_height_m": 21.5
+        },
+        {
+          "shape": "irregular_blob",
+          "radii": [
+            9.727069796172747,
+            11.936870163762434
+          ],
+          "angle_rad": 2.9830292670701297,
+          "fade_m": 3.4877135785767592,
+          "phases": [
+            0.10955189741987949,
+            0.9060727898256978,
+            5.9823581730826865
+          ],
+          "target_area_m2": 377.36,
+          "id": 3,
+          "center": [
+            -11.0,
+            -18.5
+          ],
+          "peak": 0.9273623285747803,
+          "area_m2": 372.75,
+          "actual_peak": 0.927362322807312,
+          "v1_area_m2": 178.0,
+          "area_ratio": 2.0941011235955056,
+          "bbox_width_m": 23.5,
+          "bbox_height_m": 25.0
+        },
+        {
+          "shape": "crescent",
+          "radii": [
+            12.168310597775715,
+            11.768774061943256
+          ],
+          "angle_rad": -2.7985869981570137,
+          "fade_m": 2.92693530936803,
+          "phases": [
+            2.9557254555277956,
+            1.9751982283732323,
+            3.9371419936752927
+          ],
+          "target_area_m2": 280.03510376716486,
+          "id": 4,
+          "center": [
+            21.5,
+            -24.5
+          ],
+          "peak": 0.9129215847898635,
+          "area_m2": 280.25,
+          "actual_peak": 0.9129216074943542,
+          "v1_area_m2": 85.25,
+          "area_ratio": 3.2873900293255134,
+          "bbox_width_m": 24.0,
+          "bbox_height_m": 23.5
+        },
+        {
+          "shape": "lobed_blob",
+          "radii": [
+            9.26994615901495,
+            12.113729263188064
+          ],
+          "angle_rad": 0.7630620517464495,
+          "fade_m": 2.6184500312316557,
+          "phases": [
+            0.4672305272647398,
+            0.7956265773509709,
+            4.528959871750018
+          ],
+          "target_area_m2": 316.2237607733714,
+          "id": 5,
+          "center": [
+            26.0,
+            22.0
+          ],
+          "peak": 0.9468268777422039,
+          "area_m2": 315.5,
+          "actual_peak": 0.9468268752098083,
+          "v1_area_m2": 113.25,
+          "area_ratio": 2.7858719646799117,
+          "bbox_width_m": 18.5,
+          "bbox_height_m": 21.5
+        },
+        {
+          "shape": "ellipse",
+          "radii": [
+            9.595552007920023,
+            9.027887534363765
+          ],
+          "angle_rad": -0.8308277238944597,
+          "fade_m": 2.44376058574366,
+          "phases": [
+            1.5290396917048699,
+            1.6698524975643836,
+            6.040698564061612
+          ],
+          "target_area_m2": 272.14851978434007,
+          "id": 6,
+          "center": [
+            -18.0,
+            4.0
+          ],
+          "peak": 0.9221772578279838,
+          "area_m2": 272.25,
+          "actual_peak": 0.922177255153656,
+          "v1_area_m2": 126.0,
+          "area_ratio": 2.1607142857142856,
+          "bbox_width_m": 18.5,
+          "bbox_height_m": 18.5
+        },
+        {
+          "shape": "rectangle",
+          "radii": [
+            5.238613280937747,
+            14.771084607747278
+          ],
+          "angle_rad": 0.022138619050481034,
+          "fade_m": 2.4751228228043085,
+          "phases": [
+            2.4021948613786144,
+            3.1037628809906006,
+            1.4435462209002874
+          ],
+          "target_area_m2": 309.52000000000004,
+          "id": 7,
+          "center": [
+            -30.0,
+            -21.0
+          ],
+          "peak": 0.4371901878309401,
+          "area_m2": 308.75,
+          "actual_peak": 0.4371901750564575,
+          "v1_area_m2": 146.0,
+          "area_ratio": 2.11472602739726,
+          "bbox_width_m": 11.5,
+          "bbox_height_m": 29.5
+        },
+        {
+          "shape": "hexagon",
+          "radii": [
+            9.907050601520938,
+            12.302858937135905
+          ],
+          "angle_rad": 1.473072624649327,
+          "fade_m": 2.7804061794735957,
+          "phases": [
+            2.1253491360574017,
+            1.7818593930778144,
+            2.0908733238940247
+          ],
+          "target_area_m2": 316.65734959523957,
+          "id": 8,
+          "center": [
+            16.0,
+            -1.5
+          ],
+          "peak": 0.48183343373557114,
+          "area_m2": 317.25,
+          "actual_peak": 0.48183342814445496,
+          "v1_area_m2": 65.25,
+          "area_ratio": 4.862068965517241,
+          "bbox_width_m": 24.5,
+          "bbox_height_m": 18.5
+        }
+      ],
+      "v1_soft_area_m2": 943.25,
+      "start_eligible_m2": 239.25,
+      "goal_eligible_m2": 1017.5,
+      "placement_restart": 35,
+      "file": "L5_08.npz",
+      "sha256": "bdb1893d2c626e874d1276e8dc98f5a8c53ff719c636b5bcb300601abf97319c",
+      "fields": {
+        "H": "bb138c4aa595100426bf879f1045e361d13456bdc45d2b33663be70af4dc9746",
+        "soft": "914d2390cdd1e8b7d673d0974cce11143a1b30fcd304a56a461284c0a2ac62bd",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "abd5373e5581518f60be78ff72fd29490983a8b4e5facab5e2506a023c02bfd3"
+      },
+      "soft_area_m2": 2464.25,
+      "critical_area_m2": 785.5
+    },
+    {
+      "id": "L5_09",
+      "level": 5,
+      "number": 9,
+      "map_seed": 2026121156,
+      "patches": [
+        {
+          "shape": "hexagon",
+          "radii": [
+            11.63222815770985,
+            10.196243174616423
+          ],
+          "angle_rad": 1.4289015962776368,
+          "fade_m": 3.2393193579963295,
+          "phases": [
+            1.53735748009624,
+            4.945377825060041,
+            4.620168865099283
+          ],
+          "target_area_m2": 308.1358600385209,
+          "id": 1,
+          "center": [
+            -16.0,
+            20.5
+          ],
+          "peak": 0.9483051619704312,
+          "area_m2": 308.75,
+          "actual_peak": 0.9483051896095276,
+          "v1_area_m2": 78.75,
+          "area_ratio": 3.9206349206349205,
+          "bbox_width_m": 20.5,
+          "bbox_height_m": 21.5
+        },
+        {
+          "shape": "irregular_blob",
+          "radii": [
+            9.231704187577616,
+            9.800102075902918
+          ],
+          "angle_rad": 0.969437182138635,
+          "fade_m": 3.4879448949029674,
+          "phases": [
+            3.837289177759083,
+            3.1179085317459645,
+            0.741033968983955
+          ],
+          "target_area_m2": 294.0328409616035,
+          "id": 2,
+          "center": [
+            25.5,
+            1.0
+          ],
+          "peak": 0.9834699850472964,
+          "area_m2": 291.0,
+          "actual_peak": 0.9834699630737305,
+          "v1_area_m2": 109.25,
+          "area_ratio": 2.663615560640732,
+          "bbox_width_m": 21.0,
+          "bbox_height_m": 22.5
+        },
+        {
+          "shape": "crescent",
+          "radii": [
+            12.088357481819978,
+            11.359485817832658
+          ],
+          "angle_rad": -0.34445880863713185,
+          "fade_m": 2.6216328800793844,
+          "phases": [
+            2.0314599117871364,
+            0.28831510443380653,
+            5.594623435215695
+          ],
+          "target_area_m2": 267.77240773453485,
+          "id": 3,
+          "center": [
+            1.5,
+            4.0
+          ],
+          "peak": 0.967012000749975,
+          "area_m2": 265.75,
+          "actual_peak": 0.9670119881629944,
+          "v1_area_m2": 68.0,
+          "area_ratio": 3.9080882352941178,
+          "bbox_width_m": 23.0,
+          "bbox_height_m": 22.5
+        },
+        {
+          "shape": "lobed_blob",
+          "radii": [
+            10.07324231363536,
+            10.915914417648914
+          ],
+          "angle_rad": 2.5558426427679954,
+          "fade_m": 2.557971185264573,
+          "phases": [
+            2.747258958909704,
+            2.7887600198015043,
+            2.7727458780009235
+          ],
+          "target_area_m2": 310.280996656982,
+          "id": 4,
+          "center": [
+            19.0,
+            -22.5
+          ],
+          "peak": 0.9011982709468491,
+          "area_m2": 310.25,
+          "actual_peak": 0.9011982679367065,
+          "v1_area_m2": 76.75,
+          "area_ratio": 4.042345276872964,
+          "bbox_width_m": 22.0,
+          "bbox_height_m": 18.0
+        },
+        {
+          "shape": "ellipse",
+          "radii": [
+            9.952835770655,
+            8.964389729011913
+          ],
+          "angle_rad": -2.128937027006244,
+          "fade_m": 3.305510678137371,
+          "phases": [
+            5.5511751975115775,
+            4.87404684182571,
+            4.329664159605612
+          ],
+          "target_area_m2": 280.296348400207,
+          "id": 5,
+          "center": [
+            -17.5,
+            -21.0
+          ],
+          "peak": 0.4138251915064311,
+          "area_m2": 281.25,
+          "actual_peak": 0.4138251841068268,
+          "v1_area_m2": 104.5,
+          "area_ratio": 2.6913875598086126,
+          "bbox_width_m": 18.5,
+          "bbox_height_m": 19.5
+        }
+      ],
+      "v1_soft_area_m2": 437.25,
+      "start_eligible_m2": 514.5,
+      "goal_eligible_m2": 1501.0,
+      "placement_restart": 0,
+      "file": "L5_09.npz",
+      "sha256": "f85d7f1ed3dfc3c66dbcf1abe6435b9f832cc1aee847ee78d0b091313893df02",
+      "fields": {
+        "H": "91f0b8dd4f4989e454128cbc1369a83d7075e1eab4f0ef3ba4d32c34960ce7e8",
+        "soft": "15a1f08dfb9e23c50b2145ebfdcbd157fbbcb8b5adf7617c8625d4ebf0457cc3",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "4b9ef1acd99c3d966144803aed279aba8f6b650916e2aea359e81712d7fbfb30"
+      },
+      "soft_area_m2": 1457.0,
+      "critical_area_m2": 493.25
+    },
+    {
+      "id": "L5_10",
+      "level": 5,
+      "number": 10,
+      "map_seed": 2026121157,
+      "patches": [
+        {
+          "shape": "irregular_blob",
+          "radii": [
+            9.050683379921349,
+            10.268655439255713
+          ],
+          "angle_rad": -1.4200990698964902,
+          "fade_m": 2.8812598242439837,
+          "phases": [
+            4.942166986110695,
+            0.38073422563294695,
+            4.121667327341422
+          ],
+          "target_area_m2": 297.49040816102973,
+          "id": 1,
+          "center": [
+            12.0,
+            -7.5
+          ],
+          "peak": 0.9535431902236605,
+          "area_m2": 298.0,
+          "actual_peak": 0.9535431861877441,
+          "v1_area_m2": 134.0,
+          "area_ratio": 2.2238805970149254,
+          "bbox_width_m": 21.0,
+          "bbox_height_m": 22.0
+        },
+        {
+          "shape": "crescent",
+          "radii": [
+            11.76332150694235,
+            11.95343789617416
+          ],
+          "angle_rad": -2.7395888527591903,
+          "fade_m": 3.0773714080758885,
+          "phases": [
+            5.795271036092488,
+            3.356252441113241,
+            0.9390037411814204
+          ],
+          "target_area_m2": 274.5421211564231,
+          "id": 2,
+          "center": [
+            -24.5,
+            18.0
+          ],
+          "peak": 0.939695839596653,
+          "area_m2": 273.25,
+          "actual_peak": 0.9396958351135254,
+          "v1_area_m2": 48.75,
+          "area_ratio": 5.605128205128205,
+          "bbox_width_m": 23.0,
+          "bbox_height_m": 23.5
+        },
+        {
+          "shape": "lobed_blob",
+          "radii": [
+            10.351389089165188,
+            8.722547910626535
+          ],
+          "angle_rad": 0.11357641463974755,
+          "fade_m": 2.685052911129273,
+          "phases": [
+            4.181306766652199,
+            1.3982251347244166,
+            2.9153293094720247
+          ],
+          "target_area_m2": 255.3493203110516,
+          "id": 3,
+          "center": [
+            1.5,
+            -27.0
+          ],
+          "peak": 0.9102221697948513,
+          "area_m2": 254.75,
+          "actual_peak": 0.9102221727371216,
+          "v1_area_m2": 100.75,
+          "area_ratio": 2.5285359801488836,
+          "bbox_width_m": 21.5,
+          "bbox_height_m": 16.5
+        },
+        {
+          "shape": "ellipse",
+          "radii": [
+            9.370289038282644,
+            11.090566279941608
+          ],
+          "angle_rad": -1.9159932378386026,
+          "fade_m": 2.4547941763161316,
+          "phases": [
+            4.763999526531868,
+            0.5374501919609658,
+            2.2222399089723366
+          ],
+          "target_area_m2": 326.48,
+          "id": 4,
+          "center": [
+            21.5,
+            15.5
+          ],
+          "peak": 0.9223664294966107,
+          "area_m2": 327.25,
+          "actual_peak": 0.9223664402961731,
+          "v1_area_m2": 154.0,
+          "area_ratio": 2.125,
+          "bbox_width_m": 21.5,
+          "bbox_height_m": 19.5
+        },
+        {
+          "shape": "rectangle",
+          "radii": [
+            5.04687344891062,
+            15.279757018009922
+          ],
+          "angle_rad": -0.0690035435519525,
+          "fade_m": 3.2804677417919033,
+          "phases": [
+            1.6370679582598755,
+            3.5834430530855537,
+            2.5713543882862058
+          ],
+          "target_area_m2": 308.46000000000004,
+          "id": 5,
+          "center": [
+            -6.5,
+            18.0
+          ],
+          "peak": 0.7703247794181849,
+          "area_m2": 308.75,
+          "actual_peak": 0.7703247666358948,
+          "v1_area_m2": 145.5,
+          "area_ratio": 2.1219931271477663,
+          "bbox_width_m": 12.5,
+          "bbox_height_m": 31.5
+        },
+        {
+          "shape": "hexagon",
+          "radii": [
+            11.367532332021733,
+            11.395785080404536
+          ],
+          "angle_rad": -0.08068703779309949,
+          "fade_m": 3.079032883383656,
+          "phases": [
+            1.201881352678522,
+            4.220515558832126,
+            1.2586219213694323
+          ],
+          "target_area_m2": 336.55,
+          "id": 6,
+          "center": [
+            -23.5,
+            -22.5
+          ],
+          "peak": 0.4099971655237211,
+          "area_m2": 336.25,
+          "actual_peak": 0.4099971652030945,
+          "v1_area_m2": 158.75,
+          "area_ratio": 2.1181102362204722,
+          "bbox_width_m": 20.5,
+          "bbox_height_m": 22.5
+        }
+      ],
+      "v1_soft_area_m2": 741.75,
+      "start_eligible_m2": 306.0,
+      "goal_eligible_m2": 1373.5,
+      "placement_restart": 0,
+      "file": "L5_10.npz",
+      "sha256": "6beb89af781d553feca1ae9f9fc6f576614d9bc221e9969f6e2a30dd3346a406",
+      "fields": {
+        "H": "d7e836192d8258550f35fbd3571b1ad2a7a0059b72dba440b80a241beac4a392",
+        "soft": "dfddb5794c7528f5bd7a13b2a1eb7c5388075f163f4a5ccf976d44fae0bc9f56",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "f0e740193dbe80870d6b29885812ba5b509f53345fd51dc4d9314b4e48f4bac3"
+      },
+      "soft_area_m2": 1798.25,
+      "critical_area_m2": 531.25
+    },
+    {
+      "id": "L5_11",
+      "level": 5,
+      "number": 11,
+      "map_seed": 2026121158,
+      "patches": [
+        {
+          "shape": "crescent",
+          "radii": [
+            13.175069181632626,
+            12.298065461725244
+          ],
+          "angle_rad": -1.4149663564804786,
+          "fade_m": 2.5130464036693247,
+          "phases": [
+            1.770556268086479,
+            4.500523483669196,
+            4.29907498662404
+          ],
+          "target_area_m2": 315.2263279611054,
+          "id": 1,
+          "center": [
+            -4.0,
+            -24.5
+          ],
+          "peak": 0.9622655044324708,
+          "area_m2": 316.25,
+          "actual_peak": 0.9622654914855957,
+          "v1_area_m2": 55.0,
+          "area_ratio": 5.75,
+          "bbox_width_m": 24.5,
+          "bbox_height_m": 25.0
+        },
+        {
+          "shape": "lobed_blob",
+          "radii": [
+            9.232104329588017,
+            12.360192307548663
+          ],
+          "angle_rad": -0.36022618130292017,
+          "fade_m": 3.1512804921419315,
+          "phases": [
+            3.260785213584242,
+            2.526199740944251,
+            4.328270738523872
+          ],
+          "target_area_m2": 320.39644534761567,
+          "id": 2,
+          "center": [
+            7.0,
+            2.0
+          ],
+          "peak": 0.9789305282781574,
+          "area_m2": 321.25,
+          "actual_peak": 0.9789305329322815,
+          "v1_area_m2": 72.75,
+          "area_ratio": 4.415807560137457,
+          "bbox_width_m": 21.0,
+          "bbox_height_m": 21.0
+        },
+        {
+          "shape": "ellipse",
+          "radii": [
+            8.886547915496726,
+            11.357709591924324
+          ],
+          "angle_rad": 1.0512234974512928,
+          "fade_m": 3.1015928260527565,
+          "phases": [
+            0.6001701778008759,
+            0.13682110318575327,
+            0.7648868694872893
+          ],
+          "target_area_m2": 317.0835556161622,
+          "id": 3,
+          "center": [
+            22.5,
+            -21.5
+          ],
+          "peak": 0.9470359065079181,
+          "area_m2": 317.25,
+          "actual_peak": 0.9470359086990356,
+          "v1_area_m2": 113.5,
+          "area_ratio": 2.7951541850220263,
+          "bbox_width_m": 21.5,
+          "bbox_height_m": 19.5
+        },
+        {
+          "shape": "rectangle",
+          "radii": [
+            5.5501664007650815,
+            16.99768857146254
+          ],
+          "angle_rad": -0.0581862126522963,
+          "fade_m": 2.396041979243971,
+          "phases": [
+            5.465549569197299,
+            5.071409841625742,
+            3.4940207168822885
+          ],
+          "target_area_m2": 377.36,
+          "id": 4,
+          "center": [
+            -24.0,
+            -2.0
+          ],
+          "peak": 0.9417465011350973,
+          "area_m2": 377.25,
+          "actual_peak": 0.9417464733123779,
+          "v1_area_m2": 178.0,
+          "area_ratio": 2.11938202247191,
+          "bbox_width_m": 13.5,
+          "bbox_height_m": 34.5
+        },
+        {
+          "shape": "hexagon",
+          "radii": [
+            9.531726575773304,
+            12.77655580386362
+          ],
+          "angle_rad": 2.591532123790185,
+          "fade_m": 3.0467832658883647,
+          "phases": [
+            1.5995877378951484,
+            6.233546674516237,
+            3.678659720859756
+          ],
+          "target_area_m2": 316.39128963359246,
+          "id": 5,
+          "center": [
+            -5.0,
+            22.5
+          ],
+          "peak": 0.9487999289914084,
+          "area_m2": 316.25,
+          "actual_peak": 0.9487999081611633,
+          "v1_area_m2": 99.5,
+          "area_ratio": 3.178391959798995,
+          "bbox_width_m": 20.5,
+          "bbox_height_m": 21.5
+        },
+        {
+          "shape": "irregular_blob",
+          "radii": [
+            9.079105806530853,
+            9.93012173680372
+          ],
+          "angle_rad": 2.1524147946582914,
+          "fade_m": 3.477593249080205,
+          "phases": [
+            2.1146784255419857,
+            4.085706687873523,
+            1.029173299742493
+          ],
+          "target_area_m2": 288.85,
+          "id": 6,
+          "center": [
+            -25.5,
+            24.5
+          ],
+          "peak": 0.4193536927185804,
+          "area_m2": 289.25,
+          "actual_peak": 0.4193536937236786,
+          "v1_area_m2": 136.25,
+          "area_ratio": 2.1229357798165136,
+          "bbox_width_m": 20.5,
+          "bbox_height_m": 20.0
+        },
+        {
+          "shape": "crescent",
+          "radii": [
+            13.192153319531386,
+            11.0395520825996
+          ],
+          "angle_rad": 2.5519950264963533,
+          "fade_m": 3.032437096027577,
+          "phases": [
+            4.935137713876316,
+            0.9659277732264028,
+            4.658467594082348
+          ],
+          "target_area_m2": 282.400389334305,
+          "id": 7,
+          "center": [
+            20.5,
+            23.0
+          ],
+          "peak": 0.634696528922184,
+          "area_m2": 284.75,
+          "actual_peak": 0.6346965432167053,
+          "v1_area_m2": 86.5,
+          "area_ratio": 3.291907514450867,
+          "bbox_width_m": 25.0,
+          "bbox_height_m": 23.5
+        }
+      ],
+      "v1_soft_area_m2": 741.5,
+      "start_eligible_m2": 183.75,
+      "goal_eligible_m2": 995.5,
+      "placement_restart": 19,
+      "file": "L5_11.npz",
+      "sha256": "23976ff3147256a9439cbc570c78c2167630b2bef39e301ab8224642de55dc65",
+      "fields": {
+        "H": "c41e4a61d232cc03943c3198070cf13973c9d4c652f9beeb94251581141acd89",
+        "soft": "b1533b896323cbe93b2e189584a0b0ece3063fdaf491db1b04f263905a87ca5f",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "e859ca47132c37758c11645d092fcf22f782d7f4226bb67615bd377b4d33a7ee"
+      },
+      "soft_area_m2": 2222.25,
+      "critical_area_m2": 815.75
+    },
+    {
+      "id": "L5_12",
+      "level": 5,
+      "number": 12,
+      "map_seed": 2026121159,
+      "patches": [
+        {
+          "shape": "lobed_blob",
+          "radii": [
+            10.548296982450884,
+            10.700860592520272
+          ],
+          "angle_rad": 1.9270237447894987,
+          "fade_m": 3.420921141977255,
+          "phases": [
+            3.2494648959962054,
+            1.6397730573122928,
+            1.1656130391829942
+          ],
+          "target_area_m2": 316.9267738999602,
+          "id": 1,
+          "center": [
+            -9.5,
+            -25.5
+          ],
+          "peak": 0.9478873958190704,
+          "area_m2": 317.5,
+          "actual_peak": 0.9478874206542969,
+          "v1_area_m2": 102.0,
+          "area_ratio": 3.1127450980392157,
+          "bbox_width_m": 20.5,
+          "bbox_height_m": 20.5
+        },
+        {
+          "shape": "ellipse",
+          "radii": [
+            9.172087999106944,
+            10.133215303946093
+          ],
+          "angle_rad": -2.073303565735475,
+          "fade_m": 2.351553645313092,
+          "phases": [
+            1.2810668781118102,
+            5.350455826484258,
+            4.82334245456801
+          ],
+          "target_area_m2": 291.9882369849677,
+          "id": 2,
+          "center": [
+            -10.0,
+            -4.0
+          ],
+          "peak": 0.9104998888516314,
+          "area_m2": 290.75,
+          "actual_peak": 0.9104998707771301,
+          "v1_area_m2": 117.75,
+          "area_ratio": 2.4692144373673037,
+          "bbox_width_m": 19.5,
+          "bbox_height_m": 18.5
+        },
+        {
+          "shape": "rectangle",
+          "radii": [
+            5.297928305431023,
+            15.606100202458931
+          ],
+          "angle_rad": 0.036942963237723225,
+          "fade_m": 2.568148282133565,
+          "phases": [
+            0.02495287187645949,
+            3.913623328313489,
+            1.4415310377208133
+          ],
+          "target_area_m2": 330.72,
+          "id": 3,
+          "center": [
+            -27.5,
+            13.0
+          ],
+          "peak": 0.9841437826571747,
+          "area_m2": 331.25,
+          "actual_peak": 0.9841437935829163,
+          "v1_area_m2": 156.0,
+          "area_ratio": 2.1233974358974357,
+          "bbox_width_m": 11.5,
+          "bbox_height_m": 31.5
+        },
+        {
+          "shape": "hexagon",
+          "radii": [
+            10.029304736505205,
+            11.673510550263751
+          ],
+          "angle_rad": -2.655121366900005,
+          "fade_m": 2.585333648071706,
+          "phases": [
+            3.259395862756497,
+            1.2170081884916522,
+            2.3197391456728744
+          ],
+          "target_area_m2": 304.16655170954283,
+          "id": 4,
+          "center": [
+            10.0,
+            -12.0
+          ],
+          "peak": 0.9766664678812759,
+          "area_m2": 304.75,
+          "actual_peak": 0.9766664505004883,
+          "v1_area_m2": 80.0,
+          "area_ratio": 3.809375,
+          "bbox_width_m": 20.5,
+          "bbox_height_m": 20.5
+        },
+        {
+          "shape": "irregular_blob",
+          "radii": [
+            8.583657850227697,
+            9.796611933072166
+          ],
+          "angle_rad": -1.3822588323326064,
+          "fade_m": 2.616710622752198,
+          "phases": [
+            4.577575465502978,
+            3.2196205732786427,
+            0.09064666773163466
+          ],
+          "target_area_m2": 269.3692981477577,
+          "id": 5,
+          "center": [
+            25.0,
+            -26.5
+          ],
+          "peak": 0.9065969260961355,
+          "area_m2": 270.25,
+          "actual_peak": 0.9065968990325928,
+          "v1_area_m2": 98.5,
+          "area_ratio": 2.7436548223350252,
+          "bbox_width_m": 23.0,
+          "bbox_height_m": 18.0
+        },
+        {
+          "shape": "crescent",
+          "radii": [
+            11.32673418503944,
+            13.600638482846003
+          ],
+          "angle_rad": 1.8385074533422374,
+          "fade_m": 3.273838631610904,
+          "phases": [
+            0.38418829554512823,
+            4.060220037820808,
+            1.892346093981028
+          ],
+          "target_area_m2": 300.6897903816972,
+          "id": 6,
+          "center": [
+            15.0,
+            24.0
+          ],
+          "peak": 0.9653919698207072,
+          "area_m2": 297.0,
+          "actual_peak": 0.965391993522644,
+          "v1_area_m2": 59.75,
+          "area_ratio": 4.97071129707113,
+          "bbox_width_m": 26.5,
+          "bbox_height_m": 22.0
+        },
+        {
+          "shape": "lobed_blob",
+          "radii": [
+            9.63270770881699,
+            11.289760437290312
+          ],
+          "angle_rad": -0.8265437135178506,
+          "fade_m": 3.411594854617997,
+          "phases": [
+            3.7750930934531692,
+            3.224950213446476,
+            5.068966527102551
+          ],
+          "target_area_m2": 307.99913067595514,
+          "id": 7,
+          "center": [
+            -10.0,
+            16.0
+          ],
+          "peak": 0.6774308740340014,
+          "area_m2": 306.75,
+          "actual_peak": 0.6774308681488037,
+          "v1_area_m2": 92.5,
+          "area_ratio": 3.3162162162162163,
+          "bbox_width_m": 21.5,
+          "bbox_height_m": 18.0
+        },
+        {
+          "shape": "ellipse",
+          "radii": [
+            10.415374316539458,
+            9.13604625481998
+          ],
+          "angle_rad": -0.5151233088418916,
+          "fade_m": 3.3958967699876705,
+          "phases": [
+            0.2281986642904047,
+            0.02215558221107725,
+            3.9686537156360195
+          ],
+          "target_area_m2": 298.93932186016445,
+          "id": 8,
+          "center": [
+            24.5,
+            3.5
+          ],
+          "peak": 0.4427688939391097,
+          "area_m2": 298.25,
+          "actual_peak": 0.4427689015865326,
+          "v1_area_m2": 91.75,
+          "area_ratio": 3.250681198910082,
+          "bbox_width_m": 20.5,
+          "bbox_height_m": 18.5
+        }
+      ],
+      "v1_soft_area_m2": 798.25,
+      "start_eligible_m2": 274.75,
+      "goal_eligible_m2": 742.5,
+      "placement_restart": 67,
+      "file": "L5_12.npz",
+      "sha256": "ff3cf81a774b23afafb7b8f4fb101d5ff29463e25ea33f3af3b7f4652c59aea6",
+      "fields": {
+        "H": "788148c8d0fb882e49572994576d2e7fb4eba03cd2f7169f83ec0ef4e6bdcf67",
+        "soft": "44d9f80b370fe57c6c44320294b2bb1d32d3e889a7c48a703d62c920e8453fb4",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "65f8886aa1395fc1c75b11cca29478e740be12e5de1ebc85d4398ab633fd27c2"
+      },
+      "soft_area_m2": 2416.5,
+      "critical_area_m2": 866.75
+    }
+  ],
+  "bank_id": "51e9004b69eca153f077cd0b8fb873b93e489dd003c92dd34130508be12518cc"
+}

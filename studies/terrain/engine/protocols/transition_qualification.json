@@ -1,0 +1,87 @@
+{
+  "passed": true,
+  "checks": {
+    "absolute": true,
+    "brier_vs_all_controls": true,
+    "onset_gain_vs_persistence": true,
+    "development_absolute": true
+  },
+  "winner": "full_interactions",
+  "metrics": {
+    "group": "all",
+    "value": "ALL",
+    "model": "full_interactions",
+    "threshold": 0.125,
+    "n": 22223,
+    "loss_windows": 6389,
+    "stable_slow_windows": 7367,
+    "onset_windows": 621,
+    "recall": 0.954922523086555,
+    "onset_recall": 0.5362318840579711,
+    "stable_slow_fpr": 0.0727568888285598,
+    "fpr": 0.05185044840217254,
+    "precision": 0.8813926610806125,
+    "brier": 0.024980077537121535,
+    "alarms": 6922
+  },
+  "controls": [
+    {
+      "group": "all",
+      "value": "ALL",
+      "model": "persistence",
+      "threshold": 0.5,
+      "n": 22223,
+      "loss_windows": 6389,
+      "stable_slow_windows": 7367,
+      "onset_windows": 621,
+      "recall": 0.8873063077163875,
+      "onset_recall": 0.0,
+      "stable_slow_fpr": 0.0,
+      "fpr": 0.001326259946949602,
+      "precision": 0.9963093145869947,
+      "brier": 0.0333438329658462,
+      "alarms": 5690
+    },
+    {
+      "group": "all",
+      "value": "ALL",
+      "model": "current_only",
+      "threshold": 0.22499999999999998,
+      "n": 22223,
+      "loss_windows": 6389,
+      "stable_slow_windows": 7367,
+      "onset_windows": 621,
+      "recall": 0.9521051807794647,
+      "onset_recall": 0.5072463768115942,
+      "stable_slow_fpr": 0.08008687389710872,
+      "fpr": 0.057281798661109,
+      "precision": 0.8702432045779686,
+      "brier": 0.030988656081206663,
+      "alarms": 6990
+    },
+    {
+      "group": "all",
+      "value": "ALL",
+      "model": "trend_only",
+      "threshold": 0.175,
+      "n": 22223,
+      "loss_windows": 6389,
+      "stable_slow_windows": 7367,
+      "onset_windows": 621,
+      "recall": 0.9536703709500705,
+      "onset_recall": 0.5233494363929146,
+      "stable_slow_fpr": 0.11497217320483236,
+      "fpr": 0.07572312744726538,
+      "precision": 0.8355732309380143,
+      "brier": 0.03198512873647738,
+      "alarms": 7292
+    }
+  ],
+  "delta_brier_vs_best_test_control": -0.0060085785440851264,
+  "descriptive_seed_bootstrap_95": [
+    -0.006263783732521884,
+    -0.005718337993852548
+  ],
+  "comparison_control": "current_only",
+  "notes": "Fresh seed blocks; identical terrain treatment geometry. Window overlap; bootstrap descriptive with six seeds. No safety or navigation qualification."
+}

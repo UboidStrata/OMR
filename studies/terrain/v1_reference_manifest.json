@@ -1,0 +1,4455 @@
+{
+  "version": "sand_bank_v1",
+  "bank_seed": 20261210,
+  "N": 161,
+  "res": 0.5,
+  "extent": [
+    -40,
+    40,
+    -40,
+    40
+  ],
+  "maps": [
+    {
+      "id": "L1_01",
+      "level": 1,
+      "number": 1,
+      "map_seed": 2026121000,
+      "patches": [
+        {
+          "shape": "ellipse",
+          "center": [
+            -3.275337781219929,
+            20.96995607104432
+          ],
+          "radii": [
+            10.111758288903356,
+            8.89710850191582
+          ],
+          "angle_rad": -0.7756717471162231,
+          "fade_m": 2.570942758919489,
+          "peak": 0.4695275590661945,
+          "phases": [
+            0.5493566011625772,
+            5.372828105268098,
+            5.000821787126623
+          ],
+          "id": 1,
+          "area_m2": 282.25,
+          "actual_peak": 0.46952757239341736
+        }
+      ],
+      "file": "L1_01.npz",
+      "sha256": "23aa730501fc5fcf10683ae56ad3d1437953da99806a2c5b7cef8c9cd29e6584",
+      "fields": {
+        "H": "14bfd349c966ec49a88d52bd547867234debc7a80f87f0f158ef072c9484cf89",
+        "soft": "efd22f75c30b9991a4ecd0d6628e52de5f573edb391384cd8c8b80146d1e2026",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "0f3c608b42be252d8ded513ceb0b03643c62cf023b7bb1967734771f40efa80c"
+      },
+      "soft_area_m2": 282.25,
+      "critical_area_m2": 0.0
+    },
+    {
+      "id": "L1_02",
+      "level": 1,
+      "number": 2,
+      "map_seed": 2026121001,
+      "patches": [
+        {
+          "shape": "rectangle",
+          "center": [
+            17.40818798620371,
+            -23.430556364994647
+          ],
+          "radii": [
+            6.6211824003398405,
+            8.3116407036327
+          ],
+          "angle_rad": 2.903267356653206,
+          "fade_m": 2.818676003504419,
+          "peak": 0.36222410069940486,
+          "phases": [
+            2.841048814391602,
+            3.688780014847398,
+            2.0487617646454837
+          ],
+          "id": 1,
+          "area_m2": 220.25,
+          "actual_peak": 0.36222410202026367
+        }
+      ],
+      "file": "L1_02.npz",
+      "sha256": "017659a9026d6e21a2feafc5d0e433256774832e8ac1267c8b552fd79497d2b3",
+      "fields": {
+        "H": "02ccc0894b59d5ec6268e66f3f4e66b05256c835e08b0b198ecfc8d0cdddaa5c",
+        "soft": "6b5b7831d97d0e4d8e25599843aa93ed526a548feb30073c0ece75d957b06b57",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "28c2a4f12fdcdb209a2eb424fa07303232b22ceb77646befc90660bd9c59f0a1"
+      },
+      "soft_area_m2": 220.25,
+      "critical_area_m2": 0.0
+    },
+    {
+      "id": "L1_03",
+      "level": 1,
+      "number": 3,
+      "map_seed": 2026121002,
+      "patches": [
+        {
+          "shape": "hexagon",
+          "center": [
+            -22.23817728284554,
+            -16.871848313271222
+          ],
+          "radii": [
+            7.165782501689265,
+            9.301671768554264
+          ],
+          "angle_rad": -1.753473581337023,
+          "fade_m": 3.056350754795492,
+          "peak": 0.4480158172476426,
+          "phases": [
+            6.059359786046509,
+            4.592096147051673,
+            2.946847490606518
+          ],
+          "id": 1,
+          "area_m2": 172.5,
+          "actual_peak": 0.44801580905914307
+        }
+      ],
+      "file": "L1_03.npz",
+      "sha256": "443a59d033f534a7035cdf380f80c32e53bca3e88b9c3c0b06b46be3af3b4522",
+      "fields": {
+        "H": "cc736e3e9301f9bb0b3f03a5d9fa9bcf0015fa0aa15362c138342a8d86e06ccb",
+        "soft": "4a7ddf11739b262a25d34b6843f9eb4589e1694c9076217f41932c9b5ef5eb5d",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "1a7b61e6477b278507f442876ac31fd5b9a2c2c8208cb88400b9228d8a7cbb34"
+      },
+      "soft_area_m2": 172.5,
+      "critical_area_m2": 0.0
+    },
+    {
+      "id": "L1_04",
+      "level": 1,
+      "number": 4,
+      "map_seed": 2026121003,
+      "patches": [
+        {
+          "shape": "irregular_blob",
+          "center": [
+            4.286761755161031,
+            -20.09358475022696
+          ],
+          "radii": [
+            8.994528825990727,
+            6.738869140714173
+          ],
+          "angle_rad": 0.44952796984661436,
+          "fade_m": 3.1184234539257627,
+          "peak": 0.3250636174461515,
+          "phases": [
+            0.468573825801241,
+            3.694015285803012,
+            4.063623591300456
+          ],
+          "id": 1,
+          "area_m2": 194.75,
+          "actual_peak": 0.3250636160373688
+        }
+      ],
+      "file": "L1_04.npz",
+      "sha256": "08f2af89a1bb30d22e10fd4249240eaaf041a14defa157668a95893409a16345",
+      "fields": {
+        "H": "ebc7af7ce820785f0e21e111de11392096eceb3eff81dbab67a401558641f3a7",
+        "soft": "f6a3ed06cd95ef6dd84a019534ba07669419e66b1de158399db539aa422207b3",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "6213fba568856b12ac71338c9e1a1a960da4449da683cebff8861c3e44ecb307"
+      },
+      "soft_area_m2": 194.75,
+      "critical_area_m2": 0.0
+    },
+    {
+      "id": "L1_05",
+      "level": 1,
+      "number": 5,
+      "map_seed": 2026121004,
+      "patches": [
+        {
+          "shape": "crescent",
+          "center": [
+            -16.662523927995416,
+            20.328445341110527
+          ],
+          "radii": [
+            7.7355737934305875,
+            8.591156057733771
+          ],
+          "angle_rad": -2.3682694073482393,
+          "fade_m": 1.8529201551591135,
+          "peak": 0.4467686204922856,
+          "phases": [
+            3.4658493871978413,
+            4.2323208335621905,
+            0.0471170320207482
+          ],
+          "id": 1,
+          "area_m2": 129.5,
+          "actual_peak": 0.4467686116695404
+        }
+      ],
+      "file": "L1_05.npz",
+      "sha256": "faf7755f7160ac6893a4ad5f5bddba19490a345c3ab393ae93faed424b2ec269",
+      "fields": {
+        "H": "1640cdfc963fce75a00104372dfeb9ac7ccd3544c64d3ab4aec877084ca1c397",
+        "soft": "f9f6a76e7a37440d8afb919bc6ad561bf4ed73e4fd1ba14ccf9e882936f65c24",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "6989a3bc68de0786f805d6351c00e33357806d12c4ff464b77f24033eb9efb60"
+      },
+      "soft_area_m2": 129.5,
+      "critical_area_m2": 0.0
+    },
+    {
+      "id": "L1_06",
+      "level": 1,
+      "number": 6,
+      "map_seed": 2026121005,
+      "patches": [
+        {
+          "shape": "lobed_blob",
+          "center": [
+            -18.69551148127452,
+            -15.564947737497187
+          ],
+          "radii": [
+            6.710335614130072,
+            8.693894100456749
+          ],
+          "angle_rad": 0.27847856495320267,
+          "fade_m": 1.5594277369699385,
+          "peak": 0.38446419927913084,
+          "phases": [
+            1.2760859164632863,
+            3.061942267018961,
+            0.6880278624730954
+          ],
+          "id": 1,
+          "area_m2": 165.0,
+          "actual_peak": 0.38446420431137085
+        }
+      ],
+      "file": "L1_06.npz",
+      "sha256": "fb6067c57bcb71dde70b8c3855e2fe3174e58f588b94252f980a862bcecbb440",
+      "fields": {
+        "H": "8273c389e8e84bf70ee063372ab263ec1640aff46da50890bde3dde5405ba5be",
+        "soft": "057c928522c65f02e7247d1ca17a9ae9d6fa1abd03a183f6ca2ce73cab356342",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "18ce8a149f8c59e69fae6213059c862f96e8cc55d65054f730244489e06b06ac"
+      },
+      "soft_area_m2": 165.0,
+      "critical_area_m2": 0.0
+    },
+    {
+      "id": "L1_07",
+      "level": 1,
+      "number": 7,
+      "map_seed": 2026121006,
+      "patches": [
+        {
+          "shape": "ellipse",
+          "center": [
+            19.608568736673192,
+            -20.169425356380525
+          ],
+          "radii": [
+            8.17740523344041,
+            6.707068055794743
+          ],
+          "angle_rad": -0.7152429520307622,
+          "fade_m": 3.390822759835157,
+          "peak": 0.3736591541044578,
+          "phases": [
+            0.556339476776739,
+            3.22351999347275,
+            2.7960775170690084
+          ],
+          "id": 1,
+          "area_m2": 171.75,
+          "actual_peak": 0.3736591637134552
+        }
+      ],
+      "file": "L1_07.npz",
+      "sha256": "46073ee4d42d8eaf26995c7d63a958e092acc5e864c658fc0adae1dd6ea5494d",
+      "fields": {
+        "H": "bb284375d4c16ff5612433aa45a988122cb79bce9f83d6ad50b7e39c992f66c4",
+        "soft": "eb2050419c6b89b365ebdf0be0cdcf149ab15cd829ae6758674f84f1636bd2fb",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "bb42f56dd401ce4f035f5ff2394186f340bd56579986282249b6bc891f3364eb"
+      },
+      "soft_area_m2": 171.75,
+      "critical_area_m2": 0.0
+    },
+    {
+      "id": "L1_08",
+      "level": 1,
+      "number": 8,
+      "map_seed": 2026121007,
+      "patches": [
+        {
+          "shape": "rectangle",
+          "center": [
+            -2.214155209119716,
+            20.595743494774077
+          ],
+          "radii": [
+            9.231636332416038,
+            7.648465905139567
+          ],
+          "angle_rad": 2.0292624294144597,
+          "fade_m": 3.129378104112229,
+          "peak": 0.4598716336438953,
+          "phases": [
+            0.027708436084054468,
+            3.0080531601051526,
+            2.8258929996937665
+          ],
+          "id": 1,
+          "area_m2": 282.5,
+          "actual_peak": 0.4598716199398041
+        }
+      ],
+      "file": "L1_08.npz",
+      "sha256": "875a905fe83a862a8708ab9846337ddbbdac688ddab2facb5898512dcecc2a50",
+      "fields": {
+        "H": "3406d4e7b0ab619d79191e2b8a8b2d2442fca77da7e88600beac369145c0c472",
+        "soft": "717e73b1d7154efd17ad5dd4585df6627a5022719482806cfd62a8abf86bbdbe",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "fc7e943d85294852e095e6e4f44ed1713bb0f67137c0275bc26c6405188da534"
+      },
+      "soft_area_m2": 282.5,
+      "critical_area_m2": 0.0
+    },
+    {
+      "id": "L1_09",
+      "level": 1,
+      "number": 9,
+      "map_seed": 2026121008,
+      "patches": [
+        {
+          "shape": "hexagon",
+          "center": [
+            -21.575491205027646,
+            17.188686747381468
+          ],
+          "radii": [
+            10.310143560426877,
+            9.53220720831738
+          ],
+          "angle_rad": -0.5598923075064723,
+          "fade_m": 2.5821634188145075,
+          "peak": 0.3642882216354088,
+          "phases": [
+            1.9146957824709552,
+            0.40042381546866296,
+            4.042165081334957
+          ],
+          "id": 1,
+          "area_m2": 255.25,
+          "actual_peak": 0.36428821086883545
+        }
+      ],
+      "file": "L1_09.npz",
+      "sha256": "811564e0558dd358ad5e6d5b38676c19bf9b99930b6e1b1dd6f997b6466098e5",
+      "fields": {
+        "H": "248d8c0201b88a518434671251580bfb684d4f9d5ed628ed0fb6a44c8d75aaf1",
+        "soft": "893f2d7c6ee7c98b55e60f8424cc7bc371430e672afe1e3fcbd44edec1f4ffd9",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "60da38fb3ffcc09d9b43bdee8c51f0d77f555023f77015fb87046faef84e9078"
+      },
+      "soft_area_m2": 255.25,
+      "critical_area_m2": 0.0
+    },
+    {
+      "id": "L1_10",
+      "level": 1,
+      "number": 10,
+      "map_seed": 2026121009,
+      "patches": [
+        {
+          "shape": "irregular_blob",
+          "center": [
+            22.70262039020452,
+            15.718661619361443
+          ],
+          "radii": [
+            7.562268254955092,
+            6.8195357554569345
+          ],
+          "angle_rad": 0.4949526108632494,
+          "fade_m": 1.6678704743983146,
+          "peak": 0.44934675418277154,
+          "phases": [
+            2.4384088209881725,
+            1.7642984577196221,
+            1.171883616108082
+          ],
+          "id": 1,
+          "area_m2": 166.0,
+          "actual_peak": 0.44934675097465515
+        }
+      ],
+      "file": "L1_10.npz",
+      "sha256": "d6701b47aec11f18bff74f1d5c2989cb8d3cba4427d91f5db5d6b9739ef2da45",
+      "fields": {
+        "H": "310719a24feaf85d993ecd22f622cdcd442127e3647609cc6ce0530b3215f026",
+        "soft": "10a1ecf85d5dbf4c6828328b33b74eff283eec3a721693732bfa75421d6846d2",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "4db158856a959379d02b339b46967ccea61669c69fc6c16b2d16675ce5eaf9d6"
+      },
+      "soft_area_m2": 166.0,
+      "critical_area_m2": 0.0
+    },
+    {
+      "id": "L1_11",
+      "level": 1,
+      "number": 11,
+      "map_seed": 2026121010,
+      "patches": [
+        {
+          "shape": "crescent",
+          "center": [
+            19.46292821783419,
+            14.72555052990195
+          ],
+          "radii": [
+            6.574204191027026,
+            8.805517227601268
+          ],
+          "angle_rad": -0.36798443665003777,
+          "fade_m": 2.9020660068832242,
+          "peak": 0.44488571660398346,
+          "phases": [
+            3.934986619399132,
+            5.249849442537813,
+            3.8599872607029844
+          ],
+          "id": 1,
+          "area_m2": 113.5,
+          "actual_peak": 0.4448857307434082
+        }
+      ],
+      "file": "L1_11.npz",
+      "sha256": "01db7482d2a0e0bba2259e619204eb219dbe8fc9750ea299eb73f34cfa03f9c3",
+      "fields": {
+        "H": "f2b4196745133864069ca2a3f4d53f453124fac122cb99564a7c98e9234790f4",
+        "soft": "304f8b701ad3766a4f054efdcab12b137c683fd9f3f2b7c7161560a5fd4a0ae3",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "34197888aba35abe4705a7ec0edae8a807891721c26e8ffbd1e81a0520d9dfef"
+      },
+      "soft_area_m2": 113.5,
+      "critical_area_m2": 0.0
+    },
+    {
+      "id": "L1_12",
+      "level": 1,
+      "number": 12,
+      "map_seed": 2026121011,
+      "patches": [
+        {
+          "shape": "lobed_blob",
+          "center": [
+            -2.486797095132225,
+            -15.84042481437642
+          ],
+          "radii": [
+            10.276224771277818,
+            8.785349503948542
+          ],
+          "angle_rad": -1.795921189834421,
+          "fade_m": 1.559143702698716,
+          "peak": 0.4564790902324327,
+          "phases": [
+            1.2380091497241774,
+            0.33406132118059584,
+            2.147602820557167
+          ],
+          "id": 1,
+          "area_m2": 253.5,
+          "actual_peak": 0.45647910237312317
+        }
+      ],
+      "file": "L1_12.npz",
+      "sha256": "75c87e9c7e1f72f6475cb4df4ca6ed03e1bc6697b23ede09ed421a0bafe1ea6b",
+      "fields": {
+        "H": "c5f549038f0dd1268ee705d2633d783d51023a23c36aaa447ea8073703a05d9e",
+        "soft": "08480d9b25ef4ddcb3ebb1813935b6cfb34eaa24f97dfd3f03dcd7a77007553d",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "76cc53a11c7a1451bdfaf717c10139c2b52ce069cd4252587c81a68bbfd5a796"
+      },
+      "soft_area_m2": 253.5,
+      "critical_area_m2": 0.0
+    },
+    {
+      "id": "L2_01",
+      "level": 2,
+      "number": 1,
+      "map_seed": 2026121012,
+      "patches": [
+        {
+          "shape": "ellipse",
+          "center": [
+            -19.16361206849086,
+            -20.013408639763057
+          ],
+          "radii": [
+            10.177084191780544,
+            6.965379162909467
+          ],
+          "angle_rad": -1.3456841804312385,
+          "fade_m": 2.833071962787159,
+          "peak": 0.7212498502281753,
+          "phases": [
+            3.1221048518100787,
+            3.132349648811815,
+            0.19643569533486419
+          ],
+          "id": 1,
+          "area_m2": 222.0,
+          "actual_peak": 0.7212498784065247
+        }
+      ],
+      "file": "L2_01.npz",
+      "sha256": "7f703993b0674a0d3fefada667f28c92bfdcfdf4ea920a25212436b02c05a426",
+      "fields": {
+        "H": "249b9394ed8a165892bcdd0df8135db040e5488642494aa0cbb3a6afd6e9faa4",
+        "soft": "e8faddc7ba3d7bfc187a94e8ab73ca1c60a8af3194bc586fc8385ca2c52504d1",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "423d5fc0abe944756f233c50421437695171aa83b4ac5f4f04c06a44551dbb8d"
+      },
+      "soft_area_m2": 222.0,
+      "critical_area_m2": 0.0
+    },
+    {
+      "id": "L2_02",
+      "level": 2,
+      "number": 2,
+      "map_seed": 2026121013,
+      "patches": [
+        {
+          "shape": "rectangle",
+          "center": [
+            21.142441086721803,
+            -16.022540700229406
+          ],
+          "radii": [
+            10.090403011541298,
+            6.705099671888473
+          ],
+          "angle_rad": 0.7530987272626408,
+          "fade_m": 2.157880813161215,
+          "peak": 0.6124559206635349,
+          "phases": [
+            2.3573548921979532,
+            2.8593771717838044,
+            3.562962954137119
+          ],
+          "id": 1,
+          "area_m2": 271.0,
+          "actual_peak": 0.6124559044837952
+        }
+      ],
+      "file": "L2_02.npz",
+      "sha256": "94b5dbb2b9f5bea7ec1361dc73f5e1556302bbc4239b87b3195c3aca21e00803",
+      "fields": {
+        "H": "f7c6c59fdee34261fcac916d38c09f5da98678cb2190936e44dbd97d87e82c15",
+        "soft": "fd85c01e17e4e24a8450b2a09c47fd03e06e7853a38a8c174fd00a82cb22495f",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "99614b156e594c96e9c5f5e8e96828064fa2a20191ce3fa0b5275bfdcb5263c8"
+      },
+      "soft_area_m2": 271.0,
+      "critical_area_m2": 0.0
+    },
+    {
+      "id": "L2_03",
+      "level": 2,
+      "number": 3,
+      "map_seed": 2026121014,
+      "patches": [
+        {
+          "shape": "hexagon",
+          "center": [
+            -20.92881292109285,
+            -19.17209659899653
+          ],
+          "radii": [
+            7.9013508342043846,
+            8.673428007494204
+          ],
+          "angle_rad": 1.480645869809484,
+          "fade_m": 2.202563633083257,
+          "peak": 0.6110932484587736,
+          "phases": [
+            0.5857019062010946,
+            3.3394439841685224,
+            5.88143585977391
+          ],
+          "id": 1,
+          "area_m2": 176.75,
+          "actual_peak": 0.6110932230949402
+        }
+      ],
+      "file": "L2_03.npz",
+      "sha256": "f0b5c1d3402c84c354b60b900a20e57067a0956a30d63be64326914f789cb6be",
+      "fields": {
+        "H": "55886320cd0297909e91aeb9f91b75c7705ee6f9da17145395b39f8bdfe69b02",
+        "soft": "5ba40d0f7b98e4a783f9dc7d51c7f48f1d2789e23099eded3fdbdc8f4b4a9ae3",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "3e6aeeb62d819aa5e33ae972a59051bbb3a5f5466e2eff9665f65ccc0ddb86dd"
+      },
+      "soft_area_m2": 176.75,
+      "critical_area_m2": 0.0
+    },
+    {
+      "id": "L2_04",
+      "level": 2,
+      "number": 4,
+      "map_seed": 2026121015,
+      "patches": [
+        {
+          "shape": "irregular_blob",
+          "center": [
+            0.7810547662460534,
+            17.893172793761995
+          ],
+          "radii": [
+            8.540735248350533,
+            6.592292948853289
+          ],
+          "angle_rad": -2.8353361241690864,
+          "fade_m": 3.3476575158250705,
+          "peak": 0.6983160048449293,
+          "phases": [
+            1.3044847261652897,
+            2.8453552799815394,
+            3.9978753213131357
+          ],
+          "id": 1,
+          "area_m2": 181.75,
+          "actual_peak": 0.6983159780502319
+        }
+      ],
+      "file": "L2_04.npz",
+      "sha256": "901448ce1581078eaa38e3cf73b55272fb373500a7ee3432c0dfe9d5ffcbf490",
+      "fields": {
+        "H": "0e79a1a0ee5e1b04c24668cd7e10afdaf2333a35d8fc43eabc492420c2f7d4dd",
+        "soft": "df4a2d4562f6a125ee6a89889124ea86bf4f4e42aa966bb773f0877c726aab7d",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "914c5dc6eefad656412027fa24c134de924673d78ac7cd482cb0670e8b723dbb"
+      },
+      "soft_area_m2": 181.75,
+      "critical_area_m2": 0.0
+    },
+    {
+      "id": "L2_05",
+      "level": 2,
+      "number": 5,
+      "map_seed": 2026121016,
+      "patches": [
+        {
+          "shape": "crescent",
+          "center": [
+            22.58236682735389,
+            18.33773101067947
+          ],
+          "radii": [
+            7.206121687634036,
+            9.141242885920228
+          ],
+          "angle_rad": -0.26672899798054006,
+          "fade_m": 1.5469065952361931,
+          "peak": 0.735955154449183,
+          "phases": [
+            4.195001767521503,
+            6.122884284531417,
+            2.065910868102574
+          ],
+          "id": 1,
+          "area_m2": 129.75,
+          "actual_peak": 0.7359551787376404
+        }
+      ],
+      "file": "L2_05.npz",
+      "sha256": "15ab0bd41d4b855ab71a65837fc1c6d5808d9c2fb7547c8da8af3c2d62343f60",
+      "fields": {
+        "H": "a319bd4d41ea69de6294be96fc84a05613ab17bd120f142371338e1ff3a31622",
+        "soft": "b41bfcb0f30bc90c08f45201cfca9d69b1ebfc2f8ddef3f55b8ee177e9845dc9",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "85a7be5057866c8ba0706b93010c506948e83a0ba88b7f8961824bd37d792972"
+      },
+      "soft_area_m2": 129.75,
+      "critical_area_m2": 0.0
+    },
+    {
+      "id": "L2_06",
+      "level": 2,
+      "number": 6,
+      "map_seed": 2026121017,
+      "patches": [
+        {
+          "shape": "lobed_blob",
+          "center": [
+            -4.485962448127998,
+            16.03209820700883
+          ],
+          "radii": [
+            9.177446683847878,
+            7.567813778463741
+          ],
+          "angle_rad": -2.9436819855018683,
+          "fade_m": 2.6206207574052756,
+          "peak": 0.7345954386602352,
+          "phases": [
+            4.3694885060024315,
+            3.204554943386551,
+            0.07991451127519532
+          ],
+          "id": 1,
+          "area_m2": 196.25,
+          "actual_peak": 0.7345954179763794
+        }
+      ],
+      "file": "L2_06.npz",
+      "sha256": "7d27a52839f2454b1fe7a497b4e70f3ea19cee047400be8baf289fab26abbfb9",
+      "fields": {
+        "H": "aeae0fb0a383e39f4563587ce262b7e97c1f1dedd483bd936eada11d1d47f349",
+        "soft": "b7b8b9ce067b2a785e8de883b59f1a4f0265a44b1657308bdf0883f14139654c",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "13a4f9784c17b4227463ed1c18037fa6edcd212ba32341d1f016f37aaf2cd08a"
+      },
+      "soft_area_m2": 196.25,
+      "critical_area_m2": 0.0
+    },
+    {
+      "id": "L2_07",
+      "level": 2,
+      "number": 7,
+      "map_seed": 2026121018,
+      "patches": [
+        {
+          "shape": "ellipse",
+          "center": [
+            21.461000441654715,
+            22.303751428289686
+          ],
+          "radii": [
+            8.648831028065224,
+            7.7162780482084194
+          ],
+          "angle_rad": -1.9569191791338438,
+          "fade_m": 2.7824069067102046,
+          "peak": 0.6487180317781971,
+          "phases": [
+            1.7192246238826667,
+            3.0399520021413937,
+            1.3386351201920657
+          ],
+          "id": 1,
+          "area_m2": 209.5,
+          "actual_peak": 0.6487180590629578
+        }
+      ],
+      "file": "L2_07.npz",
+      "sha256": "6d81f34c5e11a1826be27d4ebe3d075df20ca3abc103edb3214159209d7a4b43",
+      "fields": {
+        "H": "831a32a34ad5cdcde51ab66cfea8220044fff9e737980906a9f79b6296b649da",
+        "soft": "7a929f7ee5b73a1e1cbd1b99fd90474288d29f9cc9303b4989521ae646d237b2",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "f4124d63d6c3e39a02a4fe201db8376c395f864672380c9fc366b6393797daf0"
+      },
+      "soft_area_m2": 209.5,
+      "critical_area_m2": 0.0
+    },
+    {
+      "id": "L2_08",
+      "level": 2,
+      "number": 8,
+      "map_seed": 2026121019,
+      "patches": [
+        {
+          "shape": "rectangle",
+          "center": [
+            -3.1716051431905914,
+            -17.996886030354347
+          ],
+          "radii": [
+            6.205257989985704,
+            7.807526356793561
+          ],
+          "angle_rad": 1.5530656790419837,
+          "fade_m": 2.423399883386397,
+          "peak": 0.6032275264828582,
+          "phases": [
+            0.12683160387504133,
+            3.172694776260069,
+            3.517171361471898
+          ],
+          "id": 1,
+          "area_m2": 196.25,
+          "actual_peak": 0.6032275557518005
+        }
+      ],
+      "file": "L2_08.npz",
+      "sha256": "7a6f3466e829438cc9dec8e873b87b235d6757f720cc1211f37cdd1687f54d91",
+      "fields": {
+        "H": "e23422b21e02ab2d4d0c6097294212a68e7e559197c4a48f9619ccd2c2a3e669",
+        "soft": "f281dcc66c12db22b742fcfd48f250115926a1340665fe3b9e41460d2cbbf0e5",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "688e7a8b9113e8a4f72fe9fb10cd81096b82926ee36e3588fe6f5dc594c48043"
+      },
+      "soft_area_m2": 196.25,
+      "critical_area_m2": 0.0
+    },
+    {
+      "id": "L2_09",
+      "level": 2,
+      "number": 9,
+      "map_seed": 2026121020,
+      "patches": [
+        {
+          "shape": "hexagon",
+          "center": [
+            1.0412334436396549,
+            -14.507444928913957
+          ],
+          "radii": [
+            8.27938437379532,
+            10.730795588181735
+          ],
+          "angle_rad": -0.21399996078064376,
+          "fade_m": 2.087377120890141,
+          "peak": 0.7305761596726242,
+          "phases": [
+            5.5617744134981635,
+            1.9801709536635714,
+            1.9186362277231803
+          ],
+          "id": 1,
+          "area_m2": 231.0,
+          "actual_peak": 0.7305761575698853
+        }
+      ],
+      "file": "L2_09.npz",
+      "sha256": "883449254d89dd67cedb974f879260a5ea6663bdd80e579d14ead8e70d669b35",
+      "fields": {
+        "H": "d3cb1503d5f08c381fb31413a2f4cc58b4eaa857f6c57f81fa9bf2c710b03140",
+        "soft": "0210c21d29c19875dbc05046591f528de3cd444bf0de1909899c0638059e542b",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "b11ad98c1f8a6313b1bf26da8119c2535f089be2431bacba8ed042189578f80b"
+      },
+      "soft_area_m2": 231.0,
+      "critical_area_m2": 0.0
+    },
+    {
+      "id": "L2_10",
+      "level": 2,
+      "number": 10,
+      "map_seed": 2026121021,
+      "patches": [
+        {
+          "shape": "irregular_blob",
+          "center": [
+            -16.666221346739587,
+            22.472827276780045
+          ],
+          "radii": [
+            8.954634011576282,
+            8.936112097371936
+          ],
+          "angle_rad": 1.5575605652664484,
+          "fade_m": 2.3578358254761596,
+          "peak": 0.6986283375359696,
+          "phases": [
+            0.5335696713815722,
+            4.807652914558566,
+            5.480384241579971
+          ],
+          "id": 1,
+          "area_m2": 256.75,
+          "actual_peak": 0.6986283659934998
+        }
+      ],
+      "file": "L2_10.npz",
+      "sha256": "e356fdc461017c9caa017126c9da78fd07677075dc3a51d294af5a05311faae4",
+      "fields": {
+        "H": "b34ebfbecdb928fe37d637d46207c12635a624e544f3724abf4dec090ebbc7ae",
+        "soft": "c2af239a37a645af5481daf9899070a6e46027128e1e5fe1d25bad140559803a",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "ed22db04963795e0a6fe17d1455738e25c4effb1b53a0ff755c3cda5993a1730"
+      },
+      "soft_area_m2": 256.75,
+      "critical_area_m2": 0.0
+    },
+    {
+      "id": "L2_11",
+      "level": 2,
+      "number": 11,
+      "map_seed": 2026121022,
+      "patches": [
+        {
+          "shape": "crescent",
+          "center": [
+            -18.67055148126241,
+            19.769913253097982
+          ],
+          "radii": [
+            10.887474937719972,
+            10.359625666508975
+          ],
+          "angle_rad": 0.26820543815842646,
+          "fade_m": 2.795865144609561,
+          "peak": 0.6469715527153175,
+          "phases": [
+            5.704819102983737,
+            6.208333820425044,
+            0.509417990047693
+          ],
+          "id": 1,
+          "area_m2": 219.75,
+          "actual_peak": 0.6469715237617493
+        }
+      ],
+      "file": "L2_11.npz",
+      "sha256": "338f9649cf15dd7909efe1f14c117a99243cd089cf52f1a873781f95535cce7f",
+      "fields": {
+        "H": "5873060ec4d1e3e7ef3ebb64a597c45a193047a7d592e8c358476c4f5cb7d72b",
+        "soft": "7ca1b990b085ae3a33c94cb11f4fb3bc330d7c5fec6879e50cab576e55c0a1cb",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "1a67e88ebfa0af4d2e4e6d41e5ce79edd735c40f7168fde90beef5c5f2389455"
+      },
+      "soft_area_m2": 219.75,
+      "critical_area_m2": 0.0
+    },
+    {
+      "id": "L2_12",
+      "level": 2,
+      "number": 12,
+      "map_seed": 2026121023,
+      "patches": [
+        {
+          "shape": "lobed_blob",
+          "center": [
+            20.667677379828078,
+            -15.908400299657242
+          ],
+          "radii": [
+            9.373629235446309,
+            10.092310797048114
+          ],
+          "angle_rad": -2.8281484674658866,
+          "fade_m": 3.143907015793501,
+          "peak": 0.773642684949906,
+          "phases": [
+            0.2743122211668607,
+            0.4955933925923528,
+            2.1761736292743783
+          ],
+          "id": 1,
+          "area_m2": 267.0,
+          "actual_peak": 0.7736426591873169
+        }
+      ],
+      "file": "L2_12.npz",
+      "sha256": "0aab57ec4febe3050ba636f3d04c9802b0db52e37d52854a54ef6727bfa7efd9",
+      "fields": {
+        "H": "358158b1b5567706f5d1d83c4f588b9fb44fa98ab02e915b81b1612aa0eb6efe",
+        "soft": "ea825b8357331e86aece5ca45b3d0f4abf853c6745fc8d8361493ab29f33b31a",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "f27c857e2c4ba7b957f897f4426d7c2b23bc07501aae79308681fd91ead8c281"
+      },
+      "soft_area_m2": 267.0,
+      "critical_area_m2": 0.0
+    },
+    {
+      "id": "L3_01",
+      "level": 3,
+      "number": 1,
+      "map_seed": 2026121024,
+      "patches": [
+        {
+          "shape": "ellipse",
+          "center": [
+            20.999688994277225,
+            18.77163469026522
+          ],
+          "radii": [
+            6.347703755759716,
+            6.5274550050949465
+          ],
+          "angle_rad": 3.108900357921857,
+          "fade_m": 2.544785611844488,
+          "peak": 0.9418395665790668,
+          "phases": [
+            6.110388200809505,
+            1.004507732978105,
+            0.28914154370389344
+          ],
+          "id": 1,
+          "area_m2": 129.5,
+          "actual_peak": 0.9418395757675171
+        }
+      ],
+      "file": "L3_01.npz",
+      "sha256": "a4c144becf1d6727f23f61e37d0eede620ba22d1343e3006892de9892dbcf261",
+      "fields": {
+        "H": "714fd52b4385bc6b550132d33d5e20ebef75b75b32ddf6cc909c8cd11c2f422a",
+        "soft": "b75b13a29ebae8ddba1ace5a180436c7f6186ca04d5aff14dfbfae5fc5911f3b",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "5f493d9b7db80c265f0e9c773d8a94d8f164e36696a52f4140512b10c0b9ec7a"
+      },
+      "soft_area_m2": 129.5,
+      "critical_area_m2": 38.0
+    },
+    {
+      "id": "L3_02",
+      "level": 3,
+      "number": 2,
+      "map_seed": 2026121025,
+      "patches": [
+        {
+          "shape": "rectangle",
+          "center": [
+            17.607859744730074,
+            21.028929142054253
+          ],
+          "radii": [
+            8.470627066350245,
+            10.4088359844519
+          ],
+          "angle_rad": -2.0936264343544266,
+          "fade_m": 3.3897167244047473,
+          "peak": 0.9620886425698099,
+          "phases": [
+            1.4050414836214484,
+            1.7099880165395163,
+            4.846640026524388
+          ],
+          "id": 1,
+          "area_m2": 352.25,
+          "actual_peak": 0.9620886445045471
+        }
+      ],
+      "file": "L3_02.npz",
+      "sha256": "42382de60234d4ae834f545fbb0023c385640eb75c75408373b63fec233fb928",
+      "fields": {
+        "H": "e97279cf3ed4e253c61baf2303dd9d299ba4c90d89784f2ae6efcc9e9ab09ef8",
+        "soft": "0842424698665d886abbfee82f0a68ae5f48773e9b5ba0f0af543e6b171df4dd",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "53b9dc63f78e64c347ac3f200347e72057bfa0fbc84a5eb10b3614af4195c3d6"
+      },
+      "soft_area_m2": 352.25,
+      "critical_area_m2": 111.0
+    },
+    {
+      "id": "L3_03",
+      "level": 3,
+      "number": 3,
+      "map_seed": 2026121026,
+      "patches": [
+        {
+          "shape": "hexagon",
+          "center": [
+            -18.822621799600366,
+            -18.804310201031164
+          ],
+          "radii": [
+            9.264572441934408,
+            6.477793961839002
+          ],
+          "angle_rad": -2.7421524294974216,
+          "fade_m": 1.8864029417975827,
+          "peak": 0.9367378183200391,
+          "phases": [
+            5.1400132883593415,
+            3.328103940381235,
+            4.7550433112721615
+          ],
+          "id": 1,
+          "area_m2": 155.25,
+          "actual_peak": 0.9367378354072571
+        }
+      ],
+      "file": "L3_03.npz",
+      "sha256": "32d3342b53da05fd90f841d9bf5770a2299bb30b136cdc406c411f0f505e404e",
+      "fields": {
+        "H": "270a7b8a39beeef61ed60aa9ace6866cd0a67b3d962a50d9ab1c7a740f81a2ec",
+        "soft": "ac4f70b07dc6b5b8aee5a58c38f434e67c39e2c105476e752e89302c184d028d",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "1e5d90359b1c9688250117df84c901c62b6ad89f6f0eddfade8ec6b6a60c3d57"
+      },
+      "soft_area_m2": 155.25,
+      "critical_area_m2": 8.0
+    },
+    {
+      "id": "L3_04",
+      "level": 3,
+      "number": 4,
+      "map_seed": 2026121027,
+      "patches": [
+        {
+          "shape": "irregular_blob",
+          "center": [
+            -18.21439307731498,
+            21.331661646438835
+          ],
+          "radii": [
+            7.5324596670560755,
+            6.204466258898323
+          ],
+          "angle_rad": 1.6761697481968074,
+          "fade_m": 2.4693567321812306,
+          "peak": 0.9498225790397479,
+          "phases": [
+            6.224029672527735,
+            5.846943752069397,
+            1.8999261977857789
+          ],
+          "id": 1,
+          "area_m2": 150.0,
+          "actual_peak": 0.9498226046562195
+        }
+      ],
+      "file": "L3_04.npz",
+      "sha256": "d183cc93e2ca2cb59d6fb9feb3457a497b11e2f0c0ec4e9f60985140f7b8de19",
+      "fields": {
+        "H": "1f891d51061b3a6b3fc5ae96165fb6e004eb2f05315dc20a77b9091831d25838",
+        "soft": "932bbc7eb3ccbc978d3642fe17ad50416aa1395f2d68fe10263866780bf7fe3b",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "4509fa256f22501144b9b15b8bf16138030a797156789726fb3ec33cd68f3b6b"
+      },
+      "soft_area_m2": 150.0,
+      "critical_area_m2": 32.25
+    },
+    {
+      "id": "L3_05",
+      "level": 3,
+      "number": 5,
+      "map_seed": 2026121028,
+      "patches": [
+        {
+          "shape": "crescent",
+          "center": [
+            1.0300747937880983,
+            -16.5827120079226
+          ],
+          "radii": [
+            6.40860368547846,
+            7.499262719770535
+          ],
+          "angle_rad": 0.7921908137135598,
+          "fade_m": 3.2074766302416675,
+          "peak": 0.9217714358659181,
+          "phases": [
+            4.109965364298017,
+            0.22242342775966614,
+            5.4889231543373915
+          ],
+          "id": 1,
+          "area_m2": 92.75,
+          "actual_peak": 0.9217714071273804
+        }
+      ],
+      "file": "L3_05.npz",
+      "sha256": "487fdcb450b639ebb5bbf81af0d0d65ca99a24761701050db32cad2a2bd4eb94",
+      "fields": {
+        "H": "53cf6b1f36da2bb4905d682e74380594339bd8af3131793c6deac88163488321",
+        "soft": "99f46a34351ad3e10492fa5d4fad61155abf075ad278688411b09ca97488219e",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "ca485dd8fbcd791b028ac34aa2112bbada23d1c30762fd418fa1cdfbdf0c6be8"
+      },
+      "soft_area_m2": 92.75,
+      "critical_area_m2": 5.25
+    },
+    {
+      "id": "L3_06",
+      "level": 3,
+      "number": 6,
+      "map_seed": 2026121029,
+      "patches": [
+        {
+          "shape": "lobed_blob",
+          "center": [
+            -4.821914274245263,
+            -15.953811683122117
+          ],
+          "radii": [
+            8.443933370569813,
+            7.398938027833779
+          ],
+          "angle_rad": 0.11295878922609637,
+          "fade_m": 2.0843761505401606,
+          "peak": 0.9729678890307545,
+          "phases": [
+            1.5247479478258579,
+            4.893468266813861,
+            3.8275461795804566
+          ],
+          "id": 1,
+          "area_m2": 175.0,
+          "actual_peak": 0.9729678630828857
+        }
+      ],
+      "file": "L3_06.npz",
+      "sha256": "088f9263107c3b947ed85cf688ebbaa6cb4adda831013f0a4d8af2ea3c613dd0",
+      "fields": {
+        "H": "e6ab8381511744a1c86fe73f6ab167d0b957ca1ce671e9568f0bddb97ca5da51",
+        "soft": "850f0ec2b7dbdffb0594764a153717aaacb48514584399e58a51b0f1a819a86e",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "94455dd36ba8e9cd3e2b50dc78b24f5edeaec28f5265af7e3ee21f1bf428c5f5"
+      },
+      "soft_area_m2": 175.0,
+      "critical_area_m2": 93.0
+    },
+    {
+      "id": "L3_07",
+      "level": 3,
+      "number": 7,
+      "map_seed": 2026121030,
+      "patches": [
+        {
+          "shape": "ellipse",
+          "center": [
+            2.1157802216876522,
+            23.70822854515663
+          ],
+          "radii": [
+            6.074157409875154,
+            7.988942014157426
+          ],
+          "angle_rad": 2.2371641112876652,
+          "fade_m": 2.5114386492336607,
+          "peak": 0.9156768733267564,
+          "phases": [
+            1.3297748445661024,
+            4.577887582474257,
+            2.854856621979764
+          ],
+          "id": 1,
+          "area_m2": 153.0,
+          "actual_peak": 0.9156768918037415
+        }
+      ],
+      "file": "L3_07.npz",
+      "sha256": "4c145251da9dca9a61ebb8ec816d0172884fc94288ae8810820619d21c19bef4",
+      "fields": {
+        "H": "7697b82f562355146f1909d9dcb357d08db7baf41ae0c2d827e51025825e9b77",
+        "soft": "d078d710deccd3f90e85ba1932824419232fecf0d531cbac6ada8932ad0c68e5",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "bfa3a44b6213ef293c04b07a498d81c2d41efa40b737b028cd7984db78173663"
+      },
+      "soft_area_m2": 153.0,
+      "critical_area_m2": 21.75
+    },
+    {
+      "id": "L3_08",
+      "level": 3,
+      "number": 8,
+      "map_seed": 2026121031,
+      "patches": [
+        {
+          "shape": "rectangle",
+          "center": [
+            -17.452046815971812,
+            14.882277254036223
+          ],
+          "radii": [
+            7.62836568377588,
+            10.928500920138827
+          ],
+          "angle_rad": -1.280647618220953,
+          "fade_m": 2.5205172685634616,
+          "peak": 0.96188842045361,
+          "phases": [
+            4.086045497505841,
+            2.0903667259549907,
+            4.027277111598964
+          ],
+          "id": 1,
+          "area_m2": 333.25,
+          "actual_peak": 0.9618884325027466
+        }
+      ],
+      "file": "L3_08.npz",
+      "sha256": "decd5e26035f945b4df3d346e89ee62e7f24d684b7b0204d722b959e7ba0a422",
+      "fields": {
+        "H": "2db801c2f9b56b953bccd59755d4515339b52a48c08255d879a58f096ae23cb2",
+        "soft": "a51be9916167345fc0df2320ab17784fc56b5b1da61f68f45256fc4c90c3123e",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "d41ab296ca58e83ce69b86b6548ca3f1b8f6abdb0d0679466ead9d4bda3e3c72"
+      },
+      "soft_area_m2": 333.25,
+      "critical_area_m2": 147.75
+    },
+    {
+      "id": "L3_09",
+      "level": 3,
+      "number": 9,
+      "map_seed": 2026121032,
+      "patches": [
+        {
+          "shape": "hexagon",
+          "center": [
+            0.17769370580769817,
+            17.87901321399392
+          ],
+          "radii": [
+            7.4108983200232625,
+            7.2581059270631885
+          ],
+          "angle_rad": -0.7392134305946358,
+          "fade_m": 2.2127411640895644,
+          "peak": 0.9393519750967015,
+          "phases": [
+            5.6113872471177055,
+            6.149498376024137,
+            1.0973052564501675
+          ],
+          "id": 1,
+          "area_m2": 140.0,
+          "actual_peak": 0.9393519759178162
+        }
+      ],
+      "file": "L3_09.npz",
+      "sha256": "6b889c249160ec153d8bd5ff2ad55677e403c1c8c3eb17f2b90c664624472cf7",
+      "fields": {
+        "H": "194d9dad1a6e1c30063aebe684f9b1277ba899a945f65e4fc9cbb07a151983a1",
+        "soft": "322acb0f5d9856b1ae36a2a191d671b479d79447e1832715b47ba03fb01af4b1",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "ee2b6aba8c39db8e41921a552039e7d92630f1be1f8b7eb06705dd3ad3511666"
+      },
+      "soft_area_m2": 140.0,
+      "critical_area_m2": 43.25
+    },
+    {
+      "id": "L3_10",
+      "level": 3,
+      "number": 10,
+      "map_seed": 2026121033,
+      "patches": [
+        {
+          "shape": "irregular_blob",
+          "center": [
+            18.32476923086803,
+            -20.747322465715133
+          ],
+          "radii": [
+            8.040592269872901,
+            9.609506507279233
+          ],
+          "angle_rad": -1.2838275479418195,
+          "fade_m": 2.1095389346018023,
+          "peak": 0.9283579992574447,
+          "phases": [
+            1.2915415273521273,
+            4.608532908830692,
+            1.7575907797826482
+          ],
+          "id": 1,
+          "area_m2": 248.25,
+          "actual_peak": 0.9283580183982849
+        }
+      ],
+      "file": "L3_10.npz",
+      "sha256": "1ec6b1fcb6ce2253e44cbe1cafa1c5d7381d1311ecc0c62f3c4d79f62e719c75",
+      "fields": {
+        "H": "8dc408ace6e3d24230d933700a111b1e4c84a2b6ec59901b2fd8c189b60c6a3a",
+        "soft": "4212cc075a7b535636080b0ee76e9bae9e97715234d9a37e29bb00434fad449e",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "49a88a3f40ab5d4beabdecdaa376f5e2d7b7121a01b65bb988e674f094ddeabd"
+      },
+      "soft_area_m2": 248.25,
+      "critical_area_m2": 54.25
+    },
+    {
+      "id": "L3_11",
+      "level": 3,
+      "number": 11,
+      "map_seed": 2026121034,
+      "patches": [
+        {
+          "shape": "crescent",
+          "center": [
+            -24.343127323727664,
+            -22.965558511224742
+          ],
+          "radii": [
+            8.242640951414373,
+            6.802199548454084
+          ],
+          "angle_rad": -0.04411195253281619,
+          "fade_m": 2.538787776245682,
+          "peak": 0.9487959690695194,
+          "phases": [
+            3.791218180307841,
+            0.40320629257993623,
+            3.3881015261272873
+          ],
+          "id": 1,
+          "area_m2": 109.75,
+          "actual_peak": 0.9487959742546082
+        }
+      ],
+      "file": "L3_11.npz",
+      "sha256": "9e498adf0d314b0b443b3acc52d712b732b507c59897511959f753f6a29a5055",
+      "fields": {
+        "H": "3fc4fe9f33492cb9fef02f236fbc2a5fd32532b563391635a77980aa66338862",
+        "soft": "49bf6e0118f6a1305322a56c00dd4a87e932dd19503caf67cf8ca3430d5509c9",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "142bb130efc6f7e0fd47be2ed5a2599814d0e4d021dfba315ad928b93b13abf4"
+      },
+      "soft_area_m2": 109.75,
+      "critical_area_m2": 12.0
+    },
+    {
+      "id": "L3_12",
+      "level": 3,
+      "number": 12,
+      "map_seed": 2026121035,
+      "patches": [
+        {
+          "shape": "lobed_blob",
+          "center": [
+            19.483531157301645,
+            -15.7845016969931
+          ],
+          "radii": [
+            7.479432593338819,
+            6.913811979558639
+          ],
+          "angle_rad": 0.7519338876559374,
+          "fade_m": 2.7478498770728574,
+          "peak": 0.9447101490008192,
+          "phases": [
+            3.4876838814372113,
+            5.486364766144123,
+            1.0172776190733162
+          ],
+          "id": 1,
+          "area_m2": 144.5,
+          "actual_peak": 0.9447101354598999
+        }
+      ],
+      "file": "L3_12.npz",
+      "sha256": "797ca0fe1b70dfcaefe27778eac2535d2cac50b0eaf3bc236ad9a6700c7740f5",
+      "fields": {
+        "H": "a48a56f29fa1124b5ba2a0ab7b85d737e65efbcd67abfe5a67781d31e0d780a7",
+        "soft": "c7741bbf553671849780b5b45df2251d8f10db0852aad8df6d84fc80f0df5e61",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "a9fa9a15a040fca7d111bcfc0e8b2f6a6a126e2d02e257a98d6c5a5e9b2f9d7c"
+      },
+      "soft_area_m2": 144.5,
+      "critical_area_m2": 29.5
+    },
+    {
+      "id": "L4_01",
+      "level": 4,
+      "number": 1,
+      "map_seed": 2026121036,
+      "patches": [
+        {
+          "shape": "ellipse",
+          "center": [
+            26.430922652713946,
+            10.293602956411618
+          ],
+          "radii": [
+            4.724582132572188,
+            4.98024420053259
+          ],
+          "angle_rad": -0.5558463234856656,
+          "fade_m": 1.644629927146872,
+          "peak": 0.40595999441156017,
+          "phases": [
+            1.9669346537698325,
+            6.122485153967509,
+            0.6908170868024858
+          ],
+          "id": 1,
+          "area_m2": 74.75,
+          "actual_peak": 0.40595999360084534
+        },
+        {
+          "shape": "rectangle",
+          "center": [
+            15.67159306903055,
+            -1.8003703924266041
+          ],
+          "radii": [
+            7.106295879839916,
+            6.806669899083041
+          ],
+          "angle_rad": 1.623247535229062,
+          "fade_m": 2.3653999016118643,
+          "peak": 0.7697383759084355,
+          "phases": [
+            3.0603248549835955,
+            4.230474573271758,
+            2.8884808114527685
+          ],
+          "id": 2,
+          "area_m2": 193.75,
+          "actual_peak": 0.7697383761405945
+        }
+      ],
+      "file": "L4_01.npz",
+      "sha256": "3fccb81dda7d03b3905bd3810dc3532e4e688de07da43560a512a0b125c6acd1",
+      "fields": {
+        "H": "201b5d31b33d00e18aa350afef81622ed1cb7f016f4204297aff629533ac6fec",
+        "soft": "7fa61626e41d5eda4fa8209e2bcf07133d05e87c1208d8b91fc6d4a89d16b898",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "9fb8ee865f23d4c6c954c7367398fad170942adb5d482990f540edb2914722b3"
+      },
+      "soft_area_m2": 268.5,
+      "critical_area_m2": 0.0
+    },
+    {
+      "id": "L4_02",
+      "level": 4,
+      "number": 2,
+      "map_seed": 2026121037,
+      "patches": [
+        {
+          "shape": "rectangle",
+          "center": [
+            12.227268330810418,
+            -11.346989663050426
+          ],
+          "radii": [
+            6.372496971634218,
+            6.108151768814528
+          ],
+          "angle_rad": 0.8068529544631002,
+          "fade_m": 2.686320061550466,
+          "peak": 0.3733423704552448,
+          "phases": [
+            3.7489034748608723,
+            1.0555168460570448,
+            2.5446279748334453
+          ],
+          "id": 1,
+          "area_m2": 156.25,
+          "actual_peak": 0.373342365026474
+        },
+        {
+          "shape": "hexagon",
+          "center": [
+            -8.741602166355968,
+            -19.031874440780932
+          ],
+          "radii": [
+            7.454941036783586,
+            7.057299576141853
+          ],
+          "angle_rad": 2.697219096023166,
+          "fade_m": 2.270397314448297,
+          "peak": 0.7684401360934564,
+          "phases": [
+            5.089146982256567,
+            1.6534481132907501,
+            3.091788160987725
+          ],
+          "id": 2,
+          "area_m2": 136.75,
+          "actual_peak": 0.7684401273727417
+        },
+        {
+          "shape": "irregular_blob",
+          "center": [
+            -25.478230119735038,
+            -5.399145875632357
+          ],
+          "radii": [
+            7.512530376476985,
+            4.94999821526244
+          ],
+          "angle_rad": 1.5023107255563506,
+          "fade_m": 2.9039140441101536,
+          "peak": 0.9637049179068398,
+          "phases": [
+            2.8675477103091196,
+            0.08834710549633139,
+            5.27820147264461
+          ],
+          "id": 3,
+          "area_m2": 118.75,
+          "actual_peak": 0.9637049436569214
+        }
+      ],
+      "file": "L4_02.npz",
+      "sha256": "771a775e9b1470aef4e357e2653cb184f346b942a1d85cdd27e06fd7d30923dc",
+      "fields": {
+        "H": "b26dc3d736cfc0eb8259d2b2dc54f888ffc57d9db7928e79d9f8fac15e1bc205",
+        "soft": "4d264c453271a07e8838f159c37cf98b29e541defca6945f60c829dafe2c0bea",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "81c35928c95637b677fd2f04266d000c0d29f8f095478ef56cd3ea58e32c208e"
+      },
+      "soft_area_m2": 411.75,
+      "critical_area_m2": 7.25
+    },
+    {
+      "id": "L4_03",
+      "level": 4,
+      "number": 3,
+      "map_seed": 2026121038,
+      "patches": [
+        {
+          "shape": "hexagon",
+          "center": [
+            -27.963574735992328,
+            -25.26599715831118
+          ],
+          "radii": [
+            4.83958530359349,
+            5.498899721240623
+          ],
+          "angle_rad": -0.3131701409499641,
+          "fade_m": 2.5573350854202133,
+          "peak": 0.4203841143649183,
+          "phases": [
+            2.5805795796528996,
+            1.7010720707788183,
+            3.502275068551013
+          ],
+          "id": 1,
+          "area_m2": 69.0,
+          "actual_peak": 0.42038410902023315
+        },
+        {
+          "shape": "irregular_blob",
+          "center": [
+            -15.055476449922615,
+            18.902866678882035
+          ],
+          "radii": [
+            7.44768782758058,
+            7.285383062362066
+          ],
+          "angle_rad": 2.9882407961361555,
+          "fade_m": 1.7929084147032515,
+          "peak": 0.6906412699699664,
+          "phases": [
+            5.689325129007832,
+            4.084166190599173,
+            2.53703929923246
+          ],
+          "id": 2,
+          "area_m2": 174.5,
+          "actual_peak": 0.6906412839889526
+        },
+        {
+          "shape": "crescent",
+          "center": [
+            -16.076922826140354,
+            -5.834607025807564
+          ],
+          "radii": [
+            7.549162078471921,
+            4.914824252425701
+          ],
+          "angle_rad": 0.3225641796192029,
+          "fade_m": 2.502332663906338,
+          "peak": 0.9203503120841913,
+          "phases": [
+            5.623245107006321,
+            0.882591273614293,
+            2.2391713996688716
+          ],
+          "id": 3,
+          "area_m2": 72.25,
+          "actual_peak": 0.9203503131866455
+        },
+        {
+          "shape": "lobed_blob",
+          "center": [
+            1.8681580588605549,
+            11.623757645392907
+          ],
+          "radii": [
+            7.524073178735898,
+            6.028515287097501
+          ],
+          "angle_rad": -1.5319496991620762,
+          "fade_m": 2.089743432689514,
+          "peak": 0.4414743433518883,
+          "phases": [
+            0.9236783895398128,
+            1.4296321218287305,
+            5.1239752372138305
+          ],
+          "id": 4,
+          "area_m2": 127.25,
+          "actual_peak": 0.4414743483066559
+        }
+      ],
+      "file": "L4_03.npz",
+      "sha256": "b0d4ce33e8ddbae37e49b97807c6789f46c90d8162adadb57a7f0d14c441d140",
+      "fields": {
+        "H": "d417c9dee1721d90bb0e465a32da958a8c78d2ff585b40a2c76eb16a2626ada2",
+        "soft": "a090df598468763328d47cccc4bc313f20c6ff915ce1911caf4345fc87af787b",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "940f4616121892c20fc8b201caae9d465b2271f7fb4f77cc2556d95de07a9c27"
+      },
+      "soft_area_m2": 443.0,
+      "critical_area_m2": 7.0
+    },
+    {
+      "id": "L4_04",
+      "level": 4,
+      "number": 4,
+      "map_seed": 2026121039,
+      "patches": [
+        {
+          "shape": "irregular_blob",
+          "center": [
+            -25.478492663558587,
+            19.14971441565099
+          ],
+          "radii": [
+            7.170800833389304,
+            6.418153035680192
+          ],
+          "angle_rad": 0.8597779275445454,
+          "fade_m": 1.5955059392719206,
+          "peak": 0.37010433392604886,
+          "phases": [
+            1.195944051523556,
+            0.825252681707938,
+            1.0464572435102524
+          ],
+          "id": 1,
+          "area_m2": 148.25,
+          "actual_peak": 0.3701043426990509
+        },
+        {
+          "shape": "crescent",
+          "center": [
+            2.3002222856411336,
+            -1.0766326701252638
+          ],
+          "radii": [
+            6.953549960110588,
+            7.090504131778848
+          ],
+          "angle_rad": -3.0712930734806374,
+          "fade_m": 3.209321230763308,
+          "peak": 0.7506260745990545,
+          "phases": [
+            0.37590542268980165,
+            5.546814834468224,
+            2.055553037696825
+          ],
+          "id": 2,
+          "area_m2": 96.0,
+          "actual_peak": 0.7506260871887207
+        }
+      ],
+      "file": "L4_04.npz",
+      "sha256": "41cefed30e4664149f4c3cae9e3ebb3e4fd4c57abca7ba591667df6379ecce29",
+      "fields": {
+        "H": "87af9715ed2f8c8a2cc22fb5f2ec0308664790a86e85f6075238dead45a4945c",
+        "soft": "2a93f3fa343abee1ac55649de8b16fa17afe3506ec52eeef14e8a996065d8197",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "63766f75db2aa684ef25790796029ec5f43e4d7f969324165b31d88bd52ee135"
+      },
+      "soft_area_m2": 244.25,
+      "critical_area_m2": 0.0
+    },
+    {
+      "id": "L4_05",
+      "level": 4,
+      "number": 5,
+      "map_seed": 2026121040,
+      "patches": [
+        {
+          "shape": "crescent",
+          "center": [
+            -21.980549164930288,
+            9.24371606054276
+          ],
+          "radii": [
+            7.432343984566536,
+            4.996121426184897
+          ],
+          "angle_rad": 1.2936252877393821,
+          "fade_m": 3.03894588171641,
+          "peak": 0.3507957042151278,
+          "phases": [
+            1.5782970764436848,
+            5.530795777875398,
+            1.7285532767971854
+          ],
+          "id": 1,
+          "area_m2": 72.25,
+          "actual_peak": 0.350795716047287
+        },
+        {
+          "shape": "lobed_blob",
+          "center": [
+            13.05934947849535,
+            13.826796362386766
+          ],
+          "radii": [
+            7.949141796596083,
+            6.401676640456934
+          ],
+          "angle_rad": -2.0061502217396883,
+          "fade_m": 2.749491497309145,
+          "peak": 0.7411836042844702,
+          "phases": [
+            5.2098984593328215,
+            2.0930018913502786,
+            1.4443723020958064
+          ],
+          "id": 2,
+          "area_m2": 144.0,
+          "actual_peak": 0.7411835789680481
+        },
+        {
+          "shape": "ellipse",
+          "center": [
+            20.82038244714569,
+            -1.1992309476416452
+          ],
+          "radii": [
+            4.569985595866596,
+            4.957850666810103
+          ],
+          "angle_rad": -1.7513934742567612,
+          "fade_m": 2.6753578579194564,
+          "peak": 0.9346243820787721,
+          "phases": [
+            2.921828575350313,
+            0.22143070217073865,
+            2.9415888371633705
+          ],
+          "id": 3,
+          "area_m2": 71.75,
+          "actual_peak": 0.9346243739128113
+        }
+      ],
+      "file": "L4_05.npz",
+      "sha256": "805090fd92f3e8d16a9a6a31df746658954a7b090bbdafb9bb64770f7df9cdf8",
+      "fields": {
+        "H": "3095f3a3aaba7c85b44a7e5e2517110cfb7a37eebafd604f866b08d3094c7e40",
+        "soft": "93e1eb2907d7877ffee106339b40ae65a800c0c8e1781bb0178f723914275127",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "b925c0337ae9418062e7bee1a00e0b079132e4dc396ebea352654cebe27f2bfb"
+      },
+      "soft_area_m2": 288.0,
+      "critical_area_m2": 13.0
+    },
+    {
+      "id": "L4_06",
+      "level": 4,
+      "number": 6,
+      "map_seed": 2026121041,
+      "patches": [
+        {
+          "shape": "lobed_blob",
+          "center": [
+            -17.04898025985287,
+            11.819840833195471
+          ],
+          "radii": [
+            4.544628876812102,
+            6.502908662408806
+          ],
+          "angle_rad": -0.4303031689686341,
+          "fade_m": 2.4520479454245443,
+          "peak": 0.36374186838100675,
+          "phases": [
+            1.036629312474744,
+            0.9418557559866089,
+            0.6799863101063821
+          ],
+          "id": 1,
+          "area_m2": 84.0,
+          "actual_peak": 0.3637418746948242
+        },
+        {
+          "shape": "ellipse",
+          "center": [
+            26.797122962187387,
+            -22.22265165421215
+          ],
+          "radii": [
+            6.032460358688654,
+            5.8171531359960955
+          ],
+          "angle_rad": 1.4993566916132988,
+          "fade_m": 2.116910755556453,
+          "peak": 0.7586076811208363,
+          "phases": [
+            6.019019797188311,
+            3.387764011621294,
+            1.3788446306093423
+          ],
+          "id": 2,
+          "area_m2": 110.5,
+          "actual_peak": 0.7586076855659485
+        },
+        {
+          "shape": "rectangle",
+          "center": [
+            7.447046039748891,
+            -19.2919650023412
+          ],
+          "radii": [
+            5.969493376194261,
+            7.62374804166761
+          ],
+          "angle_rad": 1.554312734001221,
+          "fade_m": 2.5004706457723733,
+          "peak": 0.9050584297182006,
+          "phases": [
+            3.7029308713902647,
+            6.1480705741235395,
+            4.28957705351576
+          ],
+          "id": 3,
+          "area_m2": 185.25,
+          "actual_peak": 0.9050584435462952
+        },
+        {
+          "shape": "hexagon",
+          "center": [
+            11.880820744638804,
+            -5.744692548829306
+          ],
+          "radii": [
+            5.8493501499305705,
+            5.672530894440326
+          ],
+          "angle_rad": -2.356411896332713,
+          "fade_m": 1.5151077287173862,
+          "peak": 0.39574192988705764,
+          "phases": [
+            2.413514162218862,
+            0.5713879746816587,
+            2.9013065631313717
+          ],
+          "id": 4,
+          "area_m2": 86.75,
+          "actual_peak": 0.39574193954467773
+        }
+      ],
+      "file": "L4_06.npz",
+      "sha256": "972b853e9b5d4140b8b4872abf31227bc93d1e882b4d984385bf569504933a50",
+      "fields": {
+        "H": "c3d5599766a87c8a6fa0507ec404a2900a44ca9d59ad1a20e647dfecda9a3ec8",
+        "soft": "8fdc8a7bc8ee7fe48f0359c996e58c8f275df2c532d9fcec0151c7de86fdb820",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "1f23304c4bb9f10ad8a05f3e262b191a5793090dbc2e190fcde8a148c641cb4d"
+      },
+      "soft_area_m2": 466.5,
+      "critical_area_m2": 30.5
+    },
+    {
+      "id": "L4_07",
+      "level": 4,
+      "number": 7,
+      "map_seed": 2026121042,
+      "patches": [
+        {
+          "shape": "ellipse",
+          "center": [
+            5.898412279579929,
+            -9.328935303124666
+          ],
+          "radii": [
+            5.308250454416045,
+            7.671607702125588
+          ],
+          "angle_rad": 1.6949533753654578,
+          "fade_m": 2.9489608392328597,
+          "peak": 0.47639952629650684,
+          "phases": [
+            1.6910579929761298,
+            5.541443527033121,
+            2.295000304304669
+          ],
+          "id": 1,
+          "area_m2": 128.75,
+          "actual_peak": 0.4763995409011841
+        },
+        {
+          "shape": "rectangle",
+          "center": [
+            -21.388975696085208,
+            1.496111536618642
+          ],
+          "radii": [
+            7.8687169829247825,
+            7.174671621737001
+          ],
+          "angle_rad": -0.4523741213083796,
+          "fade_m": 2.4505813135372536,
+          "peak": 0.6750498568203045,
+          "phases": [
+            1.518348405108837,
+            5.8039810213883705,
+            3.323774912208838
+          ],
+          "id": 2,
+          "area_m2": 225.25,
+          "actual_peak": 0.6750498414039612
+        }
+      ],
+      "file": "L4_07.npz",
+      "sha256": "0dd65643d27597bc684d6174aeda03726d9e6b639aed1da06c45f1d5d70a9b49",
+      "fields": {
+        "H": "f221af24f812652bac31a8a1f6e44d6b9386afb77404f2c10391bc0971aa2f78",
+        "soft": "f4c2553dee00cdd1671d20c5ee5b48e25bd056b86527b028b0d47ddad9a8fba3",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "cf886ab75618b1f1a76b0b1e1a29c6535ef6c00b5010cb30d4e024efea6c63ee"
+      },
+      "soft_area_m2": 354.0,
+      "critical_area_m2": 0.0
+    },
+    {
+      "id": "L4_08",
+      "level": 4,
+      "number": 8,
+      "map_seed": 2026121043,
+      "patches": [
+        {
+          "shape": "rectangle",
+          "center": [
+            -16.116530911122283,
+            14.881291421091873
+          ],
+          "radii": [
+            4.822446039330214,
+            7.434264959566126
+          ],
+          "angle_rad": 0.0035395555804731416,
+          "fade_m": 3.254469820469621,
+          "peak": 0.36345281212189245,
+          "phases": [
+            6.104677199922416,
+            1.5344276909605623,
+            5.286205198681916
+          ],
+          "id": 1,
+          "area_m2": 142.5,
+          "actual_peak": 0.36345282196998596
+        },
+        {
+          "shape": "hexagon",
+          "center": [
+            -0.925700638682649,
+            -13.299176934226018
+          ],
+          "radii": [
+            6.082321090463605,
+            6.256375630416839
+          ],
+          "angle_rad": -0.2084564111125271,
+          "fade_m": 2.2539943280520642,
+          "peak": 0.6277909609824371,
+          "phases": [
+            1.6705360264842617,
+            5.975456579461219,
+            0.007397709783558427
+          ],
+          "id": 2,
+          "area_m2": 98.5,
+          "actual_peak": 0.6277909874916077
+        },
+        {
+          "shape": "irregular_blob",
+          "center": [
+            -2.5066613423912685,
+            7.191391904061305
+          ],
+          "radii": [
+            4.706124431099256,
+            7.512198994868445
+          ],
+          "angle_rad": 0.6776429905271208,
+          "fade_m": 2.3428795417636437,
+          "peak": 0.9612045330986599,
+          "phases": [
+            5.7400586937300755,
+            3.9204303736014765,
+            1.588678622882488
+          ],
+          "id": 3,
+          "area_m2": 114.0,
+          "actual_peak": 0.9612045288085938
+        }
+      ],
+      "file": "L4_08.npz",
+      "sha256": "23129de84608a5857898dbe3a3f914d7dcd1f00c946e8d6a0bac8d06d02054c4",
+      "fields": {
+        "H": "41b3acdd1e20db5751b73908f8b9eb6c965c63f7ad906b32cac682dd25840d7a",
+        "soft": "1b36e0bdf0545c53290d868ed580f382fd41bf967ce2d31229e9739b712d6b77",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "2c545124f3fc3b9e8e6f895cb442e2abba6c1120e99fa2ea434a9c498a4775de"
+      },
+      "soft_area_m2": 355.0,
+      "critical_area_m2": 30.75
+    },
+    {
+      "id": "L4_09",
+      "level": 4,
+      "number": 9,
+      "map_seed": 2026121044,
+      "patches": [
+        {
+          "shape": "hexagon",
+          "center": [
+            13.533521562037656,
+            -5.498720952910158
+          ],
+          "radii": [
+            6.766903153438266,
+            7.2807681337324475
+          ],
+          "angle_rad": -2.576857827727597,
+          "fade_m": 1.7146978345643769,
+          "peak": 0.3580171669893032,
+          "phases": [
+            3.529788072967128,
+            3.33423423372374,
+            3.391059271430704
+          ],
+          "id": 1,
+          "area_m2": 128.75,
+          "actual_peak": 0.3580171763896942
+        },
+        {
+          "shape": "irregular_blob",
+          "center": [
+            -3.9280614408128827,
+            -1.855031713216654
+          ],
+          "radii": [
+            5.410396698298147,
+            4.832192444136034
+          ],
+          "angle_rad": -0.042369093821844395,
+          "fade_m": 2.7584132764588905,
+          "peak": 0.6114634112653485,
+          "phases": [
+            3.0509783427303283,
+            5.681009010095533,
+            1.0129053760017293
+          ],
+          "id": 2,
+          "area_m2": 83.25,
+          "actual_peak": 0.6114634275436401
+        },
+        {
+          "shape": "crescent",
+          "center": [
+            2.6728510067706495,
+            -23.249623241635405
+          ],
+          "radii": [
+            6.464894630243621,
+            6.69817514842322
+          ],
+          "angle_rad": -2.988695760470255,
+          "fade_m": 1.5113062195619056,
+          "peak": 0.9330599557620509,
+          "phases": [
+            5.788457058000412,
+            3.4709394060926546,
+            4.11888258626256
+          ],
+          "id": 3,
+          "area_m2": 84.5,
+          "actual_peak": 0.9330599308013916
+        },
+        {
+          "shape": "lobed_blob",
+          "center": [
+            -17.745946535502917,
+            -0.646260350820846
+          ],
+          "radii": [
+            7.514908355796645,
+            5.099582590975941
+          ],
+          "angle_rad": 0.9133633179985825,
+          "fade_m": 2.884357205812273,
+          "peak": 0.35199045234996745,
+          "phases": [
+            0.15994044919676678,
+            0.544102999148952,
+            2.195671943616269
+          ],
+          "id": 4,
+          "area_m2": 109.25,
+          "actual_peak": 0.3519904613494873
+        }
+      ],
+      "file": "L4_09.npz",
+      "sha256": "5a62b4d2ef66a1b657e21a806bf12e6285b79d23a778549a4fbd9a6a2d90ef3e",
+      "fields": {
+        "H": "a4830d5dfaae179e6a1bf1020f6f28c1cf9f64c3fec5d5abe8d9fca3c5d33a93",
+        "soft": "662978ec501e98fe7f37998359aefba655975bbc8a21f6b73dd5b61de3fbf2b6",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "11cc69b76517ba8d74664fcdb146d672c65cf669883d52283de576c428c726f1"
+      },
+      "soft_area_m2": 405.75,
+      "critical_area_m2": 15.5
+    },
+    {
+      "id": "L4_10",
+      "level": 4,
+      "number": 10,
+      "map_seed": 2026121045,
+      "patches": [
+        {
+          "shape": "irregular_blob",
+          "center": [
+            -3.576805216287873,
+            -13.965112343493349
+          ],
+          "radii": [
+            6.255959053277575,
+            6.068678305458681
+          ],
+          "angle_rad": -0.8998909919629536,
+          "fade_m": 2.1971997605325804,
+          "peak": 0.4131988458906156,
+          "phases": [
+            3.4162568151425114,
+            6.0772826619442215,
+            4.114775340514869
+          ],
+          "id": 1,
+          "area_m2": 121.75,
+          "actual_peak": 0.413198858499527
+        },
+        {
+          "shape": "crescent",
+          "center": [
+            18.3533568717516,
+            -17.91946432418057
+          ],
+          "radii": [
+            7.3061260730183,
+            5.675344856197566
+          ],
+          "angle_rad": -0.4524906727524054,
+          "fade_m": 1.5107373164549869,
+          "peak": 0.6733232570313683,
+          "phases": [
+            0.2365768838193349,
+            1.4031571119748456,
+            4.61692686540669
+          ],
+          "id": 2,
+          "area_m2": 81.0,
+          "actual_peak": 0.6733232736587524
+        }
+      ],
+      "file": "L4_10.npz",
+      "sha256": "ce90069c6634453da7f2660f353e32bb2d4a7616cb3d0c5c0f84a4febb94b427",
+      "fields": {
+        "H": "f7f5a624bd6ce5124c3634d1ccd62fbf8486a36ede8b16a898dd2eac1e537126",
+        "soft": "f2a529959439222e3a67f1bb6dc5c1dc3123dde9da67ba3a58ca201b8b39ad42",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "166beb8e169e677a61b20de000cdad53db42b22648fb2fe11a2855f9db96ac3c"
+      },
+      "soft_area_m2": 202.75,
+      "critical_area_m2": 0.0
+    },
+    {
+      "id": "L4_11",
+      "level": 4,
+      "number": 11,
+      "map_seed": 2026121046,
+      "patches": [
+        {
+          "shape": "crescent",
+          "center": [
+            17.859975268176015,
+            -9.610207207186502
+          ],
+          "radii": [
+            6.536887047570441,
+            4.662769444255288
+          ],
+          "angle_rad": -2.2008046930368153,
+          "fade_m": 2.1288260539296173,
+          "peak": 0.40589621916330454,
+          "phases": [
+            1.674884977499609,
+            5.3058036249760505,
+            4.283325884820107
+          ],
+          "id": 1,
+          "area_m2": 61.0,
+          "actual_peak": 0.40589621663093567
+        },
+        {
+          "shape": "lobed_blob",
+          "center": [
+            -18.17910891505384,
+            4.735949535454324
+          ],
+          "radii": [
+            5.643923864907496,
+            5.588111104517022
+          ],
+          "angle_rad": 2.7574903310794356,
+          "fade_m": 2.6550893837312826,
+          "peak": 0.7381246742362969,
+          "phases": [
+            0.4583442866572504,
+            0.45530490253213485,
+            5.878610554725085
+          ],
+          "id": 2,
+          "area_m2": 89.0,
+          "actual_peak": 0.738124668598175
+        },
+        {
+          "shape": "ellipse",
+          "center": [
+            -3.746380905297883,
+            -13.476580926630628
+          ],
+          "radii": [
+            6.992953510526881,
+            7.285051413553775
+          ],
+          "angle_rad": 3.0097607149205023,
+          "fade_m": 2.915268938723046,
+          "peak": 0.9182156027992809,
+          "phases": [
+            0.33494455121959377,
+            1.5729067196018314,
+            2.5328115686005974
+          ],
+          "id": 3,
+          "area_m2": 160.5,
+          "actual_peak": 0.9182156324386597
+        }
+      ],
+      "file": "L4_11.npz",
+      "sha256": "202ac0a5ee016fc540d1024edc55dbd0014d866fb04d536a79a70e7773338b49",
+      "fields": {
+        "H": "372d6defa0703cdcac50a60b31fa7eb9327ef3e118344e0bc9fbff8959e5b612",
+        "soft": "df1f1c9be8923c874da061dfd36cd0aaee841bc046743c74ab3bda15cb21d806",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "0b2168f1aff9ad8bf778692266bfa37cff558ed1a8f07a333b8dcd47a7089457"
+      },
+      "soft_area_m2": 310.5,
+      "critical_area_m2": 22.25
+    },
+    {
+      "id": "L4_12",
+      "level": 4,
+      "number": 12,
+      "map_seed": 2026121047,
+      "patches": [
+        {
+          "shape": "lobed_blob",
+          "center": [
+            16.134399177563914,
+            7.487650548382959
+          ],
+          "radii": [
+            7.8699880683006835,
+            5.928256685966128
+          ],
+          "angle_rad": -1.6695082839915791,
+          "fade_m": 1.532180459443959,
+          "peak": 0.46983121686348367,
+          "phases": [
+            3.412505200213503,
+            2.555691674651053,
+            5.887955154694451
+          ],
+          "id": 1,
+          "area_m2": 130.5,
+          "actual_peak": 0.4698312282562256
+        },
+        {
+          "shape": "ellipse",
+          "center": [
+            3.253115441581734,
+            -26.385121013094675
+          ],
+          "radii": [
+            6.718500146618753,
+            4.575724706518606
+          ],
+          "angle_rad": -1.4154373524979722,
+          "fade_m": 1.5718822559930317,
+          "peak": 0.71208285822058,
+          "phases": [
+            5.722505851538423,
+            3.859222458228877,
+            4.99670644150699
+          ],
+          "id": 2,
+          "area_m2": 96.25,
+          "actual_peak": 0.7120828628540039
+        },
+        {
+          "shape": "rectangle",
+          "center": [
+            11.56550895996022,
+            -10.479785378018256
+          ],
+          "radii": [
+            5.014559661778688,
+            4.516993065320103
+          ],
+          "angle_rad": -0.3598066630694441,
+          "fade_m": 2.3485474685080994,
+          "peak": 0.9751217657669494,
+          "phases": [
+            5.508166360643808,
+            1.0714563509144905,
+            5.7459234214685
+          ],
+          "id": 3,
+          "area_m2": 90.25,
+          "actual_peak": 0.9751217365264893
+        },
+        {
+          "shape": "hexagon",
+          "center": [
+            -18.376363876980896,
+            -4.911307162620389
+          ],
+          "radii": [
+            6.4054666513013,
+            6.631767356822999
+          ],
+          "angle_rad": -1.1827732473977817,
+          "fade_m": 2.4245091655255164,
+          "peak": 0.3505467645848684,
+          "phases": [
+            1.9962988415751763,
+            1.516624096875765,
+            1.5111098575307536
+          ],
+          "id": 4,
+          "area_m2": 110.25,
+          "actual_peak": 0.35054677724838257
+        }
+      ],
+      "file": "L4_12.npz",
+      "sha256": "4dc395ba3e6396985eb360d8b090fe4399920ce1c0e0c9fe3bde3217e9d35192",
+      "fields": {
+        "H": "f98f1ca0ed39b283bb70b1ac4274e7dd0145d1dd13b94a2bf0ba3a4605058500",
+        "soft": "62645066b6f71c1db7f30ca2d53c16f4affcfc48de8a3466d796f7a9be65d600",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "466b827d9592ce26f0a20cf79736df109d6950f1b6df9a7d3c8723812a89b2ee"
+      },
+      "soft_area_m2": 427.25,
+      "critical_area_m2": 26.75
+    },
+    {
+      "id": "L5_01",
+      "level": 5,
+      "number": 1,
+      "map_seed": 2026121048,
+      "patches": [
+        {
+          "shape": "ellipse",
+          "center": [
+            5.209749513269713,
+            16.73808690256387
+          ],
+          "radii": [
+            6.829343895904826,
+            7.043118634812782
+          ],
+          "angle_rad": -0.9177105800038579,
+          "fade_m": 2.852445527592568,
+          "peak": 0.9722546775872996,
+          "phases": [
+            0.5836331044307852,
+            4.385958391759249,
+            3.155736883683746
+          ],
+          "id": 1,
+          "area_m2": 152.0,
+          "actual_peak": 0.9722546935081482
+        },
+        {
+          "shape": "rectangle",
+          "center": [
+            -15.76465406805426,
+            12.380964132379255
+          ],
+          "radii": [
+            6.186053406458708,
+            4.973429030063982
+          ],
+          "angle_rad": 2.9772235549571597,
+          "fade_m": 2.5774470489392596,
+          "peak": 0.9442036868918706,
+          "phases": [
+            3.7023361871764333,
+            2.8187506042681783,
+            6.038510602660488
+          ],
+          "id": 2,
+          "area_m2": 123.75,
+          "actual_peak": 0.9442036747932434
+        },
+        {
+          "shape": "hexagon",
+          "center": [
+            24.478838643493262,
+            9.192951475338347
+          ],
+          "radii": [
+            7.744693348347081,
+            6.169709289000519
+          ],
+          "angle_rad": 3.0687817378074023,
+          "fade_m": 2.9515611476933596,
+          "peak": 0.90843551467607,
+          "phases": [
+            5.383505705029996,
+            3.91791190040309,
+            5.260650358706826
+          ],
+          "id": 3,
+          "area_m2": 124.5,
+          "actual_peak": 0.9084355235099792
+        },
+        {
+          "shape": "irregular_blob",
+          "center": [
+            -18.82874026825911,
+            -24.01734379205422
+          ],
+          "radii": [
+            4.7963768686804436,
+            5.588168670127239
+          ],
+          "angle_rad": 2.913422302231921,
+          "fade_m": 2.7658264902742795,
+          "peak": 0.966543014590641,
+          "phases": [
+            4.002073038882699,
+            5.58450264599028,
+            5.858217909274461
+          ],
+          "id": 4,
+          "area_m2": 85.75,
+          "actual_peak": 0.9665430188179016
+        },
+        {
+          "shape": "crescent",
+          "center": [
+            21.96330652644812,
+            -22.08831949800591
+          ],
+          "radii": [
+            4.664076932506213,
+            4.754832621370124
+          ],
+          "angle_rad": 1.4114752665062689,
+          "fade_m": 1.8658386648732863,
+          "peak": 0.6524488925823131,
+          "phases": [
+            0.8242384402870873,
+            3.680170200486417,
+            4.527810877958795
+          ],
+          "id": 5,
+          "area_m2": 44.75,
+          "actual_peak": 0.6524488925933838
+        }
+      ],
+      "file": "L5_01.npz",
+      "sha256": "81dc870cfbec7e82adcf4f23dacd8ee46e06ffbec8cb5615eeb898f746d2b326",
+      "fields": {
+        "H": "4e59e824af1f31ba9f9af5ebe599a6dad8a9b59b611fc0e530c33c8b70a89ecb",
+        "soft": "2258565982ce4eed513612038a949419aeb636d0c790607390db99430a2bc3b2",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "7320232f913ac62fa4573cfeae047347a74d68e17f1886fd760cbd9632ff5087"
+      },
+      "soft_area_m2": 530.75,
+      "critical_area_m2": 121.75
+    },
+    {
+      "id": "L5_02",
+      "level": 5,
+      "number": 2,
+      "map_seed": 2026121049,
+      "patches": [
+        {
+          "shape": "rectangle",
+          "center": [
+            -4.132734549783624,
+            10.610574914262727
+          ],
+          "radii": [
+            5.794912549684504,
+            6.469354700735938
+          ],
+          "angle_rad": -0.7859665871906265,
+          "fade_m": 2.4189079568434524,
+          "peak": 0.9085789044717161,
+          "phases": [
+            2.408795642475206,
+            2.981504877926904,
+            3.7832426227299414
+          ],
+          "id": 1,
+          "area_m2": 148.0,
+          "actual_peak": 0.9085789322853088
+        },
+        {
+          "shape": "hexagon",
+          "center": [
+            -4.940073431387347,
+            -17.098003264325378
+          ],
+          "radii": [
+            6.908066572038723,
+            6.830759053218369
+          ],
+          "angle_rad": -3.1332594844267185,
+          "fade_m": 2.7175692473621877,
+          "peak": 0.982730819990487,
+          "phases": [
+            5.187287345934745,
+            2.0315860194889166,
+            3.6863748397774887
+          ],
+          "id": 2,
+          "area_m2": 122.75,
+          "actual_peak": 0.9827308058738708
+        },
+        {
+          "shape": "irregular_blob",
+          "center": [
+            22.071817237442467,
+            25.718613493685197
+          ],
+          "radii": [
+            5.673719160335962,
+            4.754545488387093
+          ],
+          "angle_rad": -1.7608741235493135,
+          "fade_m": 2.683710606356893,
+          "peak": 0.9135462263648081,
+          "phases": [
+            3.413521225792625,
+            5.872387980200334,
+            0.7154666986901003
+          ],
+          "id": 3,
+          "area_m2": 87.25,
+          "actual_peak": 0.9135462045669556
+        },
+        {
+          "shape": "crescent",
+          "center": [
+            14.310118510573211,
+            -5.109496438673048
+          ],
+          "radii": [
+            7.616404627403068,
+            5.395447342146436
+          ],
+          "angle_rad": -0.8611331181267401,
+          "fade_m": 2.999817746661794,
+          "peak": 0.9142877437177069,
+          "phases": [
+            1.8432170832715762,
+            5.7689837677492815,
+            1.8594051626025012
+          ],
+          "id": 4,
+          "area_m2": 80.0,
+          "actual_peak": 0.9142877459526062
+        },
+        {
+          "shape": "lobed_blob",
+          "center": [
+            -21.943129333663034,
+            -8.87774108444384
+          ],
+          "radii": [
+            7.2519801474131445,
+            7.79952749802659
+          ],
+          "angle_rad": -2.5133221494516844,
+          "fade_m": 2.858991134400539,
+          "peak": 0.43609255434289973,
+          "phases": [
+            3.3400690409839933,
+            0.44547969287071654,
+            1.1584562631535624
+          ],
+          "id": 5,
+          "area_m2": 159.0,
+          "actual_peak": 0.4360925555229187
+        },
+        {
+          "shape": "ellipse",
+          "center": [
+            -19.756596442114812,
+            21.901894043026672
+          ],
+          "radii": [
+            6.537169227714325,
+            4.513397450185305
+          ],
+          "angle_rad": -1.898173139301332,
+          "fade_m": 2.320923041671084,
+          "peak": 0.7049184781869071,
+          "phases": [
+            4.6908719369129,
+            6.142379150365033,
+            5.830922790510468
+          ],
+          "id": 6,
+          "area_m2": 92.25,
+          "actual_peak": 0.7049185037612915
+        }
+      ],
+      "file": "L5_02.npz",
+      "sha256": "bb419b7361ac66b83b93f1a85106888e49f7ce44eefb471909fe4cf8923d78e0",
+      "fields": {
+        "H": "eeacaba8a29df10aad20722cf7b67dc8b89f952b8383eba46f5afd4aeb9ed8a2",
+        "soft": "ffaca74d1fdd6cd5fbf25c4207381ac00b47027aff0190bf348a74b6ae93c154",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "40efa00cbbd789a4b002ff49121b00aa199231f791966a246ef1ddc1d6f508ca"
+      },
+      "soft_area_m2": 689.25,
+      "critical_area_m2": 68.75
+    },
+    {
+      "id": "L5_03",
+      "level": 5,
+      "number": 3,
+      "map_seed": 2026121050,
+      "patches": [
+        {
+          "shape": "hexagon",
+          "center": [
+            -15.920503400041557,
+            -17.08088646021962
+          ],
+          "radii": [
+            4.805470626580007,
+            5.05691870157255
+          ],
+          "angle_rad": -0.9138465360000989,
+          "fade_m": 1.7899176609446865,
+          "peak": 0.9859172723460203,
+          "phases": [
+            4.01628342092042,
+            0.8076103350544329,
+            1.4119676800514087
+          ],
+          "id": 1,
+          "area_m2": 63.0,
+          "actual_peak": 0.9859172701835632
+        },
+        {
+          "shape": "irregular_blob",
+          "center": [
+            23.7746269548227,
+            -14.771823809224916
+          ],
+          "radii": [
+            5.416882110045659,
+            6.177985657853675
+          ],
+          "angle_rad": 1.6922810079214,
+          "fade_m": 2.1492280625750975,
+          "peak": 0.9514986527028088,
+          "phases": [
+            3.9372837937518557,
+            0.6489222138650066,
+            4.261029220295178
+          ],
+          "id": 2,
+          "area_m2": 107.5,
+          "actual_peak": 0.9514986276626587
+        },
+        {
+          "shape": "crescent",
+          "center": [
+            -1.0640198681363309,
+            -23.22140260391621
+          ],
+          "radii": [
+            4.654186396839554,
+            4.5637702704059375
+          ],
+          "angle_rad": -0.9567478719800162,
+          "fade_m": 3.3977490280434495,
+          "peak": 0.9477722675726398,
+          "phases": [
+            5.263943070587614,
+            6.232547821088858,
+            5.509516995843297
+          ],
+          "id": 3,
+          "area_m2": 42.0,
+          "actual_peak": 0.9477722644805908
+        },
+        {
+          "shape": "lobed_blob",
+          "center": [
+            12.51095292463485,
+            15.717341024475374
+          ],
+          "radii": [
+            5.276048137533108,
+            6.2125679216664995
+          ],
+          "angle_rad": 1.150577099485207,
+          "fade_m": 2.100212564063905,
+          "peak": 0.987895817744051,
+          "phases": [
+            3.7786890030467086,
+            4.051638826881904,
+            3.0220825516993157
+          ],
+          "id": 4,
+          "area_m2": 92.75,
+          "actual_peak": 0.9878958463668823
+        },
+        {
+          "shape": "ellipse",
+          "center": [
+            -28.7726536743055,
+            23.102130128662502
+          ],
+          "radii": [
+            4.998594833539559,
+            5.213843475166323
+          ],
+          "angle_rad": 2.6870728212844393,
+          "fade_m": 1.5564072595736007,
+          "peak": 0.9707280309568487,
+          "phases": [
+            1.9987925997397953,
+            3.7788687472222358,
+            5.1560919687067575
+          ],
+          "id": 5,
+          "area_m2": 81.75,
+          "actual_peak": 0.9707280397415161
+        },
+        {
+          "shape": "rectangle",
+          "center": [
+            -1.879643957742644,
+            15.978793128063444
+          ],
+          "radii": [
+            5.3125877931734715,
+            7.700238860922283
+          ],
+          "angle_rad": 2.7726010685176536,
+          "fade_m": 3.0064622992909853,
+          "peak": 0.7031322509847412,
+          "phases": [
+            5.727835224933866,
+            0.6214957881678669,
+            3.0416715084958397
+          ],
+          "id": 6,
+          "area_m2": 164.0,
+          "actual_peak": 0.7031322717666626
+        },
+        {
+          "shape": "hexagon",
+          "center": [
+            23.56742558400289,
+            9.421352279865381
+          ],
+          "radii": [
+            5.153830175771536,
+            6.455239515751529
+          ],
+          "angle_rad": 1.115546511831341,
+          "fade_m": 1.6036240800534796,
+          "peak": 0.7594722708711199,
+          "phases": [
+            6.206386017648811,
+            4.371252507598877,
+            5.923746946793167
+          ],
+          "id": 7,
+          "area_m2": 86.5,
+          "actual_peak": 0.7594722509384155
+        }
+      ],
+      "file": "L5_03.npz",
+      "sha256": "eb5bfb0736510e5a43ebd0f6ed3b47b99484e3ff52034361a91ed3243dc86752",
+      "fields": {
+        "H": "353a54ee60b2d85ffc59f26bb8f05b9b68e0397c7673c334d9ae08835c90480f",
+        "soft": "b82e4a15d5cde4c4e4c82e883c8f7924fc4ab13e1f57a4a14b964104ea28306e",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "4478f4dd5d0621c4d5a12f52fb3e4c2119f38da03df282e13055a9d9030311bc"
+      },
+      "soft_area_m2": 637.5,
+      "critical_area_m2": 138.0
+    },
+    {
+      "id": "L5_04",
+      "level": 5,
+      "number": 4,
+      "map_seed": 2026121051,
+      "patches": [
+        {
+          "shape": "irregular_blob",
+          "center": [
+            5.076054731943842,
+            -9.830389785533093
+          ],
+          "radii": [
+            6.3611579815199,
+            6.278085984984468
+          ],
+          "angle_rad": 0.13551539254740685,
+          "fade_m": 2.7207024934959327,
+          "peak": 0.9177145277615714,
+          "phases": [
+            2.0599926602621994,
+            1.9455798213422637,
+            5.483766377278323
+          ],
+          "id": 1,
+          "area_m2": 127.0,
+          "actual_peak": 0.917714536190033
+        },
+        {
+          "shape": "crescent",
+          "center": [
+            -25.504694043742845,
+            -15.267131982380501
+          ],
+          "radii": [
+            4.884619919451665,
+            6.782711102811101
+          ],
+          "angle_rad": -0.11311767687672747,
+          "fade_m": 1.8857835986968279,
+          "peak": 0.9124843993702805,
+          "phases": [
+            2.362015811459705,
+            0.37034889120023706,
+            5.542554415904537
+          ],
+          "id": 2,
+          "area_m2": 63.75,
+          "actual_peak": 0.9124844074249268
+        },
+        {
+          "shape": "lobed_blob",
+          "center": [
+            -12.57193987094547,
+            24.12866616125102
+          ],
+          "radii": [
+            6.042256039815108,
+            6.294800584523216
+          ],
+          "angle_rad": 0.09343624652037663,
+          "fade_m": 1.703494600022463,
+          "peak": 0.9267979261753657,
+          "phases": [
+            2.611047642812234,
+            1.3718653454934069,
+            1.0314153305721334
+          ],
+          "id": 3,
+          "area_m2": 106.75,
+          "actual_peak": 0.9267979264259338
+        },
+        {
+          "shape": "ellipse",
+          "center": [
+            -1.3868262454801474,
+            15.017018801075153
+          ],
+          "radii": [
+            6.102611150097576,
+            5.923044100121102
+          ],
+          "angle_rad": -2.8071740681775084,
+          "fade_m": 2.8075899325868834,
+          "peak": 0.9535260424098254,
+          "phases": [
+            0.17118043090505852,
+            4.97214469824301,
+            4.122250495737003
+          ],
+          "id": 4,
+          "area_m2": 112.75,
+          "actual_peak": 0.9535260200500488
+        },
+        {
+          "shape": "rectangle",
+          "center": [
+            23.681520802201376,
+            -20.515457818533676
+          ],
+          "radii": [
+            7.384306683783205,
+            7.798519251623863
+          ],
+          "angle_rad": 1.83074455706074,
+          "fade_m": 2.9942906258998225,
+          "peak": 0.9609338938266523,
+          "phases": [
+            3.515445843138271,
+            3.38289899419652,
+            2.425937789903178
+          ],
+          "id": 5,
+          "area_m2": 230.5,
+          "actual_peak": 0.9609338641166687
+        },
+        {
+          "shape": "hexagon",
+          "center": [
+            27.741276939761264,
+            23.42794732356593
+          ],
+          "radii": [
+            4.934334577509088,
+            4.748215515818697
+          ],
+          "angle_rad": 0.20507806440287357,
+          "fade_m": 1.5641521334959851,
+          "peak": 0.9539216401013686,
+          "phases": [
+            2.9713786865618004,
+            0.4231059747958931,
+            0.35594325855983555
+          ],
+          "id": 6,
+          "area_m2": 61.25,
+          "actual_peak": 0.9539216160774231
+        },
+        {
+          "shape": "irregular_blob",
+          "center": [
+            -20.680097002908617,
+            10.602707178806455
+          ],
+          "radii": [
+            5.263590762294424,
+            7.0142275258307265
+          ],
+          "angle_rad": -1.6444444102101223,
+          "fade_m": 2.132563721266299,
+          "peak": 0.4109697079844088,
+          "phases": [
+            0.13528631811920439,
+            1.767739717951064,
+            3.5333910466933425
+          ],
+          "id": 7,
+          "area_m2": 116.75,
+          "actual_peak": 0.41096970438957214
+        },
+        {
+          "shape": "crescent",
+          "center": [
+            26.803668306594133,
+            4.80801764679903
+          ],
+          "radii": [
+            5.318347070009833,
+            5.017195689762115
+          ],
+          "angle_rad": -1.080156755247014,
+          "fade_m": 2.467876931425391,
+          "peak": 0.7671298496222647,
+          "phases": [
+            4.731646983015157,
+            6.276446384485044,
+            4.090215899113067
+          ],
+          "id": 8,
+          "area_m2": 52.0,
+          "actual_peak": 0.7671298384666443
+        }
+      ],
+      "file": "L5_04.npz",
+      "sha256": "dda5cf457eeeda94eaf219e79c15d0e9d879ae22b7064dbe486322d2200a80a1",
+      "fields": {
+        "H": "202746b00e483d6f8d551918092bee172b6808ce6e803174c998b9abed1c45e9",
+        "soft": "b0a9ae570893cf91caad41a33054c81851fc1cc2fd4b3b0566cdfba11d01266f",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "6c3a2475af81cf381dd1a383bf4f39c437305cc4d7eb3ede486d4f63f89fc2bc"
+      },
+      "soft_area_m2": 870.75,
+      "critical_area_m2": 161.0
+    },
+    {
+      "id": "L5_05",
+      "level": 5,
+      "number": 5,
+      "map_seed": 2026121052,
+      "patches": [
+        {
+          "shape": "crescent",
+          "center": [
+            -8.423016255529106,
+            -0.8991649068180081
+          ],
+          "radii": [
+            7.560519028530814,
+            6.97375024965814
+          ],
+          "angle_rad": 3.0009711868903635,
+          "fade_m": 2.0748718470866434,
+          "peak": 0.983017736871866,
+          "phases": [
+            5.5471305175117145,
+            4.265486996375582,
+            2.010797291708496
+          ],
+          "id": 1,
+          "area_m2": 102.25,
+          "actual_peak": 0.9830177426338196
+        },
+        {
+          "shape": "lobed_blob",
+          "center": [
+            2.6045236516257972,
+            -26.22116554946974
+          ],
+          "radii": [
+            5.394859731147232,
+            7.075355214026599
+          ],
+          "angle_rad": -2.1004982661440446,
+          "fade_m": 3.053216881012467,
+          "peak": 0.9176153306772127,
+          "phases": [
+            5.913525275014468,
+            2.342972261423014,
+            1.222341533663763
+          ],
+          "id": 2,
+          "area_m2": 108.25,
+          "actual_peak": 0.9176153540611267
+        },
+        {
+          "shape": "ellipse",
+          "center": [
+            -20.206004526154246,
+            17.01175321704013
+          ],
+          "radii": [
+            7.458540687262904,
+            4.711755816308209
+          ],
+          "angle_rad": 2.626630834263125,
+          "fade_m": 3.175199796606649,
+          "peak": 0.9180707666330894,
+          "phases": [
+            0.986784466303084,
+            1.044082460644328,
+            5.437412336393893
+          ],
+          "id": 3,
+          "area_m2": 110.25,
+          "actual_peak": 0.9180707931518555
+        },
+        {
+          "shape": "rectangle",
+          "center": [
+            8.308158123357956,
+            4.030893421099577
+          ],
+          "radii": [
+            5.662498955422198,
+            7.740656343370007
+          ],
+          "angle_rad": 1.299559092959118,
+          "fade_m": 1.9788942300170576,
+          "peak": 0.9107434052904987,
+          "phases": [
+            1.2848086601684316,
+            0.9341589753753826,
+            2.7089038468623325
+          ],
+          "id": 4,
+          "area_m2": 175.25,
+          "actual_peak": 0.9107434153556824
+        },
+        {
+          "shape": "hexagon",
+          "center": [
+            26.930084129074416,
+            1.9152036782185604
+          ],
+          "radii": [
+            4.935764186392662,
+            6.358175338854622
+          ],
+          "angle_rad": -0.7759693796130795,
+          "fade_m": 1.5071314905156776,
+          "peak": 0.5307828637928105,
+          "phases": [
+            0.14678964028916244,
+            5.912381271430028,
+            2.717586939738583
+          ],
+          "id": 5,
+          "area_m2": 83.75,
+          "actual_peak": 0.5307828783988953
+        }
+      ],
+      "file": "L5_05.npz",
+      "sha256": "9e699ed912117507e3f8affffd19b867c4e2419570bd54a388496347a04e267e",
+      "fields": {
+        "H": "cdf867a5e66f5d979116983b9b232a151d313807421f85ab5193ff184676459a",
+        "soft": "dbef5c10bb1721e073bb2e32522a0a5815c31e6882733abbc64448d61b4534ee",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "9ab33e78f24d67702f04d6300768023eee5f9eaccaf4a4dabb6f1b80371a8959"
+      },
+      "soft_area_m2": 579.75,
+      "critical_area_m2": 100.0
+    },
+    {
+      "id": "L5_06",
+      "level": 5,
+      "number": 6,
+      "map_seed": 2026121053,
+      "patches": [
+        {
+          "shape": "lobed_blob",
+          "center": [
+            5.035028006166208,
+            -8.246913137733426
+          ],
+          "radii": [
+            5.0006359655361745,
+            4.838823044979704
+          ],
+          "angle_rad": 2.000192673354846,
+          "fade_m": 3.136566486229756,
+          "peak": 0.9475877629280943,
+          "phases": [
+            3.3780375692034514,
+            0.18655198988439284,
+            2.104838508806232
+          ],
+          "id": 1,
+          "area_m2": 68.75,
+          "actual_peak": 0.947587788105011
+        },
+        {
+          "shape": "ellipse",
+          "center": [
+            -18.60551535592958,
+            6.915078834115711
+          ],
+          "radii": [
+            6.086341933156945,
+            5.23420051436025
+          ],
+          "angle_rad": 0.5644197608039887,
+          "fade_m": 3.2850089229875756,
+          "peak": 0.9328139022308326,
+          "phases": [
+            5.993848469656457,
+            4.222709210591975,
+            4.267375393655595
+          ],
+          "id": 2,
+          "area_m2": 99.25,
+          "actual_peak": 0.9328138828277588
+        },
+        {
+          "shape": "rectangle",
+          "center": [
+            -12.20908837093791,
+            -22.253098373949467
+          ],
+          "radii": [
+            6.213109070961636,
+            7.427868140038271
+          ],
+          "angle_rad": -1.850239409453386,
+          "fade_m": 3.1149924210602578,
+          "peak": 0.9651969396103052,
+          "phases": [
+            4.569067353546992,
+            2.2167143159081175,
+            3.3852170758138826
+          ],
+          "id": 3,
+          "area_m2": 184.75,
+          "actual_peak": 0.965196967124939
+        },
+        {
+          "shape": "hexagon",
+          "center": [
+            24.29378205135354,
+            -23.383610910358517
+          ],
+          "radii": [
+            5.348932896985886,
+            7.468617962912507
+          ],
+          "angle_rad": -2.797252362204741,
+          "fade_m": 1.5614153958311618,
+          "peak": 0.9446023484783391,
+          "phases": [
+            4.610577690064448,
+            0.21688358043770437,
+            5.584803090011994
+          ],
+          "id": 4,
+          "area_m2": 104.25,
+          "actual_peak": 0.944602370262146
+        },
+        {
+          "shape": "irregular_blob",
+          "center": [
+            15.701363800051958,
+            9.50196912680098
+          ],
+          "radii": [
+            5.102539768915854,
+            5.550721665881431
+          ],
+          "angle_rad": -0.2538380117442043,
+          "fade_m": 1.6217780441516934,
+          "peak": 0.6193473915369135,
+          "phases": [
+            0.6138255347530599,
+            2.8263334257245623,
+            1.748752734802316
+          ],
+          "id": 5,
+          "area_m2": 91.25,
+          "actual_peak": 0.6193473935127258
+        },
+        {
+          "shape": "crescent",
+          "center": [
+            -26.24746394888643,
+            26.09507371070748
+          ],
+          "radii": [
+            6.803025037952728,
+            6.035889511815582
+          ],
+          "angle_rad": 3.0109571268554554,
+          "fade_m": 3.0047827741308097,
+          "peak": 0.44945737272717634,
+          "phases": [
+            0.3433493909821396,
+            3.2203516047541396,
+            6.112525510206262
+          ],
+          "id": 6,
+          "area_m2": 80.5,
+          "actual_peak": 0.4494573771953583
+        }
+      ],
+      "file": "L5_06.npz",
+      "sha256": "b4a9f181ade38eb735da42b5fbd225b4b31960e130d9c61e3be35fd1dd2584af",
+      "fields": {
+        "H": "f726318ad0c9eb0390d9b5b15d4776ba6c7f89322f9db039edfe2c83b275d1e9",
+        "soft": "95e83514f9661f9282912e701c93aaf3449d1e19c08a54bfe9944cda85385673",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "d981ca5173f02542731a7991c424a9d9ced7a1e95ad1d0826d067b543ae50644"
+      },
+      "soft_area_m2": 628.75,
+      "critical_area_m2": 86.0
+    },
+    {
+      "id": "L5_07",
+      "level": 5,
+      "number": 7,
+      "map_seed": 2026121054,
+      "patches": [
+        {
+          "shape": "ellipse",
+          "center": [
+            12.126690336661369,
+            7.356263042249289
+          ],
+          "radii": [
+            7.876104686685689,
+            4.791197106712837
+          ],
+          "angle_rad": -2.4834124810597267,
+          "fade_m": 2.3059713379379474,
+          "peak": 0.9161538060096226,
+          "phases": [
+            5.155763810941647,
+            3.498589392789207,
+            2.378686742940681
+          ],
+          "id": 1,
+          "area_m2": 118.0,
+          "actual_peak": 0.9161537885665894
+        },
+        {
+          "shape": "rectangle",
+          "center": [
+            -3.9466814525111715,
+            -7.977597915115695
+          ],
+          "radii": [
+            5.914586257404647,
+            7.786774829525538
+          ],
+          "angle_rad": -0.015975416357559613,
+          "fade_m": 3.195060645504584,
+          "peak": 0.9102024673368547,
+          "phases": [
+            4.5846405009987174,
+            6.141360657260981,
+            1.7715216506322145
+          ],
+          "id": 2,
+          "area_m2": 181.25,
+          "actual_peak": 0.9102024435997009
+        },
+        {
+          "shape": "hexagon",
+          "center": [
+            19.846059651981072,
+            -19.698128689702298
+          ],
+          "radii": [
+            5.747309789867184,
+            7.837214275070677
+          ],
+          "angle_rad": -0.751488984235404,
+          "fade_m": 3.0248345697303467,
+          "peak": 0.9562013644651759,
+          "phases": [
+            0.4313494834228111,
+            3.8462967659888583,
+            5.984914112400331
+          ],
+          "id": 3,
+          "area_m2": 117.5,
+          "actual_peak": 0.9562013745307922
+        },
+        {
+          "shape": "irregular_blob",
+          "center": [
+            -0.25504601860648535,
+            18.120685051392073
+          ],
+          "radii": [
+            5.959607835554815,
+            5.008768705304636
+          ],
+          "angle_rad": 0.7971939303922646,
+          "fade_m": 2.0535382413426,
+          "peak": 0.9884121595220347,
+          "phases": [
+            4.247820412196464,
+            6.195218637080645,
+            5.398214631345827
+          ],
+          "id": 4,
+          "area_m2": 94.75,
+          "actual_peak": 0.9884121417999268
+        },
+        {
+          "shape": "crescent",
+          "center": [
+            -16.499549602040506,
+            10.715069980522799
+          ],
+          "radii": [
+            7.092577545819308,
+            6.426752036074486
+          ],
+          "angle_rad": -2.36403621715612,
+          "fade_m": 2.2392450838611664,
+          "peak": 0.9667806244372087,
+          "phases": [
+            5.307005288849238,
+            5.089643241175971,
+            0.11769416585059772
+          ],
+          "id": 5,
+          "area_m2": 89.5,
+          "actual_peak": 0.9667806029319763
+        },
+        {
+          "shape": "lobed_blob",
+          "center": [
+            -15.717541358180984,
+            -18.611682276130068
+          ],
+          "radii": [
+            5.16663665915128,
+            6.3633426337601335
+          ],
+          "angle_rad": -2.9018991438663906,
+          "fade_m": 2.4178066024449105,
+          "peak": 0.5884975502595797,
+          "phases": [
+            4.578086307614145,
+            0.6926710441736148,
+            3.5622702922877334
+          ],
+          "id": 6,
+          "area_m2": 93.0,
+          "actual_peak": 0.5884975790977478
+        },
+        {
+          "shape": "ellipse",
+          "center": [
+            -24.966196256717048,
+            -4.592345720067566
+          ],
+          "radii": [
+            6.744541311607269,
+            6.833595991062936
+          ],
+          "angle_rad": -0.32100108774660674,
+          "fade_m": 2.030172087055081,
+          "peak": 0.6234445403229283,
+          "phases": [
+            5.259986162168233,
+            3.9124442756456816,
+            1.9498999935203387
+          ],
+          "id": 7,
+          "area_m2": 145.0,
+          "actual_peak": 0.6234445571899414
+        }
+      ],
+      "file": "L5_07.npz",
+      "sha256": "e2c8eb935d14acde068dbb15fa0137ae88de20f25c04b181c896e642edae0f1b",
+      "fields": {
+        "H": "5e90476fa327ccfa8c50867d7c9dc8a34c400b3a5bd5e43363f014f41c95772f",
+        "soft": "051f4273ee3999e483a1a711f9431870ed91fdabdea6117b5d2d0f2e04db68d3",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "ce29d3885db00425f31385035ac090b408805af5f2ec239f637bd6e6ab60b6e0"
+      },
+      "soft_area_m2": 839.0,
+      "critical_area_m2": 102.25
+    },
+    {
+      "id": "L5_08",
+      "level": 5,
+      "number": 8,
+      "map_seed": 2026121055,
+      "patches": [
+        {
+          "shape": "rectangle",
+          "center": [
+            14.428532967493709,
+            -14.281310049158414
+          ],
+          "radii": [
+            5.300903344886041,
+            5.071248679054098
+          ],
+          "angle_rad": 1.825767930479957,
+          "fade_m": 2.5642790374616693,
+          "peak": 0.903529261754071,
+          "phases": [
+            1.492173348204693,
+            2.514790323765526,
+            1.947782237208563
+          ],
+          "id": 1,
+          "area_m2": 107.5,
+          "actual_peak": 0.9035292863845825
+        },
+        {
+          "shape": "hexagon",
+          "center": [
+            -1.3581519471014971,
+            -24.300232886070383
+          ],
+          "radii": [
+            6.4957087802242786,
+            7.228771592520982
+          ],
+          "angle_rad": -2.2742896506412187,
+          "fade_m": 2.79120069272157,
+          "peak": 0.9637684512066543,
+          "phases": [
+            4.48372803366398,
+            3.3762451678842282,
+            5.905972454046621
+          ],
+          "id": 2,
+          "area_m2": 122.0,
+          "actual_peak": 0.9637684226036072
+        },
+        {
+          "shape": "irregular_blob",
+          "center": [
+            -21.234971470026487,
+            -12.382039357151772
+          ],
+          "radii": [
+            7.348164010081127,
+            7.54864903743479
+          ],
+          "angle_rad": -1.7667765250907366,
+          "fade_m": 1.921087442884818,
+          "peak": 0.9273623285747803,
+          "phases": [
+            0.8537244192875589,
+            4.7731922801181685,
+            4.331382608676182
+          ],
+          "id": 3,
+          "area_m2": 178.0,
+          "actual_peak": 0.927362322807312
+        },
+        {
+          "shape": "crescent",
+          "center": [
+            6.843820758130313,
+            24.34121128633256
+          ],
+          "radii": [
+            7.6119890891329725,
+            5.786024086644968
+          ],
+          "angle_rad": -1.1459484643770044,
+          "fade_m": 1.6199533091749878,
+          "peak": 0.9129215847898635,
+          "phases": [
+            0.07767140382803145,
+            1.4280369987319401,
+            5.299568065239744
+          ],
+          "id": 4,
+          "area_m2": 85.25,
+          "actual_peak": 0.9129216074943542
+        },
+        {
+          "shape": "lobed_blob",
+          "center": [
+            11.000132622180672,
+            0.4534814131033187
+          ],
+          "radii": [
+            6.904264117263878,
+            5.799894318645354
+          ],
+          "angle_rad": 3.135495935692039,
+          "fade_m": 1.8614163342686976,
+          "peak": 0.9468268777422039,
+          "phases": [
+            1.6916348354693105,
+            5.6041935948686845,
+            3.464284182151626
+          ],
+          "id": 5,
+          "area_m2": 113.25,
+          "actual_peak": 0.9468268752098083
+        },
+        {
+          "shape": "ellipse",
+          "center": [
+            14.357885775747576,
+            15.778246227103637
+          ],
+          "radii": [
+            7.106952132842464,
+            5.696806115062767
+          ],
+          "angle_rad": -0.14864788238030124,
+          "fade_m": 2.2692515998400884,
+          "peak": 0.9221772578279838,
+          "phases": [
+            1.1416863907121515,
+            0.7091589054762815,
+            0.338730575693429
+          ],
+          "id": 6,
+          "area_m2": 126.0,
+          "actual_peak": 0.922177255153656
+        },
+        {
+          "shape": "rectangle",
+          "center": [
+            -11.87704909047299,
+            14.390767795439551
+          ],
+          "radii": [
+            6.279299924626155,
+            5.797097962841829
+          ],
+          "angle_rad": -2.6343121571519,
+          "fade_m": 3.1950195139233784,
+          "peak": 0.4371901878309401,
+          "phases": [
+            3.574715888787596,
+            5.292983589737616,
+            4.062958070708805
+          ],
+          "id": 7,
+          "area_m2": 146.0,
+          "actual_peak": 0.4371901750564575
+        },
+        {
+          "shape": "hexagon",
+          "center": [
+            27.57299926259332,
+            -6.736034209441218
+          ],
+          "radii": [
+            4.812066863745215,
+            5.2704351935220615
+          ],
+          "angle_rad": 3.0481335261950377,
+          "fade_m": 2.2859566989355606,
+          "peak": 0.48183343373557114,
+          "phases": [
+            4.61758732983512,
+            2.914326114847282,
+            2.95172585169597
+          ],
+          "id": 8,
+          "area_m2": 65.25,
+          "actual_peak": 0.48183342814445496
+        }
+      ],
+      "file": "L5_08.npz",
+      "sha256": "40e1004a7b60ad9a111b7a48411a81d073d255569c3fb14e04644964339fa0b1",
+      "fields": {
+        "H": "a1fccddd1061bec86903553249ceaa892ee84be35a709f31774bbbaca7045789",
+        "soft": "74936819ef43f51ce57a8a66a1a70a5cf7918365686b8930f9355df96b87aa66",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "d510b1da8203710b636602a30f01309e6c48eb2a16dcdf94de972a2f36ca6929"
+      },
+      "soft_area_m2": 943.25,
+      "critical_area_m2": 147.25
+    },
+    {
+      "id": "L5_09",
+      "level": 5,
+      "number": 9,
+      "map_seed": 2026121056,
+      "patches": [
+        {
+          "shape": "hexagon",
+          "center": [
+            -6.770107002407848,
+            11.314238606510017
+          ],
+          "radii": [
+            4.761710968512941,
+            6.375396390786053
+          ],
+          "angle_rad": 1.3325138979270035,
+          "fade_m": 2.144417798408762,
+          "peak": 0.9483051619704312,
+          "phases": [
+            3.7438384093329096,
+            4.688684650645815,
+            3.278164616756739
+          ],
+          "id": 1,
+          "area_m2": 78.75,
+          "actual_peak": 0.9483051896095276
+        },
+        {
+          "shape": "irregular_blob",
+          "center": [
+            15.956584207612877,
+            -24.330283801807994
+          ],
+          "radii": [
+            7.009628661573261,
+            4.844048108469347
+          ],
+          "angle_rad": -2.966120867379024,
+          "fade_m": 2.685647314673247,
+          "peak": 0.9834699850472964,
+          "phases": [
+            3.044020680184338,
+            4.262112530013397,
+            3.0808256147241138
+          ],
+          "id": 2,
+          "area_m2": 109.25,
+          "actual_peak": 0.9834699630737305
+        },
+        {
+          "shape": "crescent",
+          "center": [
+            -3.981253969274505,
+            -6.259642876213679
+          ],
+          "radii": [
+            7.222510369214179,
+            4.905459949097251
+          ],
+          "angle_rad": 1.6864471674369836,
+          "fade_m": 2.9416549380907515,
+          "peak": 0.967012000749975,
+          "phases": [
+            4.591732157165967,
+            4.463447345385267,
+            3.0221546482462194
+          ],
+          "id": 3,
+          "area_m2": 68.0,
+          "actual_peak": 0.9670119881629944
+        },
+        {
+          "shape": "lobed_blob",
+          "center": [
+            15.964042249337417,
+            3.9161892703550407
+          ],
+          "radii": [
+            5.0188925834230895,
+            5.390078243648555
+          ],
+          "angle_rad": -3.010791621931228,
+          "fade_m": 2.8144694026345096,
+          "peak": 0.9011982709468491,
+          "phases": [
+            0.5264918211297975,
+            5.768503880141886,
+            5.15417702135645
+          ],
+          "id": 4,
+          "area_m2": 76.75,
+          "actual_peak": 0.9011982679367065
+        },
+        {
+          "shape": "ellipse",
+          "center": [
+            -25.83578629829518,
+            -3.4814798160348275
+          ],
+          "radii": [
+            7.167837453676849,
+            4.647118871986243
+          ],
+          "angle_rad": -0.014764369623282203,
+          "fade_m": 2.8407496009820647,
+          "peak": 0.4138251915064311,
+          "phases": [
+            3.5219310297269786,
+            1.4141054040004182,
+            3.8544331485497683
+          ],
+          "id": 5,
+          "area_m2": 104.5,
+          "actual_peak": 0.4138251841068268
+        }
+      ],
+      "file": "L5_09.npz",
+      "sha256": "b3ec75f42d1d84045f6d9f28a6ced615a4a878a22dce7941d5b907738fd4e05b",
+      "fields": {
+        "H": "e03c33a747890d0aeedad8ed56601de1ac9f18818791899c654cc89700381d10",
+        "soft": "f519f5c1a271ef782965bf94a9e2afd636a795619c2d641583cd98c281faa69e",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "535c7075bef3108104478f900ed7e0f812ee6dbfab73844fd4908719fea10a0c"
+      },
+      "soft_area_m2": 437.25,
+      "critical_area_m2": 57.25
+    },
+    {
+      "id": "L5_10",
+      "level": 5,
+      "number": 10,
+      "map_seed": 2026121057,
+      "patches": [
+        {
+          "shape": "irregular_blob",
+          "center": [
+            -21.58476305080028,
+            -11.548456581767695
+          ],
+          "radii": [
+            7.164449984225714,
+            5.817274090514111
+          ],
+          "angle_rad": -2.693827636576533,
+          "fade_m": 2.361936892810567,
+          "peak": 0.9535431902236605,
+          "phases": [
+            4.408645621126744,
+            5.6555202507587525,
+            3.507323616799045
+          ],
+          "id": 1,
+          "area_m2": 134.0,
+          "actual_peak": 0.9535431861877441
+        },
+        {
+          "shape": "crescent",
+          "center": [
+            26.56729191240008,
+            21.616148263574672
+          ],
+          "radii": [
+            4.733264757381562,
+            5.257671566208984
+          ],
+          "angle_rad": -1.0848000305105878,
+          "fade_m": 3.3446074833110595,
+          "peak": 0.939695839596653,
+          "phases": [
+            4.032657222512367,
+            5.0594670669584465,
+            3.023186914656364
+          ],
+          "id": 2,
+          "area_m2": 48.75,
+          "actual_peak": 0.9396958351135254
+        },
+        {
+          "shape": "lobed_blob",
+          "center": [
+            -16.18922451644262,
+            14.606698357025742
+          ],
+          "radii": [
+            4.826709755065796,
+            7.373270694847675
+          ],
+          "angle_rad": -2.6524231430645573,
+          "fade_m": 1.5301090356757143,
+          "peak": 0.9102221697948513,
+          "phases": [
+            0.9789716440667635,
+            5.878900804854564,
+            1.4291119288827547
+          ],
+          "id": 3,
+          "area_m2": 100.75,
+          "actual_peak": 0.9102221727371216
+        },
+        {
+          "shape": "ellipse",
+          "center": [
+            21.802043248837677,
+            -4.207217875874683
+          ],
+          "radii": [
+            7.309891215207354,
+            6.752726521272835
+          ],
+          "angle_rad": -0.07053325353086315,
+          "fade_m": 1.7739378533174617,
+          "peak": 0.9223664294966107,
+          "phases": [
+            1.9871184010351848,
+            4.961110149987887,
+            3.9764008606889183
+          ],
+          "id": 4,
+          "area_m2": 154.0,
+          "actual_peak": 0.9223664402961731
+        },
+        {
+          "shape": "rectangle",
+          "center": [
+            15.577504072027985,
+            11.662860949412455
+          ],
+          "radii": [
+            7.857544722538663,
+            4.632870579675223
+          ],
+          "angle_rad": 2.1143875981174967,
+          "fade_m": 2.448748420522274,
+          "peak": 0.7703247794181849,
+          "phases": [
+            4.054583740092447,
+            1.2666025161949186,
+            2.092548393531768
+          ],
+          "id": 5,
+          "area_m2": 145.5,
+          "actual_peak": 0.7703247666358948
+        },
+        {
+          "shape": "hexagon",
+          "center": [
+            14.979597928694105,
+            -19.578020568042753
+          ],
+          "radii": [
+            7.955260702546926,
+            7.605298351928505
+          ],
+          "angle_rad": -2.650707487389335,
+          "fade_m": 1.7810552849966805,
+          "peak": 0.4099971655237211,
+          "phases": [
+            3.9695055657038942,
+            4.462289533905896,
+            0.37343328095233214
+          ],
+          "id": 6,
+          "area_m2": 158.75,
+          "actual_peak": 0.4099971652030945
+        }
+      ],
+      "file": "L5_10.npz",
+      "sha256": "9076afffbcb5a3cfa4a2cecc1f5415f329481d3bf27bb024ba050ecc25f31016",
+      "fields": {
+        "H": "1df7a32a6906de47186af7de884a804616fc79d781642afc663876cc2e3509e5",
+        "soft": "fd182ca600fb41845f4e177f340d27580f75009ca01c74086122d0088cdc7e6c",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "20fdcc560d843c37af48ab4fd9bbfa75cca5bf9cf0c6faf109d6ab2539751be3"
+      },
+      "soft_area_m2": 741.75,
+      "critical_area_m2": 158.75
+    },
+    {
+      "id": "L5_11",
+      "level": 5,
+      "number": 11,
+      "map_seed": 2026121058,
+      "patches": [
+        {
+          "shape": "crescent",
+          "center": [
+            -1.816833604942147,
+            2.907023425362425
+          ],
+          "radii": [
+            6.1655559049678565,
+            4.588631813624573
+          ],
+          "angle_rad": 1.4864730873779468,
+          "fade_m": 3.0484781919965798,
+          "peak": 0.9622655044324708,
+          "phases": [
+            0.024362981478323498,
+            3.422440661615387,
+            2.1125470218211646
+          ],
+          "id": 1,
+          "area_m2": 55.0,
+          "actual_peak": 0.9622654914855957
+        },
+        {
+          "shape": "lobed_blob",
+          "center": [
+            -19.921462989622984,
+            4.552771639047442
+          ],
+          "radii": [
+            5.090984069283334,
+            5.098309451547155
+          ],
+          "angle_rad": -2.890578968059035,
+          "fade_m": 2.712045947553478,
+          "peak": 0.9789305282781574,
+          "phases": [
+            2.6471472260438604,
+            1.6248513268836529,
+            5.734207293688112
+          ],
+          "id": 2,
+          "area_m2": 72.75,
+          "actual_peak": 0.9789305329322815
+        },
+        {
+          "shape": "ellipse",
+          "center": [
+            19.811642751922996,
+            -7.576926128128271
+          ],
+          "radii": [
+            5.164135001827907,
+            7.004592064052864
+          ],
+          "angle_rad": 2.9569735542182336,
+          "fade_m": 1.7236496389825544,
+          "peak": 0.9470359065079181,
+          "phases": [
+            1.9923859922206302,
+            5.689356630556471,
+            3.4678080342485753
+          ],
+          "id": 3,
+          "area_m2": 113.5,
+          "actual_peak": 0.9470359086990356
+        },
+        {
+          "shape": "rectangle",
+          "center": [
+            -0.30177235606053543,
+            18.24784957145878
+          ],
+          "radii": [
+            7.47918731264312,
+            5.951721187487654
+          ],
+          "angle_rad": -0.6715622299471549,
+          "fade_m": 1.573475784601548,
+          "peak": 0.9417465011350973,
+          "phases": [
+            2.8512649514600192,
+            0.9484820026451566,
+            3.396665843098017
+          ],
+          "id": 4,
+          "area_m2": 178.0,
+          "actual_peak": 0.9417464733123779
+        },
+        {
+          "shape": "hexagon",
+          "center": [
+            23.405456129696,
+            6.98709916663676
+          ],
+          "radii": [
+            5.900792749582509,
+            6.509779973861846
+          ],
+          "angle_rad": -1.1293998465882154,
+          "fade_m": 2.6932450996453943,
+          "peak": 0.9487999289914084,
+          "phases": [
+            0.38676255701008055,
+            6.271249266165231,
+            6.1414396698892775
+          ],
+          "id": 5,
+          "area_m2": 99.5,
+          "actual_peak": 0.9487999081611633
+        },
+        {
+          "shape": "irregular_blob",
+          "center": [
+            -25.19282526476892,
+            -15.307456884887376
+          ],
+          "radii": [
+            5.783129487508876,
+            7.345392400899979
+          ],
+          "angle_rad": -2.152105238956245,
+          "fade_m": 3.210317415891682,
+          "peak": 0.4193536927185804,
+          "phases": [
+            2.207592947539461,
+            4.862311873193135,
+            3.4313370967942185
+          ],
+          "id": 6,
+          "area_m2": 136.25,
+          "actual_peak": 0.4193536937236786
+        },
+        {
+          "shape": "crescent",
+          "center": [
+            25.739139394661976,
+            -21.529782583195555
+          ],
+          "radii": [
+            7.056263985598244,
+            6.206999178121023
+          ],
+          "angle_rad": -2.6903761770233845,
+          "fade_m": 1.5885550607586787,
+          "peak": 0.634696528922184,
+          "phases": [
+            1.548410673871063,
+            4.276107184303808,
+            4.334685961129677
+          ],
+          "id": 7,
+          "area_m2": 86.5,
+          "actual_peak": 0.6346965432167053
+        }
+      ],
+      "file": "L5_11.npz",
+      "sha256": "2d77b778b25586ae5b3e3af3ee53230642caa40014e9891b28475eb7ea3fd4cf",
+      "fields": {
+        "H": "91b8bdc71a3e5404f2cffe495dcd2d45254e5919fe6292ba495b07e92ddec574",
+        "soft": "0e9f760488a2cd4a0123ada3658371a389906210e7cafe485c0365619135598a",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "5d9061d8563f64975a4aa6fc4c50fd26c3b9ac2d9d9c9cc55d313e565baa596d"
+      },
+      "soft_area_m2": 741.5,
+      "critical_area_m2": 159.75
+    },
+    {
+      "id": "L5_12",
+      "level": 5,
+      "number": 12,
+      "map_seed": 2026121059,
+      "patches": [
+        {
+          "shape": "lobed_blob",
+          "center": [
+            -2.0040067561647916,
+            -18.107850467082642
+          ],
+          "radii": [
+            5.317942758587143,
+            6.831711026687815
+          ],
+          "angle_rad": -2.2911429268383046,
+          "fade_m": 3.3108769671581664,
+          "peak": 0.9478873958190704,
+          "phases": [
+            4.212914879012051,
+            3.40927903301444,
+            5.579491799803518
+          ],
+          "id": 1,
+          "area_m2": 102.0,
+          "actual_peak": 0.9478874206542969
+        },
+        {
+          "shape": "ellipse",
+          "center": [
+            23.07603984187559,
+            -0.9467913874788323
+          ],
+          "radii": [
+            4.89224365281424,
+            7.632168413962277
+          ],
+          "angle_rad": -0.24337505910787582,
+          "fade_m": 2.240258951204674,
+          "peak": 0.9104998888516314,
+          "phases": [
+            2.6119581618638157,
+            3.5088997760910137,
+            2.5308417815533826
+          ],
+          "id": 2,
+          "area_m2": 117.75,
+          "actual_peak": 0.9104998707771301
+        },
+        {
+          "shape": "rectangle",
+          "center": [
+            17.975491718593645,
+            18.136493785433338
+          ],
+          "radii": [
+            5.81361906549131,
+            6.862498030252787
+          ],
+          "angle_rad": 1.5806545341206641,
+          "fade_m": 1.6449533766566413,
+          "peak": 0.9841437826571747,
+          "phases": [
+            5.717091366074756,
+            2.2724622735982396,
+            2.503155517896141
+          ],
+          "id": 3,
+          "area_m2": 156.0,
+          "actual_peak": 0.9841437935829163
+        },
+        {
+          "shape": "hexagon",
+          "center": [
+            -26.69449850947882,
+            6.163656146576905
+          ],
+          "radii": [
+            5.010564976353193,
+            6.130246957205612
+          ],
+          "angle_rad": 2.924901827296199,
+          "fade_m": 2.7559717323916804,
+          "peak": 0.9766664678812759,
+          "phases": [
+            3.605575054312963,
+            2.523188042374018,
+            5.5061784409460115
+          ],
+          "id": 4,
+          "area_m2": 80.0,
+          "actual_peak": 0.9766664505004883
+        },
+        {
+          "shape": "irregular_blob",
+          "center": [
+            0.6113282801356199,
+            15.573446861001266
+          ],
+          "radii": [
+            5.669548805536111,
+            5.3948077533024685
+          ],
+          "angle_rad": 2.528758412216,
+          "fade_m": 1.6825921392503018,
+          "peak": 0.9065969260961355,
+          "phases": [
+            5.812559738961641,
+            1.5956806305252342,
+            6.175753083194356
+          ],
+          "id": 5,
+          "area_m2": 98.5,
+          "actual_peak": 0.9065968990325928
+        },
+        {
+          "shape": "crescent",
+          "center": [
+            11.440364020464173,
+            -13.982079371145936
+          ],
+          "radii": [
+            6.370390652696476,
+            4.826991962906141
+          ],
+          "angle_rad": -2.629985093216472,
+          "fade_m": 2.8140752608684148,
+          "peak": 0.9653919698207072,
+          "phases": [
+            5.866400601118822,
+            5.447370191542962,
+            3.0240819922344233
+          ],
+          "id": 6,
+          "area_m2": 59.75,
+          "actual_peak": 0.965391993522644
+        },
+        {
+          "shape": "lobed_blob",
+          "center": [
+            -7.247042683057515,
+            -3.165585017811278
+          ],
+          "radii": [
+            5.538492858739918,
+            5.916390083235855
+          ],
+          "angle_rad": 1.570499945288975,
+          "fade_m": 1.9264531187605058,
+          "peak": 0.6774308740340014,
+          "phases": [
+            5.839833328174846,
+            2.5638890687272964,
+            5.880059557551592
+          ],
+          "id": 7,
+          "area_m2": 92.5,
+          "actual_peak": 0.6774308681488037
+        },
+        {
+          "shape": "ellipse",
+          "center": [
+            -13.933641997433874,
+            -15.489135968945442
+          ],
+          "radii": [
+            6.18757134495409,
+            4.669468393449483
+          ],
+          "angle_rad": -1.4960218707563435,
+          "fade_m": 2.317117413161769,
+          "peak": 0.4427688939391097,
+          "phases": [
+            4.139607669078206,
+            4.349806908213418,
+            4.433747896795622
+          ],
+          "id": 8,
+          "area_m2": 91.75,
+          "actual_peak": 0.4427689015865326
+        }
+      ],
+      "file": "L5_12.npz",
+      "sha256": "f295031924edd9bd51d332a7dcc7d31162b3a458c6d58b32e0e44e994a371515",
+      "fields": {
+        "H": "bfbcdb7d51a53d8ae48996ef5b0bde1b5769e04cb710b0fba52b9f0abdd493c6",
+        "soft": "0d13ab065a6c16090a99829036aa7dc08f2510f48b26ba2bd092c2105285a788",
+        "rock": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "hidden": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "patch_id": "a992316d24cae1b1b21a444125e9dd25120c371eb2f88c19e9bd0cd4d8fd25f9"
+      },
+      "soft_area_m2": 798.25,
+      "critical_area_m2": 129.75
+    }
+  ],
+  "bank_id": "cfc4617c436ea3360e6fab9d905ed36e7b01a1987f5eb04154558134b9df19e8"
+}

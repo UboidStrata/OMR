@@ -17,7 +17,6 @@ native_logs/
 .ruff_cache/
 
 # Private experiments and archived runs
-evidence/
 research_archive/
 version_workspaces/
 *.zip

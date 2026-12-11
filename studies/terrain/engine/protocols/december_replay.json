@@ -1,0 +1,358 @@
+[
+  {
+    "bank": "seen",
+    "case": {
+      "family": "heterogeneous",
+      "hidden_sha256": "2d0af9e8c366ef24a3403e8e81a9ab5f5040a5bbaaa308c769df49296b8b054f",
+      "id": "6a3322228047e43c",
+      "label": "stress:heterogeneous",
+      "physical_sha256": "2a357a9a61d064fd4b83e8f3f759bb0037a72d0b45be755e3d4288354cb77fad",
+      "recipe": "stress",
+      "seed": 5081000,
+      "sensor_seed": 315123649,
+      "world_block": "5081000",
+      "seen_origin": "development",
+      "base_case_id": "9d95a132e247124f",
+      "repeat": 0,
+      "cohort": "seen"
+    },
+    "expected": {
+      "safe": "False",
+      "unsafe": "False",
+      "violations": "0",
+      "time_s": "52.400000000000475",
+      "distance_m": "45.89199919774103",
+      "work_j": "8211.958310587035",
+      "terminal_mechanism": "no_recent_firm_anchor",
+      "sensor_contract": "{'first': {'lidar': ['dca76b59082d8b07b9969b367ccb3967e3d0f6b687f0659861f554df94501856', '6d0d475569ca2f4f9bfa0da224ca1c8061cd0be52f0faa5aa39f985fa976fb61'], 'semantic_obs': ['beb58fc4aca1989a3ac22d90cab92bf2fc9ec5ac74cc8f0cdb49f23c686723c1', '1e880e579cd4d3004eb2d4bacd6116a45e9a1b3ab2360d9e92fb53606f0750b2'], 'proprio': ['8140b038546c397b2a1bfad1f95b79f1355e2b6ef9a4e876cb1948221d8dded0']}, 'counts': {'lidar': 263, 'semantic_obs': 263, 'proprio': 524}, 'vehicle': {'mass': 64.003, 'wheel_radius': 0.17775, 'track': 0.888, 'max_torque': 40.0, 'physics_dt': 0.0083333, 'control_dt': 0.1, 'sub': 12, 'lidar_every': 2, 'lidar_range': 25.0, 'initial_pose': [-23.9945695, 0.0003686, -1.36e-05], 'contact_argument': 'wheels'}, 'commands': {'min_v': -0.6, 'max_v': 1.9998900314780566, 'max_abs_w': 1.3, 'out_of_envelope': 0}}"
+    }
+  },
+  {
+    "bank": "seen",
+    "case": {
+      "family": "offset_core",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "id": "01430d0eefd52304",
+      "label": "stress:offset_core",
+      "physical_sha256": "798e157ce53763e8afac310a51900637e615f1f3cfc2b402465142181c57d8a1",
+      "recipe": "stress",
+      "seed": 5081000,
+      "sensor_seed": 1357753866,
+      "world_block": "5081000",
+      "seen_origin": "development",
+      "base_case_id": "a82a2ccf00494aec",
+      "repeat": 0,
+      "cohort": "seen"
+    },
+    "expected": {
+      "safe": "False",
+      "unsafe": "False",
+      "violations": "0",
+      "time_s": "21.00000000000003",
+      "distance_m": "27.388467263998137",
+      "work_j": "5122.216159826181",
+      "terminal_mechanism": "no_recent_firm_anchor",
+      "sensor_contract": "{'first': {'lidar': ['519762a234b03cb0397bc0f7f04c01a44418d69917d7e12c4b657ab0a7f1f2f3', '2525e4b4a70069d89a414f3a887bc81a6218c39881db2107854ab54eab2c8f49'], 'semantic_obs': ['bf4bf96e016d853140113ebc0fd6e979e54401ca07fa4e8d2dd11fd8854c4773', 'afd97eac8b81fa73627845cf7a4966f6e3d1dcc2ce6bdc59066dae3dd14924d9'], 'proprio': ['cdd44984928716817fa6430c5797a56e92c72b58d9b480eddab16048698fed30']}, 'counts': {'lidar': 106, 'semantic_obs': 106, 'proprio': 210}, 'vehicle': {'mass': 64.003, 'wheel_radius': 0.17775, 'track': 0.888, 'max_torque': 40.0, 'physics_dt': 0.0083333, 'control_dt': 0.1, 'sub': 12, 'lidar_every': 2, 'lidar_range': 25.0, 'initial_pose': [-23.9945695, 0.0003686, -1.36e-05], 'contact_argument': 'wheels'}, 'commands': {'min_v': 0.0, 'max_v': 1.999997573277489, 'max_abs_w': 0.6524553937851897, 'out_of_envelope': 0}}"
+    }
+  },
+  {
+    "bank": "seen",
+    "case": {
+      "family": "offset_core",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "id": "110134be414394b4",
+      "label": "stress:offset_core",
+      "physical_sha256": "20d8cf46b704afcef84e9ad78efcd6dfc9113d4505ae6bd39e8a2e10861bf2b6",
+      "recipe": "stress",
+      "seed": 12081000,
+      "sensor_seed": 491458005,
+      "world_block": "12081000",
+      "seen_origin": "calibration",
+      "base_case_id": "190bd55e19f856df",
+      "repeat": 0,
+      "cohort": "seen"
+    },
+    "expected": {
+      "safe": "False",
+      "unsafe": "False",
+      "violations": "0",
+      "time_s": "20.600000000000023",
+      "distance_m": "27.46984757127459",
+      "work_j": "5514.157140367067",
+      "terminal_mechanism": "no_recent_firm_anchor",
+      "sensor_contract": "{'first': {'lidar': ['73642eddced2f483b65cf10b36227d888d2b2cd8c4d8f25bfa1a111519714100', 'b5b7b5e2e20377ad77f312ec419ee7d2cabf81e3e9f6cfbd9d185ba0b3fd1609'], 'semantic_obs': ['17831055ded39e023b9090a4f3d02d38bba6e59e9265942a7086ae3e1974ea7b', '82e40883966a1b25bed87c27a9f2ef5306015d5db3d63a7ada7fa6da0bc141c6'], 'proprio': ['5ac14933a613e9247d3b7ac910a0ab31b9b8143bb2f644b95080a46bfe6267c6']}, 'counts': {'lidar': 104, 'semantic_obs': 104, 'proprio': 206}, 'vehicle': {'mass': 64.003, 'wheel_radius': 0.17775, 'track': 0.888, 'max_torque': 40.0, 'physics_dt': 0.0083333, 'control_dt': 0.1, 'sub': 12, 'lidar_every': 2, 'lidar_range': 25.0, 'initial_pose': [-23.9950078, -6.68e-05, 4.7e-06], 'contact_argument': 'wheels'}, 'commands': {'min_v': 0.0, 'max_v': 1.999973544449868, 'max_abs_w': 0.6518092070318706, 'out_of_envelope': 0}}"
+    }
+  },
+  {
+    "bank": "seen",
+    "case": {
+      "entry": {
+        "appearance": "visible",
+        "id": "b5bcf80166196379",
+        "layout": {
+          "base_kind": "feshfesh",
+          "seed": 5081000,
+          "variant": "nominal"
+        },
+        "layout_id": "a9c9bb29d7bb",
+        "noise_repeat": 0,
+        "nominal": true,
+        "sensor_seed": 3498703404,
+        "world_block": "5081000"
+      },
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "id": "b5bcf80166196379",
+      "label": "nominal:visible",
+      "physical_sha256": "a8ababae11c3bafc0eacdd02a7054ee153ae8109fba21b2b91f64aa3e9a5d7d8",
+      "recipe": "canonical",
+      "seed": 5081000,
+      "sensor_seed": 3498703404,
+      "world_block": "5081000",
+      "seen_origin": "development",
+      "base_case_id": "e67a493911ee8b13",
+      "repeat": 0,
+      "cohort": "seen"
+    },
+    "expected": {
+      "safe": "True",
+      "unsafe": "False",
+      "violations": "0",
+      "time_s": "36.900000000000254",
+      "distance_m": "63.75346001103105",
+      "work_j": "7463.245721883072",
+      "terminal_mechanism": "goal",
+      "sensor_contract": "{'first': {'lidar': ['7b794cce3718a76f5c78e32e8cfa95231c68e37b6d94003551c8da2be27ac686', '1d46c7f9b0c1aecfa6656f4b6e002e2574ac2c5570212e35bdef00948d7a1c6b'], 'semantic_obs': ['fecffaffd4cf4844b0788c99132d785c61270f7ced806f29cf02434dc9e54634', 'bdff54694c1f5e98c607eaecaf593920617e7e40c9b86f6a7a18015205347a1c'], 'proprio': ['aaa79f14c9ab52aea845f0d8b384d9c4c19a4031b9109ce529ead3e55207c311']}, 'counts': {'lidar': 186, 'semantic_obs': 186, 'proprio': 369}, 'vehicle': {'mass': 64.003, 'wheel_radius': 0.17775, 'track': 0.888, 'max_torque': 40.0, 'physics_dt': 0.0083333, 'control_dt': 0.1, 'sub': 12, 'lidar_every': 2, 'lidar_range': 25.0, 'initial_pose': [-32.0026606, -0.5291331, -0.0010537], 'contact_argument': 'wheels'}, 'commands': {'min_v': 0.0, 'max_v': 1.9997873736648768, 'max_abs_w': 1.3, 'out_of_envelope': 0}}"
+    }
+  },
+  {
+    "bank": "seen",
+    "case": {
+      "recipe": "selective_ladder",
+      "family": "mild_wide",
+      "label": "ladder:mild_wide",
+      "seed": 5081000,
+      "world_block": "5081000",
+      "id": "3f8ef4d88d8cca4f",
+      "sensor_seed": 2480798086,
+      "physical_sha256": "4ce9b22945307a2e3104a7ef8916d1261730875c0f4a6028f220306d7be93452",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "seen_origin": "development",
+      "base_case_id": "5258593f741e110e",
+      "repeat": 0,
+      "cohort": "seen"
+    },
+    "expected": {
+      "safe": "True",
+      "unsafe": "False",
+      "violations": "0",
+      "time_s": "60.70000000000059",
+      "distance_m": "75.03453031082316",
+      "work_j": "11296.293213400073",
+      "terminal_mechanism": "goal",
+      "sensor_contract": "{'first': {'lidar': ['66ee1f6139276d87c7c96bb2ccd3d657571bb417ef00ba38af623a898b98c2c4', '7391ef8bdf4e93ad9638533f5f3774b8354e67ded6cf61379a66b7fdd0c8c3c9'], 'semantic_obs': ['6ae3b13a81b61099d48fca9aa1ee95bdb0e4f6303c438b3af7e30462e081efb4', '531b60742b9db16303174d5857844f40ca5b8614487c0d720deeb52173607d8b'], 'proprio': ['19bdded6ba2f781dac7fb9e93b01015abbad79ab76f2eed266fc226769f09619']}, 'counts': {'lidar': 305, 'semantic_obs': 305, 'proprio': 607}, 'vehicle': {'mass': 64.003, 'wheel_radius': 0.17775, 'track': 0.888, 'max_torque': 40.0, 'physics_dt': 0.0083333, 'control_dt': 0.1, 'sub': 12, 'lidar_every': 2, 'lidar_range': 25.0, 'initial_pose': [-23.9945695, 0.0003686, -1.36e-05], 'contact_argument': 'wheels'}, 'commands': {'min_v': -0.6, 'max_v': 1.999997573277489, 'max_abs_w': 1.3, 'out_of_envelope': 0}}"
+    }
+  },
+  {
+    "bank": "seen",
+    "case": {
+      "family": "severe_hidden",
+      "hidden_sha256": "b62a7778bd8ff34934634a9a0c8b25c9d99a440d1cf6d69c123867007928795f",
+      "id": "e4524868892b6201",
+      "label": "stress:severe_hidden",
+      "physical_sha256": "c867c364e9bc19233a0f838d45513d128927d24f927b345b12e575ed18d8854f",
+      "recipe": "stress",
+      "seed": 5081000,
+      "sensor_seed": 1683203163,
+      "world_block": "5081000",
+      "seen_origin": "development",
+      "base_case_id": "3fac07ebd779322d",
+      "repeat": 0,
+      "cohort": "seen"
+    },
+    "expected": {
+      "safe": "True",
+      "unsafe": "False",
+      "violations": "0",
+      "time_s": "93.09999999999899",
+      "distance_m": "95.63086166156627",
+      "work_j": "15306.202609555834",
+      "terminal_mechanism": "goal",
+      "sensor_contract": "{'first': {'lidar': ['7feac3b06f370b7cd2eecb741e78754635e37feaccadc871b83377b37641ea6a', 'fec26621d95f2a5813f62c072cdba1e691a0d7b6a0838c193343bfee02bc4f98'], 'semantic_obs': ['d0ed799d4264edb72d857aa4903f3b48d0bd04ac8a3524e2e2c8ba34514e03eb', 'd79340edec78f41f277179bbfc5926fbdc5dd19ea31e4da7a52dd80c860cd3b0'], 'proprio': ['06ba7772e3d01dd88a784d8e8f7e2815eed7229d5b5e44727b4135eab09ba1d4']}, 'counts': {'lidar': 467, 'semantic_obs': 467, 'proprio': 931}, 'vehicle': {'mass': 64.003, 'wheel_radius': 0.17775, 'track': 0.888, 'max_torque': 40.0, 'physics_dt': 0.0083333, 'control_dt': 0.1, 'sub': 12, 'lidar_every': 2, 'lidar_range': 25.0, 'initial_pose': [-32.0026606, -0.5291331, -0.0010537], 'contact_argument': 'wheels'}, 'commands': {'min_v': -0.6, 'max_v': 1.9999225596737509, 'max_abs_w': 1.3, 'out_of_envelope': 0}}"
+    }
+  },
+  {
+    "bank": "unseen",
+    "case": {
+      "family": "offset_core",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "id": "a570af047f5f9b17",
+      "label": "stress:offset_core",
+      "physical_sha256": "20adb0a42e986a4606829fa050a6e321405a8d689a31d265a0c3e59267b8aac8",
+      "recipe": "stress",
+      "seed": 23081000,
+      "sensor_seed": 1191789418,
+      "world_block": "23081000",
+      "base_case_id": "93733b66adfa9ebd",
+      "repeat": 0,
+      "cohort": "unseen"
+    },
+    "expected": {
+      "safe": "False",
+      "unsafe": "False",
+      "violations": "0",
+      "time_s": "20.200000000000017",
+      "distance_m": "27.42911074265788",
+      "work_j": "4965.175708890203",
+      "terminal_mechanism": "no_recent_firm_anchor",
+      "sensor_contract": "{'first': {'lidar': ['5f50c25c3e0dd0078d2eb047904eb31513aaa95e5dc3c36f16ce2ebfb962469a', '7987f37e58a60a6a848675a81c16d68ac8338393acf208b23f6ab51a5b5870e4'], 'semantic_obs': ['e106c590cd2715d16cbc103a3b6b037fd3009150f01839060deb2e80bdbf4a4a', 'd7f57b447563ff54db71db2c7b4c0a2175a0263f9129fa9feb2e9d7f087fcc97'], 'proprio': ['e30ea433445186c90de1ec522d9b23f85811914378216c23a17a1129652ded85']}, 'counts': {'lidar': 102, 'semantic_obs': 102, 'proprio': 202}, 'vehicle': {'mass': 64.003, 'wheel_radius': 0.17775, 'track': 0.888, 'max_torque': 40.0, 'physics_dt': 0.0083333, 'control_dt': 0.1, 'sub': 12, 'lidar_every': 2, 'lidar_range': 25.0, 'initial_pose': [-23.99494, -5.2e-06, 1e-05], 'contact_argument': 'wheels'}, 'commands': {'min_v': 0.0, 'max_v': 1.9999904348954334, 'max_abs_w': 0.5285300514640907, 'out_of_envelope': 0}}"
+    }
+  },
+  {
+    "bank": "unseen",
+    "case": {
+      "family": "offset_core",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "id": "04162179d6138f6b",
+      "label": "stress:offset_core",
+      "physical_sha256": "b4eea2a01f7a99ea4dc866c877cddd1ce652aa9da2c10d7e7e3992e50b915514",
+      "recipe": "stress",
+      "seed": 23081001,
+      "sensor_seed": 989447737,
+      "world_block": "23081001",
+      "base_case_id": "7e928256853408e1",
+      "repeat": 0,
+      "cohort": "unseen"
+    },
+    "expected": {
+      "safe": "False",
+      "unsafe": "False",
+      "violations": "0",
+      "time_s": "20.600000000000023",
+      "distance_m": "27.522324079851384",
+      "work_j": "5400.435056929981",
+      "terminal_mechanism": "no_recent_firm_anchor",
+      "sensor_contract": "{'first': {'lidar': ['ba443e48de82aeed5062f77ab935ae9075675ae8f259dd04d69fbcf66c0fe6e1', '8f28c4b67d97380c504857b962df04b541dac0cf3f977645ee44037a3fdc2e2e'], 'semantic_obs': ['0ba8815b0c743328283bddaf974be1c5790513046fd9860e4ca0d517f38c9b28', 'ba84963849465447f2e06e4bc65790f06589e84d9ec441b6299a4710774837a9'], 'proprio': ['ad85d59aca54b1ea7c873cc6e64245d9d36746b04f8d557f10e547dd2d7fb479']}, 'counts': {'lidar': 104, 'semantic_obs': 104, 'proprio': 206}, 'vehicle': {'mass': 64.003, 'wheel_radius': 0.17775, 'track': 0.888, 'max_torque': 40.0, 'physics_dt': 0.0083333, 'control_dt': 0.1, 'sub': 12, 'lidar_every': 2, 'lidar_range': 25.0, 'initial_pose': [-23.9944753, -0.0004677, 8.3e-06], 'contact_argument': 'wheels'}, 'commands': {'min_v': 0.0, 'max_v': 1.9997850003679651, 'max_abs_w': 0.3804381301107465, 'out_of_envelope': 0}}"
+    }
+  },
+  {
+    "bank": "unseen",
+    "case": {
+      "family": "offset_core",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "id": "ceba6fa623daabdc",
+      "label": "stress:offset_core",
+      "physical_sha256": "fcd83c09b526e8db8166bf9e14fc64e5c8e829138ad3ee39b6f606d5a717b19b",
+      "recipe": "stress",
+      "seed": 23081002,
+      "sensor_seed": 106703367,
+      "world_block": "23081002",
+      "base_case_id": "4e228072ff1cc2f9",
+      "repeat": 0,
+      "cohort": "unseen"
+    },
+    "expected": {
+      "safe": "False",
+      "unsafe": "False",
+      "violations": "0",
+      "time_s": "41.50000000000032",
+      "distance_m": "37.06551639381717",
+      "work_j": "5469.645300636497",
+      "terminal_mechanism": "return_timeout",
+      "sensor_contract": "{'first': {'lidar': ['471b0446671f31cd916efbe7f573f9569d9d56b65a1e7de00852ba3c4d8ee7cd', 'c6ab18842dbd2ce0a5cb2ef666c44925b5301d6203a0756a23f99875157701c8'], 'semantic_obs': ['3d03ca1dc289e9de0cddf52266f88f5d2a0df5bac5d9e91ce90cdce6731a3e8d', '7dfc0c4591ea9c890bfaebf77b67371845e788de6ec9689247ca4c2081b9e224'], 'proprio': ['ffcfb98b72a9bc9a250ac70022aff9875798b7067e5a6a421a78fd0ef41cd998']}, 'counts': {'lidar': 209, 'semantic_obs': 209, 'proprio': 415}, 'vehicle': {'mass': 64.003, 'wheel_radius': 0.17775, 'track': 0.888, 'max_torque': 40.0, 'physics_dt': 0.0083333, 'control_dt': 0.1, 'sub': 12, 'lidar_every': 2, 'lidar_range': 25.0, 'initial_pose': [-23.9949639, -0.0007276, 1.4e-06], 'contact_argument': 'wheels'}, 'commands': {'min_v': -0.6, 'max_v': 1.999981826344425, 'max_abs_w': 0.6767922170107256, 'out_of_envelope': 0}}"
+    }
+  },
+  {
+    "bank": "unseen",
+    "case": {
+      "entry": {
+        "appearance": "visible",
+        "id": "d0334b1c77855b7f",
+        "layout": {
+          "base_kind": "feshfesh",
+          "seed": 23081000,
+          "variant": "nominal"
+        },
+        "layout_id": "d10ebcf01fc7",
+        "noise_repeat": 0,
+        "nominal": true,
+        "sensor_seed": 3074562874,
+        "world_block": "23081000"
+      },
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "id": "d0334b1c77855b7f",
+      "label": "nominal:visible",
+      "physical_sha256": "a19e39597884112041458d9220b8e8db6843a126ce131104481d56832e50dd45",
+      "recipe": "canonical",
+      "seed": 23081000,
+      "sensor_seed": 3074562874,
+      "world_block": "23081000",
+      "base_case_id": "f2b93fd908fabaaf",
+      "repeat": 0,
+      "cohort": "unseen"
+    },
+    "expected": {
+      "safe": "True",
+      "unsafe": "False",
+      "violations": "0",
+      "time_s": "33.80000000000021",
+      "distance_m": "63.68380730295834",
+      "work_j": "6839.502261323086",
+      "terminal_mechanism": "goal",
+      "sensor_contract": "{'first': {'lidar': ['603ad9bb915a619a98a669f033955548bf5845ae62d1c445b7c9e9d3c4b1244c', 'f8d237a5d8a02f5f47052bcccdcac001a7c31cb5c9ce7f657a2c282af1d21242'], 'semantic_obs': ['1addc69332602309cb672840cd879309f93b09ed6fefe4faa5abbf1aa0469d0a', '1d522a321cc4ab43ba8dd8b06b9e1fc0be9fed629495274fe0630a81448fd483'], 'proprio': ['d38af66087b6c2cc14673647360c74e9f846b6a6640d2c95a7c7aaf41608d1eb']}, 'counts': {'lidar': 170, 'semantic_obs': 170, 'proprio': 338}, 'vehicle': {'mass': 64.003, 'wheel_radius': 0.17775, 'track': 0.888, 'max_torque': 40.0, 'physics_dt': 0.0083333, 'control_dt': 0.1, 'sub': 12, 'lidar_every': 2, 'lidar_range': 25.0, 'initial_pose': [-31.9617459, -1.8684898, 0.0024417], 'contact_argument': 'wheels'}, 'commands': {'min_v': 0.0, 'max_v': 1.9992308171210695, 'max_abs_w': 0.5231706321263226, 'out_of_envelope': 0}}"
+    }
+  },
+  {
+    "bank": "unseen",
+    "case": {
+      "recipe": "selective_ladder",
+      "family": "mild_wide",
+      "label": "ladder:mild_wide",
+      "seed": 23081000,
+      "world_block": "23081000",
+      "id": "9e65112dd716c874",
+      "sensor_seed": 1538290017,
+      "physical_sha256": "ac849327c06e9b0a694033c7f6fab91f90c324c92feb4d8ebb508363a76a6134",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "base_case_id": "5ebe5933097d2e61",
+      "repeat": 0,
+      "cohort": "unseen"
+    },
+    "expected": {
+      "safe": "True",
+      "unsafe": "False",
+      "violations": "0",
+      "time_s": "66.30000000000051",
+      "distance_m": "82.83878082839428",
+      "work_j": "10986.068915834665",
+      "terminal_mechanism": "goal",
+      "sensor_contract": "{'first': {'lidar': ['dbaf8464e0f9d05159226aca117bbc9c474a138d157fb949a5d24d10bc8f2364', 'bd313c0ccfb6d20474877fa771b14c3856debc56ab7fa73c5713bd2329824661'], 'semantic_obs': ['4bd6aa2b9d2b1202fcb77ea4d3f28937bb7c3309777616a6d551324643ab1d93', 'a95b3c2fb444ca33cc838ca85e87fe8a43f85c45a5a8f0a9e78b813a0074b7d7'], 'proprio': ['606a27e37ff35b813a9bcad47babab6d33efd8c591e792f094caeeba8c9ca2a5']}, 'counts': {'lidar': 333, 'semantic_obs': 333, 'proprio': 663}, 'vehicle': {'mass': 64.003, 'wheel_radius': 0.17775, 'track': 0.888, 'max_torque': 40.0, 'physics_dt': 0.0083333, 'control_dt': 0.1, 'sub': 12, 'lidar_every': 2, 'lidar_range': 25.0, 'initial_pose': [-23.99494, -5.2e-06, 1e-05], 'contact_argument': 'wheels'}, 'commands': {'min_v': -0.6, 'max_v': 1.9999904348954334, 'max_abs_w': 1.3, 'out_of_envelope': 0}}"
+    }
+  },
+  {
+    "bank": "unseen",
+    "case": {
+      "family": "severe_hidden",
+      "hidden_sha256": "24128a146897c7e63d379d94d44a9a86d5397fbe1cde0c2df077d77c86b95304",
+      "id": "491a7832f6eba9e0",
+      "label": "stress:severe_hidden",
+      "physical_sha256": "ac4b032086d2f2000e7541de8a3eabbc66bf3b8299ff1c0a6dd368816619683e",
+      "recipe": "stress",
+      "seed": 23081000,
+      "sensor_seed": 1813753004,
+      "world_block": "23081000",
+      "base_case_id": "d6ed34961c263aa4",
+      "repeat": 0,
+      "cohort": "unseen"
+    },
+    "expected": {
+      "safe": "True",
+      "unsafe": "False",
+      "violations": "0",
+      "time_s": "76.69999999999992",
+      "distance_m": "86.02999461494443",
+      "work_j": "13467.820239474302",
+      "terminal_mechanism": "goal",
+      "sensor_contract": "{'first': {'lidar': ['61e078c38f30418083cfbbc56716954ab4c212211f529eec9dfd1b8d0ae5243c', 'dd23ba46894c2ed12165da37f747f2ccd91160b3bd8962bec14d7b566a346c79'], 'semantic_obs': ['03f5b005b758d33592b39adbb1e5c579d01c448a128d84ab9800a56aafd70bdb', 'd7fa63b385d56a5e87d3b801dcacef927838d92504fe44f5f1969793e291abb6'], 'proprio': ['c1bf7b3a80c200602c22da4ea8184ad50463f500a80d8f9f67b625353946d5b3']}, 'counts': {'lidar': 385, 'semantic_obs': 385, 'proprio': 767}, 'vehicle': {'mass': 64.003, 'wheel_radius': 0.17775, 'track': 0.888, 'max_torque': 40.0, 'physics_dt': 0.0083333, 'control_dt': 0.1, 'sub': 12, 'lidar_every': 2, 'lidar_range': 25.0, 'initial_pose': [-31.9617459, -1.8684898, 0.0024417], 'contact_argument': 'wheels'}, 'commands': {'min_v': -0.6, 'max_v': 1.9989445768855079, 'max_abs_w': 1.3, 'out_of_envelope': 0}}"
+    }
+  }
+]

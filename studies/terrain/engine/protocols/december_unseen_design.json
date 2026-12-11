@@ -1,0 +1,3239 @@
+{
+  "protocol": "unified_historic_3pp_equal_wheel_v1",
+  "old_root": "/home/tasno/omr_pair_compare/omr_unified",
+  "new_root": "/home/tasno/omr_unified_updated_test/omr_unified_updated",
+  "python": "/home/tasno/omr_unified_updated_test/omr_unified_updated/.venv/bin/python",
+  "seed0": 23081000,
+  "worlds": 3,
+  "contact": "wheels",
+  "horizon_s": 160.0,
+  "selected_conditions": [
+    "ladder:mild_hidden",
+    "ladder:mild_narrow",
+    "ladder:mild_wide",
+    "ladder:moderate_narrow",
+    "ladder:severe_hidden",
+    "ladder:severe_visible",
+    "large_patch:hidden",
+    "large_patch:visible",
+    "nominal:visible",
+    "short_strip:hidden",
+    "short_strip:visible",
+    "stress:firm_crest",
+    "stress:heterogeneous",
+    "stress:mild_shortcut",
+    "stress:offset_core",
+    "stress:severe_hidden",
+    "stress:u_turn"
+  ],
+  "source_files": {
+    "old:omr/runner.py": "omr/runner.py",
+    "old:omr/planner.py": "omr/planner.py",
+    "old:omr/strategies.py": "omr/strategies.py",
+    "old:omr/configuration.py": "omr/configuration.py",
+    "old:omr/parameters.py": "omr/parameters.py",
+    "old:omr/mapping.py": "omr/mapping.py",
+    "old:omr/monitor.py": "omr/monitor.py",
+    "old:omr/mobility.py": "omr/mobility.py",
+    "old:omr/calibration.py": "omr/calibration.py",
+    "old:omr/terrain.py": "omr/terrain.py",
+    "old:omr/energy.py": "omr/energy.py",
+    "old:omr/instrumentation.py": "omr/instrumentation.py",
+    "old:omr/native_output.py": "omr/native_output.py",
+    "old:omr/sim.py": "omr/sim.py",
+    "old:configs/repaired_default.json": "configs/repaired_default.json",
+    "new:omr/sim.py": "omr/sim.py",
+    "new:omr/terrain.py": "omr/terrain.py",
+    "new:omr/energy.py": "omr/energy.py",
+    "new:omr/instrumentation.py": "omr/instrumentation.py",
+    "new:omr/terrain_experiments.py": "omr/terrain_experiments.py",
+    "controller:improved_pursuit.py": "improved_pursuit.py",
+    "controller:hybrid_pursuit.py": "hybrid_pursuit.py",
+    "controller:pp_episode_worker.py": "pp_episode_worker.py",
+    "controller:fresh_pp_hybrid.py": "fresh_pp_hybrid.py",
+    "old:omr/__init__.py": "omr/__init__.py",
+    "old:omr/actionlog.py": "omr/actionlog.py",
+    "old:omr/benchmarking.py": "omr/benchmarking.py",
+    "old:omr/contracts.py": "omr/contracts.py",
+    "old:omr/dataset_evaluation.py": "omr/dataset_evaluation.py",
+    "old:omr/exposure.py": "omr/exposure.py",
+    "old:omr/learning.py": "omr/learning.py",
+    "old:omr/missions.py": "omr/missions.py",
+    "old:omr/parameter_roles.py": "omr/parameter_roles.py",
+    "old:omr/progress.py": "omr/progress.py",
+    "old:omr/rl_support.py": "omr/rl_support.py",
+    "old:omr/runtime.py": "omr/runtime.py",
+    "old:omr/selection.py": "omr/selection.py",
+    "old:omr/telemetry.py": "omr/telemetry.py",
+    "old:omr/truth.py": "omr/truth.py",
+    "old:omr/viz.py": "omr/viz.py",
+    "new:omr/__init__.py": "omr/__init__.py",
+    "new:omr/actionlog.py": "omr/actionlog.py",
+    "new:omr/avlite.py": "omr/avlite.py",
+    "new:omr/benchmarking.py": "omr/benchmarking.py",
+    "new:omr/calibration.py": "omr/calibration.py",
+    "new:omr/checkpoint.py": "omr/checkpoint.py",
+    "new:omr/configuration.py": "omr/configuration.py",
+    "new:omr/contracts.py": "omr/contracts.py",
+    "new:omr/control.py": "omr/control.py",
+    "new:omr/dataset_evaluation.py": "omr/dataset_evaluation.py",
+    "new:omr/dataset_tools.py": "omr/dataset_tools.py",
+    "new:omr/experimental.py": "omr/experimental.py",
+    "new:omr/experiments.py": "omr/experiments.py",
+    "new:omr/exposure.py": "omr/exposure.py",
+    "new:omr/learning.py": "omr/learning.py",
+    "new:omr/mapping.py": "omr/mapping.py",
+    "new:omr/missions.py": "omr/missions.py",
+    "new:omr/mobility.py": "omr/mobility.py",
+    "new:omr/monitor.py": "omr/monitor.py",
+    "new:omr/native_output.py": "omr/native_output.py",
+    "new:omr/parameter_roles.py": "omr/parameter_roles.py",
+    "new:omr/parameters.py": "omr/parameters.py",
+    "new:omr/planner.py": "omr/planner.py",
+    "new:omr/progress.py": "omr/progress.py",
+    "new:omr/progress_state.py": "omr/progress_state.py",
+    "new:omr/risk.py": "omr/risk.py",
+    "new:omr/rl_support.py": "omr/rl_support.py",
+    "new:omr/runner.py": "omr/runner.py",
+    "new:omr/runtime.py": "omr/runtime.py",
+    "new:omr/selection.py": "omr/selection.py",
+    "new:omr/slip_monitor.py": "omr/slip_monitor.py",
+    "new:omr/stack_experiments.py": "omr/stack_experiments.py",
+    "new:omr/strategies.py": "omr/strategies.py",
+    "new:omr/telemetry.py": "omr/telemetry.py",
+    "new:omr/traction.py": "omr/traction.py",
+    "new:omr/truth.py": "omr/truth.py",
+    "new:omr/viz.py": "omr/viz.py"
+  },
+  "source_hashes": {
+    "old:omr/runner.py": "9bf3b738edde204b03279b6f68a895a9777d681ef73ae38cc2b4e9722a50a884",
+    "old:omr/planner.py": "03268b60db4746e7f448f808078c84c27aefb94433e4edfa5c1b0b44f3311eaf",
+    "old:omr/strategies.py": "8e9fa75b5794f74898eabdaa65971224a551c23547505d537d8b962d4183e4d6",
+    "old:omr/configuration.py": "6c58db8a8dfe072a27508dd9a22be13423f912cebfd46a3925453b3dcf91d573",
+    "old:omr/parameters.py": "f672f1bd3bcef70eba142f659e7c73f6d75e5c9325373e244bae8fc075db939a",
+    "old:omr/mapping.py": "3b9a356841490d8d32a4d91208ae9af2c339fcfc98a0490c19d26bec6e321ed0",
+    "old:omr/monitor.py": "2eaec62ad74d287fb203744ddf647b4fbff5224b3929c084d080371f583bc5d0",
+    "old:omr/mobility.py": "457fd78c03b52aa0e7f2d5c650eaab109b7227f1144a1398f4e20a4ba08a073a",
+    "old:omr/calibration.py": "3c9497de0453bf6f3e84d536511d35b9322b84a33215a33faae4126e89ae6f10",
+    "old:omr/terrain.py": "9cc3b98caf1c3a3305135d7ac57d98cb19304ff3e3476130b43bb7e05596c4f4",
+    "old:omr/energy.py": "ecdb5f69c13c5b7b2ea5c3b1219e23fcddf8af2701c72549f6339651a0c3eaed",
+    "old:omr/instrumentation.py": "afaf313658a04451f0cd07d7b628eba9872c63c621313bd56c51de56c695a954",
+    "old:omr/native_output.py": "46eb002bc3df6b71250fe52959a277a6324ce2af96dc640d9c259724a6b340fa",
+    "old:omr/sim.py": "99c56ebfc09c14b3eb46a2621c09c7a07e4f2057546586e161ba7e210cfce69a",
+    "old:configs/repaired_default.json": "c94ac0fd260b2ed6c5ef445cc1e1471d629637abf709499a68b003fadab52853",
+    "new:omr/sim.py": "e936906dab421f2e1ab2fc82a2a9b5a62f11c51859980c8c9b856311e847341f",
+    "new:omr/terrain.py": "9cc3b98caf1c3a3305135d7ac57d98cb19304ff3e3476130b43bb7e05596c4f4",
+    "new:omr/energy.py": "ecdb5f69c13c5b7b2ea5c3b1219e23fcddf8af2701c72549f6339651a0c3eaed",
+    "new:omr/instrumentation.py": "afaf313658a04451f0cd07d7b628eba9872c63c621313bd56c51de56c695a954",
+    "new:omr/terrain_experiments.py": "690adf3a5bfe315c0bf11295febb3dc0f58d7494b00f8de7c9e1e4098735d4de",
+    "controller:improved_pursuit.py": "49d02770c606af0e2c6d7bb0f8c7506ba39b8ee11828ab7eeacd985c58c88efd",
+    "controller:hybrid_pursuit.py": "6ca52a57abd4d9b14f9825fa2290de6d8b0a2c016f3df4931bdc8cc3cb42662f",
+    "controller:pp_episode_worker.py": "2ef05bc9feacce463090e91302ee79dc3084a70a3816a201c00a98882b919454",
+    "controller:fresh_pp_hybrid.py": "08bdbf1254e65942c14ca557f65a9fb4f55f8ad8fd39ee851808b2dafc80f812",
+    "old:omr/__init__.py": "0a8650284116ec5c4a17e9a77362c730efc156df9dd8369d0f9dda649a8952ad",
+    "old:omr/actionlog.py": "1a3e1a05768741f25be92cfc44822233e5f6df64078a8eb50beae6b5ff142456",
+    "old:omr/benchmarking.py": "56a2acede1597963e546099e365354480b179fceaf34d3722f1a880de8f0897b",
+    "old:omr/contracts.py": "473f17470d6fe186603620341500056b3f99031d5ed2452a4ce8a7f0874c814d",
+    "old:omr/dataset_evaluation.py": "77e54763a15c4a793c4b32b5c5f0f82c128ca1e70eaf6b5c809136d688036f5e",
+    "old:omr/exposure.py": "988a10d8d98fc1c56776b47e27d9cc7883a578757684acc59975509da86eeff1",
+    "old:omr/learning.py": "94b02fff9003a327649a7d059709e6452154e78be2494171ab2fb7487cb77e73",
+    "old:omr/missions.py": "02c6ac29c227a299647e7c1b37549647adae580dda4ec5ca172d6e7f4c922458",
+    "old:omr/parameter_roles.py": "04babd8841f8c8e3de0d9d05245d3990ffb1ae87f8204d8b7e4ba86a89676ec7",
+    "old:omr/progress.py": "b9c7ac2d28cfe8cf24cf34a536bdc96c9f65c416d7cb6674c426c43ed408d716",
+    "old:omr/rl_support.py": "08d7e20367e7d2b9b73e34a15b74ea1835f510c46343dc127989683444f30531",
+    "old:omr/runtime.py": "1e5ada022e3c59af87cbe2fa8ddb1579be460fc7ed1500a0f196872685f9002b",
+    "old:omr/selection.py": "18167ff3b6febcf2b1d52c7c61b8d738b6cf9288f72820ddf23a3847d971de32",
+    "old:omr/telemetry.py": "d5554cb3f86bb7d2af4cb4e23ca8a86757e2c7844f6cd77ae07d4cd49965acca",
+    "old:omr/truth.py": "8a0d14d58bcb37feba8ce45bcd63e573822315f8c45646b0681b4a63305dc88f",
+    "old:omr/viz.py": "54468c438d3053ba3ed94fc3542ae62324d54a1f4e2a84cd7b65e8cbcf9cb53f",
+    "new:omr/__init__.py": "0a8650284116ec5c4a17e9a77362c730efc156df9dd8369d0f9dda649a8952ad",
+    "new:omr/actionlog.py": "1a3e1a05768741f25be92cfc44822233e5f6df64078a8eb50beae6b5ff142456",
+    "new:omr/avlite.py": "93f1bb67f234451bede485321d0b3011bed5f2661bc14461f3991f14dd14eaea",
+    "new:omr/benchmarking.py": "c1381fc452750cb4d9870ad53559c16754e1938b8fa21907d56fa4c2d62efd37",
+    "new:omr/calibration.py": "6eff72eaffe36d4a6fad09482d5b591f4acf4596b01fa7a13424d2326a1d7e88",
+    "new:omr/checkpoint.py": "be0828a59b8ecce8473002cc674043fa7717b972fe547f292d120af5b37ba541",
+    "new:omr/configuration.py": "6c58db8a8dfe072a27508dd9a22be13423f912cebfd46a3925453b3dcf91d573",
+    "new:omr/contracts.py": "473f17470d6fe186603620341500056b3f99031d5ed2452a4ce8a7f0874c814d",
+    "new:omr/control.py": "7c7709bc7ea5130061c5f3c0d1526f326f66ad4a0e0c790f5e2ae60a1d37298a",
+    "new:omr/dataset_evaluation.py": "f1572aaee0cde9a1565721c80fb595f61c387bdf279d9ec5b69a86f071881d3e",
+    "new:omr/dataset_tools.py": "8a6a832769332dd4f8f36de57ff40acb090b5e2adfa878d8291771c22d8a3229",
+    "new:omr/experimental.py": "d2f9c14bc7661fd15964711b5f887ee035da9d4d212eeb74d498ee66d0221970",
+    "new:omr/experiments.py": "8bb7083e67cd3bf152e904188c950fc13ccbbcabd5f6c1cca18b65bb38ba68b9",
+    "new:omr/exposure.py": "988a10d8d98fc1c56776b47e27d9cc7883a578757684acc59975509da86eeff1",
+    "new:omr/learning.py": "a02ba619a6683201fb3616817587e1157268b9403cf19150e24e5aef624073fa",
+    "new:omr/mapping.py": "5bdd91bf183908ac5499ea593f7a5cb59101e522c190d8b0068a1b4f08d3ac6a",
+    "new:omr/missions.py": "02c6ac29c227a299647e7c1b37549647adae580dda4ec5ca172d6e7f4c922458",
+    "new:omr/mobility.py": "e99c8078276ed353a905432a33ffddfc6e638314ac827000f848a8a55cceb7c9",
+    "new:omr/monitor.py": "8ec8aef2cb2f8b33e84a60d6ed05aced90229b89faac4ea2448a92c2a1d87b86",
+    "new:omr/native_output.py": "601f4b31c3ae169aa91f394ea68a6286f5d457bda4e2b5527963e66a33f0c745",
+    "new:omr/parameter_roles.py": "04babd8841f8c8e3de0d9d05245d3990ffb1ae87f8204d8b7e4ba86a89676ec7",
+    "new:omr/parameters.py": "0fe73076985d4629ae066cc72aa6e0b1322ad121b5687ffb9d8fe5a9ad3e2ac1",
+    "new:omr/planner.py": "282cea2bb6b64c282eea1debb2fb21a030f6b10de79abd9ccb704e74dbaf823f",
+    "new:omr/progress.py": "1230163aad9be1719ba451b3dc63e19c88b0748b4c8274a54d64dd5c31e0faca",
+    "new:omr/progress_state.py": "77642f151fa987b9d4bfc55042ca8943b08842847762a7b62399eccc5555bc5b",
+    "new:omr/risk.py": "e59dac96fd208011e3d5c736678031fe4a141065c1326d796452b1b906371a83",
+    "new:omr/rl_support.py": "08d7e20367e7d2b9b73e34a15b74ea1835f510c46343dc127989683444f30531",
+    "new:omr/runner.py": "784fab4102f45e1b2c1b3346f79bd7737700ec94742c6feb44c3879fbbe6cbed",
+    "new:omr/runtime.py": "1cbcfb32b621f56d98f5300571121193214e0b0e89b7a20b46ca92d4138dc861",
+    "new:omr/selection.py": "18167ff3b6febcf2b1d52c7c61b8d738b6cf9288f72820ddf23a3847d971de32",
+    "new:omr/slip_monitor.py": "f5410af83c9eca0bfe7cdd3808cf572dfd181c3aeaa348e04fbc7edc9d869c5a",
+    "new:omr/stack_experiments.py": "8b2ccd192ef618f0c0005fe05ff412c95732f4617df006569fea12f3df064a8d",
+    "new:omr/strategies.py": "798f08aac71d0e15dd46ce2552f5718f1b7a99c27776449d41e1ec7a7c7f2995",
+    "new:omr/telemetry.py": "06ef727bb7b59abe4fe65bf9a06bdea71ca35acd0a9961c30fbb75c089d10094",
+    "new:omr/traction.py": "f22dd16c43031d907edad7e1a16b995497a40e833eb4d291a3c7df0e5b319306",
+    "new:omr/truth.py": "7c8d2425c8684537dceba5dfe51cd0a643d051adfc7a57273fbfd10b772d179d",
+    "new:omr/viz.py": "6dacc3d9b26bc56fa1023836286c9549eb859b6e31d37af17fe97db30274f817"
+  },
+  "simulator_sha256": "e936906dab421f2e1ab2fc82a2a9b5a62f11c51859980c8c9b856311e847341f",
+  "families": [
+    "firm_crest",
+    "mild_shortcut",
+    "severe_hidden",
+    "heterogeneous",
+    "offset_core",
+    "u_turn"
+  ],
+  "cases": [
+    {
+      "entry": {
+        "appearance": "visible",
+        "id": "d0334b1c77855b7f",
+        "layout": {
+          "base_kind": "feshfesh",
+          "seed": 23081000,
+          "variant": "nominal"
+        },
+        "layout_id": "d10ebcf01fc7",
+        "noise_repeat": 0,
+        "nominal": true,
+        "sensor_seed": 3074562874,
+        "world_block": "23081000"
+      },
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "id": "d0334b1c77855b7f",
+      "label": "nominal:visible",
+      "physical_sha256": "a19e39597884112041458d9220b8e8db6843a126ce131104481d56832e50dd45",
+      "recipe": "canonical",
+      "seed": 23081000,
+      "sensor_seed": 3074562874,
+      "world_block": "23081000",
+      "base_case_id": "f2b93fd908fabaaf",
+      "repeat": 0,
+      "cohort": "unseen"
+    },
+    {
+      "entry": {
+        "appearance": "hidden",
+        "id": "dd3bc7477e4a453c",
+        "layout": {
+          "base_kind": "feshfesh",
+          "seed": 23081000,
+          "variant": "short_strip"
+        },
+        "layout_id": "b8d779febe0b",
+        "noise_repeat": 0,
+        "nominal": false,
+        "sensor_seed": 4226986750,
+        "world_block": "23081000"
+      },
+      "hidden_sha256": "01ab329c4d3266a59330b9fb73b00af744308a5332f7c9bc47ea45eaafd4c9a1",
+      "id": "dd3bc7477e4a453c",
+      "label": "short_strip:hidden",
+      "physical_sha256": "33c0150568186e056503fee1bed8c1d702fc4f8827298e0286971f55d13a4ea8",
+      "recipe": "canonical",
+      "seed": 23081000,
+      "sensor_seed": 4226986750,
+      "world_block": "23081000",
+      "base_case_id": "54750e256f80f2f3",
+      "repeat": 0,
+      "cohort": "unseen"
+    },
+    {
+      "entry": {
+        "appearance": "visible",
+        "id": "908c012f1a7afbcc",
+        "layout": {
+          "base_kind": "feshfesh",
+          "seed": 23081000,
+          "variant": "short_strip"
+        },
+        "layout_id": "b8d779febe0b",
+        "noise_repeat": 0,
+        "nominal": false,
+        "sensor_seed": 4226986750,
+        "world_block": "23081000"
+      },
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "id": "908c012f1a7afbcc",
+      "label": "short_strip:visible",
+      "physical_sha256": "33c0150568186e056503fee1bed8c1d702fc4f8827298e0286971f55d13a4ea8",
+      "recipe": "canonical",
+      "seed": 23081000,
+      "sensor_seed": 4226986750,
+      "world_block": "23081000",
+      "base_case_id": "76b61d0261a4750d",
+      "repeat": 0,
+      "cohort": "unseen"
+    },
+    {
+      "entry": {
+        "appearance": "hidden",
+        "id": "a853473ed66bd381",
+        "layout": {
+          "base_kind": "feshfesh",
+          "seed": 23081000,
+          "variant": "large_patch"
+        },
+        "layout_id": "27c4d9ea802d",
+        "noise_repeat": 0,
+        "nominal": false,
+        "sensor_seed": 1813753004,
+        "world_block": "23081000"
+      },
+      "hidden_sha256": "24128a146897c7e63d379d94d44a9a86d5397fbe1cde0c2df077d77c86b95304",
+      "id": "a853473ed66bd381",
+      "label": "large_patch:hidden",
+      "physical_sha256": "ac4b032086d2f2000e7541de8a3eabbc66bf3b8299ff1c0a6dd368816619683e",
+      "recipe": "canonical",
+      "seed": 23081000,
+      "sensor_seed": 1813753004,
+      "world_block": "23081000",
+      "base_case_id": "d432b2cb2fb1de63",
+      "repeat": 0,
+      "cohort": "unseen"
+    },
+    {
+      "entry": {
+        "appearance": "visible",
+        "id": "41bc378ceb0cc2ab",
+        "layout": {
+          "base_kind": "feshfesh",
+          "seed": 23081000,
+          "variant": "large_patch"
+        },
+        "layout_id": "27c4d9ea802d",
+        "noise_repeat": 0,
+        "nominal": false,
+        "sensor_seed": 1813753004,
+        "world_block": "23081000"
+      },
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "id": "41bc378ceb0cc2ab",
+      "label": "large_patch:visible",
+      "physical_sha256": "ac4b032086d2f2000e7541de8a3eabbc66bf3b8299ff1c0a6dd368816619683e",
+      "recipe": "canonical",
+      "seed": 23081000,
+      "sensor_seed": 1813753004,
+      "world_block": "23081000",
+      "base_case_id": "fa134982b71a76ef",
+      "repeat": 0,
+      "cohort": "unseen"
+    },
+    {
+      "entry": {
+        "appearance": "visible",
+        "id": "381b356a6c2e1915",
+        "layout": {
+          "base_kind": "feshfesh",
+          "seed": 23081001,
+          "variant": "nominal"
+        },
+        "layout_id": "f9552a7528dc",
+        "noise_repeat": 0,
+        "nominal": true,
+        "sensor_seed": 4091664085,
+        "world_block": "23081001"
+      },
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "id": "381b356a6c2e1915",
+      "label": "nominal:visible",
+      "physical_sha256": "774dfbcb3d55bd3e1843639d41d78944faf93bea8e98bd3412543b30927e8faa",
+      "recipe": "canonical",
+      "seed": 23081001,
+      "sensor_seed": 4091664085,
+      "world_block": "23081001",
+      "base_case_id": "12e3ab706414a2c9",
+      "repeat": 0,
+      "cohort": "unseen"
+    },
+    {
+      "entry": {
+        "appearance": "hidden",
+        "id": "0ffd8435a435d497",
+        "layout": {
+          "base_kind": "feshfesh",
+          "seed": 23081001,
+          "variant": "short_strip"
+        },
+        "layout_id": "11bd68ff9cfe",
+        "noise_repeat": 0,
+        "nominal": false,
+        "sensor_seed": 1260635615,
+        "world_block": "23081001"
+      },
+      "hidden_sha256": "01ab329c4d3266a59330b9fb73b00af744308a5332f7c9bc47ea45eaafd4c9a1",
+      "id": "0ffd8435a435d497",
+      "label": "short_strip:hidden",
+      "physical_sha256": "87f465ab49008f32e5e2770237095ac972a63c48f7fa759cabf7a214aed0d51a",
+      "recipe": "canonical",
+      "seed": 23081001,
+      "sensor_seed": 1260635615,
+      "world_block": "23081001",
+      "base_case_id": "0ede6982fad08bae",
+      "repeat": 0,
+      "cohort": "unseen"
+    },
+    {
+      "entry": {
+        "appearance": "visible",
+        "id": "6c867aa51295904f",
+        "layout": {
+          "base_kind": "feshfesh",
+          "seed": 23081001,
+          "variant": "short_strip"
+        },
+        "layout_id": "11bd68ff9cfe",
+        "noise_repeat": 0,
+        "nominal": false,
+        "sensor_seed": 1260635615,
+        "world_block": "23081001"
+      },
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "id": "6c867aa51295904f",
+      "label": "short_strip:visible",
+      "physical_sha256": "87f465ab49008f32e5e2770237095ac972a63c48f7fa759cabf7a214aed0d51a",
+      "recipe": "canonical",
+      "seed": 23081001,
+      "sensor_seed": 1260635615,
+      "world_block": "23081001",
+      "base_case_id": "e9a31b01f151a2aa",
+      "repeat": 0,
+      "cohort": "unseen"
+    },
+    {
+      "entry": {
+        "appearance": "hidden",
+        "id": "d1114789a865747d",
+        "layout": {
+          "base_kind": "feshfesh",
+          "seed": 23081001,
+          "variant": "large_patch"
+        },
+        "layout_id": "d517a3f8edba",
+        "noise_repeat": 0,
+        "nominal": false,
+        "sensor_seed": 2472660214,
+        "world_block": "23081001"
+      },
+      "hidden_sha256": "70913aa70238b8827d57cdf433446415f04159ca31ee18fb0324ad9e63a0b4cb",
+      "id": "d1114789a865747d",
+      "label": "large_patch:hidden",
+      "physical_sha256": "70f7eead1cbc427b96459d3c5338497a1fea573e95858af3fa7213335d15e9cf",
+      "recipe": "canonical",
+      "seed": 23081001,
+      "sensor_seed": 2472660214,
+      "world_block": "23081001",
+      "base_case_id": "10574a1c65f5aae1",
+      "repeat": 0,
+      "cohort": "unseen"
+    },
+    {
+      "entry": {
+        "appearance": "visible",
+        "id": "a80e024fc44ff310",
+        "layout": {
+          "base_kind": "feshfesh",
+          "seed": 23081001,
+          "variant": "large_patch"
+        },
+        "layout_id": "d517a3f8edba",
+        "noise_repeat": 0,
+        "nominal": false,
+        "sensor_seed": 2472660214,
+        "world_block": "23081001"
+      },
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "id": "a80e024fc44ff310",
+      "label": "large_patch:visible",
+      "physical_sha256": "70f7eead1cbc427b96459d3c5338497a1fea573e95858af3fa7213335d15e9cf",
+      "recipe": "canonical",
+      "seed": 23081001,
+      "sensor_seed": 2472660214,
+      "world_block": "23081001",
+      "base_case_id": "4c37a84106b7aaa6",
+      "repeat": 0,
+      "cohort": "unseen"
+    },
+    {
+      "entry": {
+        "appearance": "visible",
+        "id": "649ad2a0ba185e94",
+        "layout": {
+          "base_kind": "feshfesh",
+          "seed": 23081002,
+          "variant": "nominal"
+        },
+        "layout_id": "37a00e36eb40",
+        "noise_repeat": 0,
+        "nominal": true,
+        "sensor_seed": 792418322,
+        "world_block": "23081002"
+      },
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "id": "649ad2a0ba185e94",
+      "label": "nominal:visible",
+      "physical_sha256": "ae0c55905761f2b96b766273d53a60dc5f50fb8f62c3a87cf46881be2bddae52",
+      "recipe": "canonical",
+      "seed": 23081002,
+      "sensor_seed": 792418322,
+      "world_block": "23081002",
+      "base_case_id": "2fcaadd6745e069f",
+      "repeat": 0,
+      "cohort": "unseen"
+    },
+    {
+      "entry": {
+        "appearance": "hidden",
+        "id": "2e699b8545bef43a",
+        "layout": {
+          "base_kind": "feshfesh",
+          "seed": 23081002,
+          "variant": "short_strip"
+        },
+        "layout_id": "52a567ffe87f",
+        "noise_repeat": 0,
+        "nominal": false,
+        "sensor_seed": 3957415124,
+        "world_block": "23081002"
+      },
+      "hidden_sha256": "01ab329c4d3266a59330b9fb73b00af744308a5332f7c9bc47ea45eaafd4c9a1",
+      "id": "2e699b8545bef43a",
+      "label": "short_strip:hidden",
+      "physical_sha256": "c0d6ffe595a60b31610c5e8ca30e5745aa6240660945c87acdec33f9c5808879",
+      "recipe": "canonical",
+      "seed": 23081002,
+      "sensor_seed": 3957415124,
+      "world_block": "23081002",
+      "base_case_id": "e12d03f756785445",
+      "repeat": 0,
+      "cohort": "unseen"
+    },
+    {
+      "entry": {
+        "appearance": "visible",
+        "id": "fc73519a6a230b59",
+        "layout": {
+          "base_kind": "feshfesh",
+          "seed": 23081002,
+          "variant": "short_strip"
+        },
+        "layout_id": "52a567ffe87f",
+        "noise_repeat": 0,
+        "nominal": false,
+        "sensor_seed": 3957415124,
+        "world_block": "23081002"
+      },
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "id": "fc73519a6a230b59",
+      "label": "short_strip:visible",
+      "physical_sha256": "c0d6ffe595a60b31610c5e8ca30e5745aa6240660945c87acdec33f9c5808879",
+      "recipe": "canonical",
+      "seed": 23081002,
+      "sensor_seed": 3957415124,
+      "world_block": "23081002",
+      "base_case_id": "4cb51968d7bcac2a",
+      "repeat": 0,
+      "cohort": "unseen"
+    },
+    {
+      "entry": {
+        "appearance": "hidden",
+        "id": "c7a08f3021d405b2",
+        "layout": {
+          "base_kind": "feshfesh",
+          "seed": 23081002,
+          "variant": "large_patch"
+        },
+        "layout_id": "89659d0c7c42",
+        "noise_repeat": 0,
+        "nominal": false,
+        "sensor_seed": 2223668180,
+        "world_block": "23081002"
+      },
+      "hidden_sha256": "9039872ac85db0b75fdb057bf3d5cb49de4ed3e42a6b2068009f39d1fa64a207",
+      "id": "c7a08f3021d405b2",
+      "label": "large_patch:hidden",
+      "physical_sha256": "bba1d18d6bf9969b7b1e2a2bd4e27149de5548255293098b9ed51af2173ff3d0",
+      "recipe": "canonical",
+      "seed": 23081002,
+      "sensor_seed": 2223668180,
+      "world_block": "23081002",
+      "base_case_id": "773247caddc414a4",
+      "repeat": 0,
+      "cohort": "unseen"
+    },
+    {
+      "entry": {
+        "appearance": "visible",
+        "id": "721275401188c7c5",
+        "layout": {
+          "base_kind": "feshfesh",
+          "seed": 23081002,
+          "variant": "large_patch"
+        },
+        "layout_id": "89659d0c7c42",
+        "noise_repeat": 0,
+        "nominal": false,
+        "sensor_seed": 2223668180,
+        "world_block": "23081002"
+      },
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "id": "721275401188c7c5",
+      "label": "large_patch:visible",
+      "physical_sha256": "bba1d18d6bf9969b7b1e2a2bd4e27149de5548255293098b9ed51af2173ff3d0",
+      "recipe": "canonical",
+      "seed": 23081002,
+      "sensor_seed": 2223668180,
+      "world_block": "23081002",
+      "base_case_id": "20a366ad596bc1fd",
+      "repeat": 0,
+      "cohort": "unseen"
+    },
+    {
+      "family": "firm_crest",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "id": "77501e612d0ce888",
+      "label": "stress:firm_crest",
+      "physical_sha256": "fdc89fbbb4ef9f910512de69a46f02288304c0a2fce41478c731a261f0ff89a7",
+      "recipe": "stress",
+      "seed": 23081000,
+      "sensor_seed": 1179646171,
+      "world_block": "23081000",
+      "base_case_id": "40edaa5cc2da6a39",
+      "repeat": 0,
+      "cohort": "unseen"
+    },
+    {
+      "family": "mild_shortcut",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "id": "ea3a5523251ae69c",
+      "label": "stress:mild_shortcut",
+      "physical_sha256": "e665422c264ff22329ae5ce39ec03de184f1214b1f58b4ff2c0078bea5ecf703",
+      "recipe": "stress",
+      "seed": 23081000,
+      "sensor_seed": 3530280330,
+      "world_block": "23081000",
+      "base_case_id": "aa341361e2e80edb",
+      "repeat": 0,
+      "cohort": "unseen"
+    },
+    {
+      "family": "severe_hidden",
+      "hidden_sha256": "24128a146897c7e63d379d94d44a9a86d5397fbe1cde0c2df077d77c86b95304",
+      "id": "491a7832f6eba9e0",
+      "label": "stress:severe_hidden",
+      "physical_sha256": "ac4b032086d2f2000e7541de8a3eabbc66bf3b8299ff1c0a6dd368816619683e",
+      "recipe": "stress",
+      "seed": 23081000,
+      "sensor_seed": 1813753004,
+      "world_block": "23081000",
+      "base_case_id": "d6ed34961c263aa4",
+      "repeat": 0,
+      "cohort": "unseen"
+    },
+    {
+      "family": "heterogeneous",
+      "hidden_sha256": "2d0af9e8c366ef24a3403e8e81a9ab5f5040a5bbaaa308c769df49296b8b054f",
+      "id": "863d7e0e33377bdc",
+      "label": "stress:heterogeneous",
+      "physical_sha256": "b3ff1308fe57719923da80cfb3ae306d64e1225d1c356a82032a066de2ed0a1a",
+      "recipe": "stress",
+      "seed": 23081000,
+      "sensor_seed": 1605352279,
+      "world_block": "23081000",
+      "base_case_id": "592355797ca8b967",
+      "repeat": 0,
+      "cohort": "unseen"
+    },
+    {
+      "family": "offset_core",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "id": "a570af047f5f9b17",
+      "label": "stress:offset_core",
+      "physical_sha256": "20adb0a42e986a4606829fa050a6e321405a8d689a31d265a0c3e59267b8aac8",
+      "recipe": "stress",
+      "seed": 23081000,
+      "sensor_seed": 1191789418,
+      "world_block": "23081000",
+      "base_case_id": "93733b66adfa9ebd",
+      "repeat": 0,
+      "cohort": "unseen"
+    },
+    {
+      "family": "u_turn",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "id": "e66f8be52f2f3188",
+      "label": "stress:u_turn",
+      "physical_sha256": "212991e9c31cf97869ac5ad473a7a3860f600dd3f977300c84f9520ffc39f70f",
+      "recipe": "stress",
+      "seed": 23081000,
+      "sensor_seed": 4049859300,
+      "world_block": "23081000",
+      "base_case_id": "0dd5e89eb06882b8",
+      "repeat": 0,
+      "cohort": "unseen"
+    },
+    {
+      "family": "firm_crest",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "id": "0b07d31c7c0cd91b",
+      "label": "stress:firm_crest",
+      "physical_sha256": "0c7d3d648c15c4ae85afe1e2adfbb52689a08d4999e4ca2ee103e26acfb48995",
+      "recipe": "stress",
+      "seed": 23081001,
+      "sensor_seed": 2679434393,
+      "world_block": "23081001",
+      "base_case_id": "90a131ea608fd12c",
+      "repeat": 0,
+      "cohort": "unseen"
+    },
+    {
+      "family": "mild_shortcut",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "id": "473b7681f7061af4",
+      "label": "stress:mild_shortcut",
+      "physical_sha256": "868d20bde01ff60a4b96ba1a0b246eddb8add776e5f24dfd0874b87b63830ff0",
+      "recipe": "stress",
+      "seed": 23081001,
+      "sensor_seed": 743909900,
+      "world_block": "23081001",
+      "base_case_id": "f1583719cfd255a6",
+      "repeat": 0,
+      "cohort": "unseen"
+    },
+    {
+      "family": "severe_hidden",
+      "hidden_sha256": "70913aa70238b8827d57cdf433446415f04159ca31ee18fb0324ad9e63a0b4cb",
+      "id": "2825f27f4502c10e",
+      "label": "stress:severe_hidden",
+      "physical_sha256": "70f7eead1cbc427b96459d3c5338497a1fea573e95858af3fa7213335d15e9cf",
+      "recipe": "stress",
+      "seed": 23081001,
+      "sensor_seed": 2472660214,
+      "world_block": "23081001",
+      "base_case_id": "ac56ab03ebbbc7ab",
+      "repeat": 0,
+      "cohort": "unseen"
+    },
+    {
+      "family": "heterogeneous",
+      "hidden_sha256": "2d0af9e8c366ef24a3403e8e81a9ab5f5040a5bbaaa308c769df49296b8b054f",
+      "id": "e9d49cf10a84cd30",
+      "label": "stress:heterogeneous",
+      "physical_sha256": "de92f8b13537b631a1067edbd896bef71d0c19fd3925061da86b6999eef61b90",
+      "recipe": "stress",
+      "seed": 23081001,
+      "sensor_seed": 1367865687,
+      "world_block": "23081001",
+      "base_case_id": "3466190320220165",
+      "repeat": 0,
+      "cohort": "unseen"
+    },
+    {
+      "family": "offset_core",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "id": "04162179d6138f6b",
+      "label": "stress:offset_core",
+      "physical_sha256": "b4eea2a01f7a99ea4dc866c877cddd1ce652aa9da2c10d7e7e3992e50b915514",
+      "recipe": "stress",
+      "seed": 23081001,
+      "sensor_seed": 989447737,
+      "world_block": "23081001",
+      "base_case_id": "7e928256853408e1",
+      "repeat": 0,
+      "cohort": "unseen"
+    },
+    {
+      "family": "u_turn",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "id": "7baf22d3b9bcbc0b",
+      "label": "stress:u_turn",
+      "physical_sha256": "785704db98a47f3a082c13101ccfb58efba4a0f04ceb941070e117ff5ac524e4",
+      "recipe": "stress",
+      "seed": 23081001,
+      "sensor_seed": 3253849714,
+      "world_block": "23081001",
+      "base_case_id": "138da1e16ef82698",
+      "repeat": 0,
+      "cohort": "unseen"
+    },
+    {
+      "family": "firm_crest",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "id": "aaa520fc3e3dc7ba",
+      "label": "stress:firm_crest",
+      "physical_sha256": "3d4c0f1bcd349898db80d85a566e367c5dd4baf736343fa43daa406c9b73f1c0",
+      "recipe": "stress",
+      "seed": 23081002,
+      "sensor_seed": 2839649536,
+      "world_block": "23081002",
+      "base_case_id": "f89e56c005e8b38d",
+      "repeat": 0,
+      "cohort": "unseen"
+    },
+    {
+      "family": "mild_shortcut",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "id": "faa96e0fce0f302c",
+      "label": "stress:mild_shortcut",
+      "physical_sha256": "be410c6636e016fd6c0f2914d0247b4219a20ea2a75d6846a943c0cda58d0b49",
+      "recipe": "stress",
+      "seed": 23081002,
+      "sensor_seed": 1677375865,
+      "world_block": "23081002",
+      "base_case_id": "af859900cfd617f0",
+      "repeat": 0,
+      "cohort": "unseen"
+    },
+    {
+      "family": "severe_hidden",
+      "hidden_sha256": "9039872ac85db0b75fdb057bf3d5cb49de4ed3e42a6b2068009f39d1fa64a207",
+      "id": "26b20da16191f450",
+      "label": "stress:severe_hidden",
+      "physical_sha256": "bba1d18d6bf9969b7b1e2a2bd4e27149de5548255293098b9ed51af2173ff3d0",
+      "recipe": "stress",
+      "seed": 23081002,
+      "sensor_seed": 2223668180,
+      "world_block": "23081002",
+      "base_case_id": "62560cc7cdfb84e2",
+      "repeat": 0,
+      "cohort": "unseen"
+    },
+    {
+      "family": "heterogeneous",
+      "hidden_sha256": "2d0af9e8c366ef24a3403e8e81a9ab5f5040a5bbaaa308c769df49296b8b054f",
+      "id": "021cdd90eec56546",
+      "label": "stress:heterogeneous",
+      "physical_sha256": "7a88a7961fa2459a9b9b4ea720d2b6097741e64815c872f634d4a4819d59c896",
+      "recipe": "stress",
+      "seed": 23081002,
+      "sensor_seed": 2701376149,
+      "world_block": "23081002",
+      "base_case_id": "740e1092b79cee3e",
+      "repeat": 0,
+      "cohort": "unseen"
+    },
+    {
+      "family": "offset_core",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "id": "ceba6fa623daabdc",
+      "label": "stress:offset_core",
+      "physical_sha256": "fcd83c09b526e8db8166bf9e14fc64e5c8e829138ad3ee39b6f606d5a717b19b",
+      "recipe": "stress",
+      "seed": 23081002,
+      "sensor_seed": 106703367,
+      "world_block": "23081002",
+      "base_case_id": "4e228072ff1cc2f9",
+      "repeat": 0,
+      "cohort": "unseen"
+    },
+    {
+      "family": "u_turn",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "id": "ad89aa56ccfae4c8",
+      "label": "stress:u_turn",
+      "physical_sha256": "f327e710c89595c7f1a763b04beafc1dab298b6a767b946396a1a6314b6edafe",
+      "recipe": "stress",
+      "seed": 23081002,
+      "sensor_seed": 1225696184,
+      "world_block": "23081002",
+      "base_case_id": "56a0c7b8edf08e77",
+      "repeat": 0,
+      "cohort": "unseen"
+    },
+    {
+      "recipe": "selective_ladder",
+      "family": "mild_narrow",
+      "label": "ladder:mild_narrow",
+      "seed": 23081000,
+      "world_block": "23081000",
+      "id": "79cec410ce763dc5",
+      "sensor_seed": 1737447079,
+      "physical_sha256": "5684ef40a31e82c7084f25bc2f7668d81756fa4d49c1f7dbf856e8c2c14a2adc",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "base_case_id": "3369c0d50b29b109",
+      "repeat": 0,
+      "cohort": "unseen"
+    },
+    {
+      "recipe": "selective_ladder",
+      "family": "mild_wide",
+      "label": "ladder:mild_wide",
+      "seed": 23081000,
+      "world_block": "23081000",
+      "id": "9e65112dd716c874",
+      "sensor_seed": 1538290017,
+      "physical_sha256": "ac849327c06e9b0a694033c7f6fab91f90c324c92feb4d8ebb508363a76a6134",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "base_case_id": "5ebe5933097d2e61",
+      "repeat": 0,
+      "cohort": "unseen"
+    },
+    {
+      "recipe": "selective_ladder",
+      "family": "mild_hidden",
+      "label": "ladder:mild_hidden",
+      "seed": 23081000,
+      "world_block": "23081000",
+      "id": "e6bb00e0573b0fe0",
+      "sensor_seed": 911136385,
+      "physical_sha256": "68b17b36542ef45cf020edebd23be68b0d4e9193c272654b9e936cb29603a60a",
+      "hidden_sha256": "7052e68b8590a2673906dc2da981a747bf655b06925de2a42861c42092e81ed9",
+      "base_case_id": "d30b44c1e1cde106",
+      "repeat": 0,
+      "cohort": "unseen"
+    },
+    {
+      "recipe": "selective_ladder",
+      "family": "moderate_narrow",
+      "label": "ladder:moderate_narrow",
+      "seed": 23081000,
+      "world_block": "23081000",
+      "id": "b1e5481f12a5d976",
+      "sensor_seed": 946851526,
+      "physical_sha256": "e5036df71b2466b62431d3686a483e3d4858a568eaf4bfea2f682b5e47c8357a",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "base_case_id": "31f6e3fb105c1751",
+      "repeat": 0,
+      "cohort": "unseen"
+    },
+    {
+      "recipe": "selective_ladder",
+      "family": "severe_visible",
+      "label": "ladder:severe_visible",
+      "seed": 23081000,
+      "world_block": "23081000",
+      "id": "5a477c42d6c5afdc",
+      "sensor_seed": 2144495431,
+      "physical_sha256": "8748c198edd0d2fdd8065ed0258550d1d24b9ca9a919b521f51c2266b80d3157",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "base_case_id": "c134669c80255b98",
+      "repeat": 0,
+      "cohort": "unseen"
+    },
+    {
+      "recipe": "selective_ladder",
+      "family": "severe_hidden",
+      "label": "ladder:severe_hidden",
+      "seed": 23081000,
+      "world_block": "23081000",
+      "id": "7e58252f708cf427",
+      "sensor_seed": 2144495431,
+      "physical_sha256": "8748c198edd0d2fdd8065ed0258550d1d24b9ca9a919b521f51c2266b80d3157",
+      "hidden_sha256": "0e0f31490f2d63b889d1524a9cb846203e6e3abdd90697e231181780ece0edb5",
+      "base_case_id": "dfb7e145969880f5",
+      "repeat": 0,
+      "cohort": "unseen"
+    },
+    {
+      "recipe": "selective_ladder",
+      "family": "mild_narrow",
+      "label": "ladder:mild_narrow",
+      "seed": 23081001,
+      "world_block": "23081001",
+      "id": "bc020896620b0c2d",
+      "sensor_seed": 739389223,
+      "physical_sha256": "181d9d0548f2e769144597bb687db836853b083167119c5193423e6f94147804",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "base_case_id": "0d456916836d7b20",
+      "repeat": 0,
+      "cohort": "unseen"
+    },
+    {
+      "recipe": "selective_ladder",
+      "family": "mild_wide",
+      "label": "ladder:mild_wide",
+      "seed": 23081001,
+      "world_block": "23081001",
+      "id": "3896097a180c68eb",
+      "sensor_seed": 1173099380,
+      "physical_sha256": "5749791de9343ee572872b0986dc0f171a1377266256494b97acf14c01f2b642",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "base_case_id": "853e5dfd1f3e8d57",
+      "repeat": 0,
+      "cohort": "unseen"
+    },
+    {
+      "recipe": "selective_ladder",
+      "family": "mild_hidden",
+      "label": "ladder:mild_hidden",
+      "seed": 23081001,
+      "world_block": "23081001",
+      "id": "c46c1ade9d54d7b9",
+      "sensor_seed": 3530452874,
+      "physical_sha256": "718b33dca6afff2cf21952f7a1c7e0e264f24c7afea8df410c0bdf7a3b40e396",
+      "hidden_sha256": "0e6297da8a8fbb7eb2d1adc2c63ea4003b49fcd2baf34ad1895520ce167f750c",
+      "base_case_id": "7e527e2df9fb5a4b",
+      "repeat": 0,
+      "cohort": "unseen"
+    },
+    {
+      "recipe": "selective_ladder",
+      "family": "moderate_narrow",
+      "label": "ladder:moderate_narrow",
+      "seed": 23081001,
+      "world_block": "23081001",
+      "id": "147460cea173d971",
+      "sensor_seed": 184779698,
+      "physical_sha256": "61acb2c549acb00b830c6faeb8ce271c1818a31b35648b6c6ada2a8648643b68",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "base_case_id": "d51798b5b37b0455",
+      "repeat": 0,
+      "cohort": "unseen"
+    },
+    {
+      "recipe": "selective_ladder",
+      "family": "severe_visible",
+      "label": "ladder:severe_visible",
+      "seed": 23081001,
+      "world_block": "23081001",
+      "id": "826f312b6e0096a6",
+      "sensor_seed": 4133376620,
+      "physical_sha256": "260a1bcdd8979d055262e20c33a97f59435be645fc0e02c5205d4bd5275575b5",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "base_case_id": "7c95c5ad50b80a29",
+      "repeat": 0,
+      "cohort": "unseen"
+    },
+    {
+      "recipe": "selective_ladder",
+      "family": "severe_hidden",
+      "label": "ladder:severe_hidden",
+      "seed": 23081001,
+      "world_block": "23081001",
+      "id": "fa415684d116fcc3",
+      "sensor_seed": 4133376620,
+      "physical_sha256": "260a1bcdd8979d055262e20c33a97f59435be645fc0e02c5205d4bd5275575b5",
+      "hidden_sha256": "f5bde1f1c8475edccc5b53b654e6a4c62d48bd16db38d6d703b374e1ccc26f7f",
+      "base_case_id": "1c9e986ac4a7aeea",
+      "repeat": 0,
+      "cohort": "unseen"
+    },
+    {
+      "recipe": "selective_ladder",
+      "family": "mild_narrow",
+      "label": "ladder:mild_narrow",
+      "seed": 23081002,
+      "world_block": "23081002",
+      "id": "31566627aa77395f",
+      "sensor_seed": 2545197369,
+      "physical_sha256": "c12b6ec7469389f7775ad9096e5300c6ad7b154802e485ecc7f0923f752b7a1a",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "base_case_id": "ed186c80a4ca0094",
+      "repeat": 0,
+      "cohort": "unseen"
+    },
+    {
+      "recipe": "selective_ladder",
+      "family": "mild_wide",
+      "label": "ladder:mild_wide",
+      "seed": 23081002,
+      "world_block": "23081002",
+      "id": "fe2a477a348aa50b",
+      "sensor_seed": 2032987666,
+      "physical_sha256": "2c1a977a71af4e0670ede77d1a1113cce215bab31d9898cab9a49e8bdcc3dce5",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "base_case_id": "699115cb5a0f7e2b",
+      "repeat": 0,
+      "cohort": "unseen"
+    },
+    {
+      "recipe": "selective_ladder",
+      "family": "mild_hidden",
+      "label": "ladder:mild_hidden",
+      "seed": 23081002,
+      "world_block": "23081002",
+      "id": "82553f96e87d1e8e",
+      "sensor_seed": 136592754,
+      "physical_sha256": "c4ef5a1081b1e00ab4a466c8a401cbd42fbd49b2b58b2dcb73df3d43adeeb3ed",
+      "hidden_sha256": "2c62c413303bc805e31fb5361f90db36ba81a4f41e8a86924569a94f8c93a31c",
+      "base_case_id": "4f3f152d8ea38a9e",
+      "repeat": 0,
+      "cohort": "unseen"
+    },
+    {
+      "recipe": "selective_ladder",
+      "family": "moderate_narrow",
+      "label": "ladder:moderate_narrow",
+      "seed": 23081002,
+      "world_block": "23081002",
+      "id": "a66f73fb18155873",
+      "sensor_seed": 2913506523,
+      "physical_sha256": "9dfa609dd2338e09772fa42737368b7448b5eceb3ead7af82c6943c728d8acef",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "base_case_id": "e7cefe1d94e889d9",
+      "repeat": 0,
+      "cohort": "unseen"
+    },
+    {
+      "recipe": "selective_ladder",
+      "family": "severe_visible",
+      "label": "ladder:severe_visible",
+      "seed": 23081002,
+      "world_block": "23081002",
+      "id": "43ccfd46ac07129b",
+      "sensor_seed": 2247368997,
+      "physical_sha256": "9735b8e69be0f6009082c846383a966ba8dac19f71da8fa680b93e990293a3fd",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "base_case_id": "8867fb1dc306e480",
+      "repeat": 0,
+      "cohort": "unseen"
+    },
+    {
+      "recipe": "selective_ladder",
+      "family": "severe_hidden",
+      "label": "ladder:severe_hidden",
+      "seed": 23081002,
+      "world_block": "23081002",
+      "id": "c70691dd24778a8c",
+      "sensor_seed": 2247368997,
+      "physical_sha256": "9735b8e69be0f6009082c846383a966ba8dac19f71da8fa680b93e990293a3fd",
+      "hidden_sha256": "1cc6dfd6d168dcc7883c2acc2ad4e4250c30bb813533c49e3a7b5995298500f5",
+      "base_case_id": "3ba54b9158bf8cea",
+      "repeat": 0,
+      "cohort": "unseen"
+    }
+  ],
+  "arms": [
+    "hybrid_pp",
+    "original_pp"
+  ],
+  "jobs": [
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "entry": {
+          "appearance": "visible",
+          "id": "d0334b1c77855b7f",
+          "layout": {
+            "base_kind": "feshfesh",
+            "seed": 23081000,
+            "variant": "nominal"
+          },
+          "layout_id": "d10ebcf01fc7",
+          "noise_repeat": 0,
+          "nominal": true,
+          "sensor_seed": 3074562874,
+          "world_block": "23081000"
+        },
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "id": "d0334b1c77855b7f",
+        "label": "nominal:visible",
+        "physical_sha256": "a19e39597884112041458d9220b8e8db6843a126ce131104481d56832e50dd45",
+        "recipe": "canonical",
+        "seed": 23081000,
+        "sensor_seed": 3074562874,
+        "world_block": "23081000",
+        "base_case_id": "f2b93fd908fabaaf",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "original_pp",
+      "case": {
+        "entry": {
+          "appearance": "visible",
+          "id": "d0334b1c77855b7f",
+          "layout": {
+            "base_kind": "feshfesh",
+            "seed": 23081000,
+            "variant": "nominal"
+          },
+          "layout_id": "d10ebcf01fc7",
+          "noise_repeat": 0,
+          "nominal": true,
+          "sensor_seed": 3074562874,
+          "world_block": "23081000"
+        },
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "id": "d0334b1c77855b7f",
+        "label": "nominal:visible",
+        "physical_sha256": "a19e39597884112041458d9220b8e8db6843a126ce131104481d56832e50dd45",
+        "recipe": "canonical",
+        "seed": 23081000,
+        "sensor_seed": 3074562874,
+        "world_block": "23081000",
+        "base_case_id": "f2b93fd908fabaaf",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "entry": {
+          "appearance": "hidden",
+          "id": "dd3bc7477e4a453c",
+          "layout": {
+            "base_kind": "feshfesh",
+            "seed": 23081000,
+            "variant": "short_strip"
+          },
+          "layout_id": "b8d779febe0b",
+          "noise_repeat": 0,
+          "nominal": false,
+          "sensor_seed": 4226986750,
+          "world_block": "23081000"
+        },
+        "hidden_sha256": "01ab329c4d3266a59330b9fb73b00af744308a5332f7c9bc47ea45eaafd4c9a1",
+        "id": "dd3bc7477e4a453c",
+        "label": "short_strip:hidden",
+        "physical_sha256": "33c0150568186e056503fee1bed8c1d702fc4f8827298e0286971f55d13a4ea8",
+        "recipe": "canonical",
+        "seed": 23081000,
+        "sensor_seed": 4226986750,
+        "world_block": "23081000",
+        "base_case_id": "54750e256f80f2f3",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "original_pp",
+      "case": {
+        "entry": {
+          "appearance": "hidden",
+          "id": "dd3bc7477e4a453c",
+          "layout": {
+            "base_kind": "feshfesh",
+            "seed": 23081000,
+            "variant": "short_strip"
+          },
+          "layout_id": "b8d779febe0b",
+          "noise_repeat": 0,
+          "nominal": false,
+          "sensor_seed": 4226986750,
+          "world_block": "23081000"
+        },
+        "hidden_sha256": "01ab329c4d3266a59330b9fb73b00af744308a5332f7c9bc47ea45eaafd4c9a1",
+        "id": "dd3bc7477e4a453c",
+        "label": "short_strip:hidden",
+        "physical_sha256": "33c0150568186e056503fee1bed8c1d702fc4f8827298e0286971f55d13a4ea8",
+        "recipe": "canonical",
+        "seed": 23081000,
+        "sensor_seed": 4226986750,
+        "world_block": "23081000",
+        "base_case_id": "54750e256f80f2f3",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "entry": {
+          "appearance": "visible",
+          "id": "908c012f1a7afbcc",
+          "layout": {
+            "base_kind": "feshfesh",
+            "seed": 23081000,
+            "variant": "short_strip"
+          },
+          "layout_id": "b8d779febe0b",
+          "noise_repeat": 0,
+          "nominal": false,
+          "sensor_seed": 4226986750,
+          "world_block": "23081000"
+        },
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "id": "908c012f1a7afbcc",
+        "label": "short_strip:visible",
+        "physical_sha256": "33c0150568186e056503fee1bed8c1d702fc4f8827298e0286971f55d13a4ea8",
+        "recipe": "canonical",
+        "seed": 23081000,
+        "sensor_seed": 4226986750,
+        "world_block": "23081000",
+        "base_case_id": "76b61d0261a4750d",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "original_pp",
+      "case": {
+        "entry": {
+          "appearance": "visible",
+          "id": "908c012f1a7afbcc",
+          "layout": {
+            "base_kind": "feshfesh",
+            "seed": 23081000,
+            "variant": "short_strip"
+          },
+          "layout_id": "b8d779febe0b",
+          "noise_repeat": 0,
+          "nominal": false,
+          "sensor_seed": 4226986750,
+          "world_block": "23081000"
+        },
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "id": "908c012f1a7afbcc",
+        "label": "short_strip:visible",
+        "physical_sha256": "33c0150568186e056503fee1bed8c1d702fc4f8827298e0286971f55d13a4ea8",
+        "recipe": "canonical",
+        "seed": 23081000,
+        "sensor_seed": 4226986750,
+        "world_block": "23081000",
+        "base_case_id": "76b61d0261a4750d",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "entry": {
+          "appearance": "hidden",
+          "id": "a853473ed66bd381",
+          "layout": {
+            "base_kind": "feshfesh",
+            "seed": 23081000,
+            "variant": "large_patch"
+          },
+          "layout_id": "27c4d9ea802d",
+          "noise_repeat": 0,
+          "nominal": false,
+          "sensor_seed": 1813753004,
+          "world_block": "23081000"
+        },
+        "hidden_sha256": "24128a146897c7e63d379d94d44a9a86d5397fbe1cde0c2df077d77c86b95304",
+        "id": "a853473ed66bd381",
+        "label": "large_patch:hidden",
+        "physical_sha256": "ac4b032086d2f2000e7541de8a3eabbc66bf3b8299ff1c0a6dd368816619683e",
+        "recipe": "canonical",
+        "seed": 23081000,
+        "sensor_seed": 1813753004,
+        "world_block": "23081000",
+        "base_case_id": "d432b2cb2fb1de63",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "original_pp",
+      "case": {
+        "entry": {
+          "appearance": "hidden",
+          "id": "a853473ed66bd381",
+          "layout": {
+            "base_kind": "feshfesh",
+            "seed": 23081000,
+            "variant": "large_patch"
+          },
+          "layout_id": "27c4d9ea802d",
+          "noise_repeat": 0,
+          "nominal": false,
+          "sensor_seed": 1813753004,
+          "world_block": "23081000"
+        },
+        "hidden_sha256": "24128a146897c7e63d379d94d44a9a86d5397fbe1cde0c2df077d77c86b95304",
+        "id": "a853473ed66bd381",
+        "label": "large_patch:hidden",
+        "physical_sha256": "ac4b032086d2f2000e7541de8a3eabbc66bf3b8299ff1c0a6dd368816619683e",
+        "recipe": "canonical",
+        "seed": 23081000,
+        "sensor_seed": 1813753004,
+        "world_block": "23081000",
+        "base_case_id": "d432b2cb2fb1de63",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "entry": {
+          "appearance": "visible",
+          "id": "41bc378ceb0cc2ab",
+          "layout": {
+            "base_kind": "feshfesh",
+            "seed": 23081000,
+            "variant": "large_patch"
+          },
+          "layout_id": "27c4d9ea802d",
+          "noise_repeat": 0,
+          "nominal": false,
+          "sensor_seed": 1813753004,
+          "world_block": "23081000"
+        },
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "id": "41bc378ceb0cc2ab",
+        "label": "large_patch:visible",
+        "physical_sha256": "ac4b032086d2f2000e7541de8a3eabbc66bf3b8299ff1c0a6dd368816619683e",
+        "recipe": "canonical",
+        "seed": 23081000,
+        "sensor_seed": 1813753004,
+        "world_block": "23081000",
+        "base_case_id": "fa134982b71a76ef",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "original_pp",
+      "case": {
+        "entry": {
+          "appearance": "visible",
+          "id": "41bc378ceb0cc2ab",
+          "layout": {
+            "base_kind": "feshfesh",
+            "seed": 23081000,
+            "variant": "large_patch"
+          },
+          "layout_id": "27c4d9ea802d",
+          "noise_repeat": 0,
+          "nominal": false,
+          "sensor_seed": 1813753004,
+          "world_block": "23081000"
+        },
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "id": "41bc378ceb0cc2ab",
+        "label": "large_patch:visible",
+        "physical_sha256": "ac4b032086d2f2000e7541de8a3eabbc66bf3b8299ff1c0a6dd368816619683e",
+        "recipe": "canonical",
+        "seed": 23081000,
+        "sensor_seed": 1813753004,
+        "world_block": "23081000",
+        "base_case_id": "fa134982b71a76ef",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "entry": {
+          "appearance": "visible",
+          "id": "381b356a6c2e1915",
+          "layout": {
+            "base_kind": "feshfesh",
+            "seed": 23081001,
+            "variant": "nominal"
+          },
+          "layout_id": "f9552a7528dc",
+          "noise_repeat": 0,
+          "nominal": true,
+          "sensor_seed": 4091664085,
+          "world_block": "23081001"
+        },
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "id": "381b356a6c2e1915",
+        "label": "nominal:visible",
+        "physical_sha256": "774dfbcb3d55bd3e1843639d41d78944faf93bea8e98bd3412543b30927e8faa",
+        "recipe": "canonical",
+        "seed": 23081001,
+        "sensor_seed": 4091664085,
+        "world_block": "23081001",
+        "base_case_id": "12e3ab706414a2c9",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "original_pp",
+      "case": {
+        "entry": {
+          "appearance": "visible",
+          "id": "381b356a6c2e1915",
+          "layout": {
+            "base_kind": "feshfesh",
+            "seed": 23081001,
+            "variant": "nominal"
+          },
+          "layout_id": "f9552a7528dc",
+          "noise_repeat": 0,
+          "nominal": true,
+          "sensor_seed": 4091664085,
+          "world_block": "23081001"
+        },
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "id": "381b356a6c2e1915",
+        "label": "nominal:visible",
+        "physical_sha256": "774dfbcb3d55bd3e1843639d41d78944faf93bea8e98bd3412543b30927e8faa",
+        "recipe": "canonical",
+        "seed": 23081001,
+        "sensor_seed": 4091664085,
+        "world_block": "23081001",
+        "base_case_id": "12e3ab706414a2c9",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "entry": {
+          "appearance": "hidden",
+          "id": "0ffd8435a435d497",
+          "layout": {
+            "base_kind": "feshfesh",
+            "seed": 23081001,
+            "variant": "short_strip"
+          },
+          "layout_id": "11bd68ff9cfe",
+          "noise_repeat": 0,
+          "nominal": false,
+          "sensor_seed": 1260635615,
+          "world_block": "23081001"
+        },
+        "hidden_sha256": "01ab329c4d3266a59330b9fb73b00af744308a5332f7c9bc47ea45eaafd4c9a1",
+        "id": "0ffd8435a435d497",
+        "label": "short_strip:hidden",
+        "physical_sha256": "87f465ab49008f32e5e2770237095ac972a63c48f7fa759cabf7a214aed0d51a",
+        "recipe": "canonical",
+        "seed": 23081001,
+        "sensor_seed": 1260635615,
+        "world_block": "23081001",
+        "base_case_id": "0ede6982fad08bae",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "original_pp",
+      "case": {
+        "entry": {
+          "appearance": "hidden",
+          "id": "0ffd8435a435d497",
+          "layout": {
+            "base_kind": "feshfesh",
+            "seed": 23081001,
+            "variant": "short_strip"
+          },
+          "layout_id": "11bd68ff9cfe",
+          "noise_repeat": 0,
+          "nominal": false,
+          "sensor_seed": 1260635615,
+          "world_block": "23081001"
+        },
+        "hidden_sha256": "01ab329c4d3266a59330b9fb73b00af744308a5332f7c9bc47ea45eaafd4c9a1",
+        "id": "0ffd8435a435d497",
+        "label": "short_strip:hidden",
+        "physical_sha256": "87f465ab49008f32e5e2770237095ac972a63c48f7fa759cabf7a214aed0d51a",
+        "recipe": "canonical",
+        "seed": 23081001,
+        "sensor_seed": 1260635615,
+        "world_block": "23081001",
+        "base_case_id": "0ede6982fad08bae",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "entry": {
+          "appearance": "visible",
+          "id": "6c867aa51295904f",
+          "layout": {
+            "base_kind": "feshfesh",
+            "seed": 23081001,
+            "variant": "short_strip"
+          },
+          "layout_id": "11bd68ff9cfe",
+          "noise_repeat": 0,
+          "nominal": false,
+          "sensor_seed": 1260635615,
+          "world_block": "23081001"
+        },
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "id": "6c867aa51295904f",
+        "label": "short_strip:visible",
+        "physical_sha256": "87f465ab49008f32e5e2770237095ac972a63c48f7fa759cabf7a214aed0d51a",
+        "recipe": "canonical",
+        "seed": 23081001,
+        "sensor_seed": 1260635615,
+        "world_block": "23081001",
+        "base_case_id": "e9a31b01f151a2aa",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "original_pp",
+      "case": {
+        "entry": {
+          "appearance": "visible",
+          "id": "6c867aa51295904f",
+          "layout": {
+            "base_kind": "feshfesh",
+            "seed": 23081001,
+            "variant": "short_strip"
+          },
+          "layout_id": "11bd68ff9cfe",
+          "noise_repeat": 0,
+          "nominal": false,
+          "sensor_seed": 1260635615,
+          "world_block": "23081001"
+        },
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "id": "6c867aa51295904f",
+        "label": "short_strip:visible",
+        "physical_sha256": "87f465ab49008f32e5e2770237095ac972a63c48f7fa759cabf7a214aed0d51a",
+        "recipe": "canonical",
+        "seed": 23081001,
+        "sensor_seed": 1260635615,
+        "world_block": "23081001",
+        "base_case_id": "e9a31b01f151a2aa",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "entry": {
+          "appearance": "hidden",
+          "id": "d1114789a865747d",
+          "layout": {
+            "base_kind": "feshfesh",
+            "seed": 23081001,
+            "variant": "large_patch"
+          },
+          "layout_id": "d517a3f8edba",
+          "noise_repeat": 0,
+          "nominal": false,
+          "sensor_seed": 2472660214,
+          "world_block": "23081001"
+        },
+        "hidden_sha256": "70913aa70238b8827d57cdf433446415f04159ca31ee18fb0324ad9e63a0b4cb",
+        "id": "d1114789a865747d",
+        "label": "large_patch:hidden",
+        "physical_sha256": "70f7eead1cbc427b96459d3c5338497a1fea573e95858af3fa7213335d15e9cf",
+        "recipe": "canonical",
+        "seed": 23081001,
+        "sensor_seed": 2472660214,
+        "world_block": "23081001",
+        "base_case_id": "10574a1c65f5aae1",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "original_pp",
+      "case": {
+        "entry": {
+          "appearance": "hidden",
+          "id": "d1114789a865747d",
+          "layout": {
+            "base_kind": "feshfesh",
+            "seed": 23081001,
+            "variant": "large_patch"
+          },
+          "layout_id": "d517a3f8edba",
+          "noise_repeat": 0,
+          "nominal": false,
+          "sensor_seed": 2472660214,
+          "world_block": "23081001"
+        },
+        "hidden_sha256": "70913aa70238b8827d57cdf433446415f04159ca31ee18fb0324ad9e63a0b4cb",
+        "id": "d1114789a865747d",
+        "label": "large_patch:hidden",
+        "physical_sha256": "70f7eead1cbc427b96459d3c5338497a1fea573e95858af3fa7213335d15e9cf",
+        "recipe": "canonical",
+        "seed": 23081001,
+        "sensor_seed": 2472660214,
+        "world_block": "23081001",
+        "base_case_id": "10574a1c65f5aae1",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "entry": {
+          "appearance": "visible",
+          "id": "a80e024fc44ff310",
+          "layout": {
+            "base_kind": "feshfesh",
+            "seed": 23081001,
+            "variant": "large_patch"
+          },
+          "layout_id": "d517a3f8edba",
+          "noise_repeat": 0,
+          "nominal": false,
+          "sensor_seed": 2472660214,
+          "world_block": "23081001"
+        },
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "id": "a80e024fc44ff310",
+        "label": "large_patch:visible",
+        "physical_sha256": "70f7eead1cbc427b96459d3c5338497a1fea573e95858af3fa7213335d15e9cf",
+        "recipe": "canonical",
+        "seed": 23081001,
+        "sensor_seed": 2472660214,
+        "world_block": "23081001",
+        "base_case_id": "4c37a84106b7aaa6",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "original_pp",
+      "case": {
+        "entry": {
+          "appearance": "visible",
+          "id": "a80e024fc44ff310",
+          "layout": {
+            "base_kind": "feshfesh",
+            "seed": 23081001,
+            "variant": "large_patch"
+          },
+          "layout_id": "d517a3f8edba",
+          "noise_repeat": 0,
+          "nominal": false,
+          "sensor_seed": 2472660214,
+          "world_block": "23081001"
+        },
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "id": "a80e024fc44ff310",
+        "label": "large_patch:visible",
+        "physical_sha256": "70f7eead1cbc427b96459d3c5338497a1fea573e95858af3fa7213335d15e9cf",
+        "recipe": "canonical",
+        "seed": 23081001,
+        "sensor_seed": 2472660214,
+        "world_block": "23081001",
+        "base_case_id": "4c37a84106b7aaa6",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "entry": {
+          "appearance": "visible",
+          "id": "649ad2a0ba185e94",
+          "layout": {
+            "base_kind": "feshfesh",
+            "seed": 23081002,
+            "variant": "nominal"
+          },
+          "layout_id": "37a00e36eb40",
+          "noise_repeat": 0,
+          "nominal": true,
+          "sensor_seed": 792418322,
+          "world_block": "23081002"
+        },
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "id": "649ad2a0ba185e94",
+        "label": "nominal:visible",
+        "physical_sha256": "ae0c55905761f2b96b766273d53a60dc5f50fb8f62c3a87cf46881be2bddae52",
+        "recipe": "canonical",
+        "seed": 23081002,
+        "sensor_seed": 792418322,
+        "world_block": "23081002",
+        "base_case_id": "2fcaadd6745e069f",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "original_pp",
+      "case": {
+        "entry": {
+          "appearance": "visible",
+          "id": "649ad2a0ba185e94",
+          "layout": {
+            "base_kind": "feshfesh",
+            "seed": 23081002,
+            "variant": "nominal"
+          },
+          "layout_id": "37a00e36eb40",
+          "noise_repeat": 0,
+          "nominal": true,
+          "sensor_seed": 792418322,
+          "world_block": "23081002"
+        },
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "id": "649ad2a0ba185e94",
+        "label": "nominal:visible",
+        "physical_sha256": "ae0c55905761f2b96b766273d53a60dc5f50fb8f62c3a87cf46881be2bddae52",
+        "recipe": "canonical",
+        "seed": 23081002,
+        "sensor_seed": 792418322,
+        "world_block": "23081002",
+        "base_case_id": "2fcaadd6745e069f",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "entry": {
+          "appearance": "hidden",
+          "id": "2e699b8545bef43a",
+          "layout": {
+            "base_kind": "feshfesh",
+            "seed": 23081002,
+            "variant": "short_strip"
+          },
+          "layout_id": "52a567ffe87f",
+          "noise_repeat": 0,
+          "nominal": false,
+          "sensor_seed": 3957415124,
+          "world_block": "23081002"
+        },
+        "hidden_sha256": "01ab329c4d3266a59330b9fb73b00af744308a5332f7c9bc47ea45eaafd4c9a1",
+        "id": "2e699b8545bef43a",
+        "label": "short_strip:hidden",
+        "physical_sha256": "c0d6ffe595a60b31610c5e8ca30e5745aa6240660945c87acdec33f9c5808879",
+        "recipe": "canonical",
+        "seed": 23081002,
+        "sensor_seed": 3957415124,
+        "world_block": "23081002",
+        "base_case_id": "e12d03f756785445",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "original_pp",
+      "case": {
+        "entry": {
+          "appearance": "hidden",
+          "id": "2e699b8545bef43a",
+          "layout": {
+            "base_kind": "feshfesh",
+            "seed": 23081002,
+            "variant": "short_strip"
+          },
+          "layout_id": "52a567ffe87f",
+          "noise_repeat": 0,
+          "nominal": false,
+          "sensor_seed": 3957415124,
+          "world_block": "23081002"
+        },
+        "hidden_sha256": "01ab329c4d3266a59330b9fb73b00af744308a5332f7c9bc47ea45eaafd4c9a1",
+        "id": "2e699b8545bef43a",
+        "label": "short_strip:hidden",
+        "physical_sha256": "c0d6ffe595a60b31610c5e8ca30e5745aa6240660945c87acdec33f9c5808879",
+        "recipe": "canonical",
+        "seed": 23081002,
+        "sensor_seed": 3957415124,
+        "world_block": "23081002",
+        "base_case_id": "e12d03f756785445",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "entry": {
+          "appearance": "visible",
+          "id": "fc73519a6a230b59",
+          "layout": {
+            "base_kind": "feshfesh",
+            "seed": 23081002,
+            "variant": "short_strip"
+          },
+          "layout_id": "52a567ffe87f",
+          "noise_repeat": 0,
+          "nominal": false,
+          "sensor_seed": 3957415124,
+          "world_block": "23081002"
+        },
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "id": "fc73519a6a230b59",
+        "label": "short_strip:visible",
+        "physical_sha256": "c0d6ffe595a60b31610c5e8ca30e5745aa6240660945c87acdec33f9c5808879",
+        "recipe": "canonical",
+        "seed": 23081002,
+        "sensor_seed": 3957415124,
+        "world_block": "23081002",
+        "base_case_id": "4cb51968d7bcac2a",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "original_pp",
+      "case": {
+        "entry": {
+          "appearance": "visible",
+          "id": "fc73519a6a230b59",
+          "layout": {
+            "base_kind": "feshfesh",
+            "seed": 23081002,
+            "variant": "short_strip"
+          },
+          "layout_id": "52a567ffe87f",
+          "noise_repeat": 0,
+          "nominal": false,
+          "sensor_seed": 3957415124,
+          "world_block": "23081002"
+        },
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "id": "fc73519a6a230b59",
+        "label": "short_strip:visible",
+        "physical_sha256": "c0d6ffe595a60b31610c5e8ca30e5745aa6240660945c87acdec33f9c5808879",
+        "recipe": "canonical",
+        "seed": 23081002,
+        "sensor_seed": 3957415124,
+        "world_block": "23081002",
+        "base_case_id": "4cb51968d7bcac2a",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "entry": {
+          "appearance": "hidden",
+          "id": "c7a08f3021d405b2",
+          "layout": {
+            "base_kind": "feshfesh",
+            "seed": 23081002,
+            "variant": "large_patch"
+          },
+          "layout_id": "89659d0c7c42",
+          "noise_repeat": 0,
+          "nominal": false,
+          "sensor_seed": 2223668180,
+          "world_block": "23081002"
+        },
+        "hidden_sha256": "9039872ac85db0b75fdb057bf3d5cb49de4ed3e42a6b2068009f39d1fa64a207",
+        "id": "c7a08f3021d405b2",
+        "label": "large_patch:hidden",
+        "physical_sha256": "bba1d18d6bf9969b7b1e2a2bd4e27149de5548255293098b9ed51af2173ff3d0",
+        "recipe": "canonical",
+        "seed": 23081002,
+        "sensor_seed": 2223668180,
+        "world_block": "23081002",
+        "base_case_id": "773247caddc414a4",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "original_pp",
+      "case": {
+        "entry": {
+          "appearance": "hidden",
+          "id": "c7a08f3021d405b2",
+          "layout": {
+            "base_kind": "feshfesh",
+            "seed": 23081002,
+            "variant": "large_patch"
+          },
+          "layout_id": "89659d0c7c42",
+          "noise_repeat": 0,
+          "nominal": false,
+          "sensor_seed": 2223668180,
+          "world_block": "23081002"
+        },
+        "hidden_sha256": "9039872ac85db0b75fdb057bf3d5cb49de4ed3e42a6b2068009f39d1fa64a207",
+        "id": "c7a08f3021d405b2",
+        "label": "large_patch:hidden",
+        "physical_sha256": "bba1d18d6bf9969b7b1e2a2bd4e27149de5548255293098b9ed51af2173ff3d0",
+        "recipe": "canonical",
+        "seed": 23081002,
+        "sensor_seed": 2223668180,
+        "world_block": "23081002",
+        "base_case_id": "773247caddc414a4",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "entry": {
+          "appearance": "visible",
+          "id": "721275401188c7c5",
+          "layout": {
+            "base_kind": "feshfesh",
+            "seed": 23081002,
+            "variant": "large_patch"
+          },
+          "layout_id": "89659d0c7c42",
+          "noise_repeat": 0,
+          "nominal": false,
+          "sensor_seed": 2223668180,
+          "world_block": "23081002"
+        },
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "id": "721275401188c7c5",
+        "label": "large_patch:visible",
+        "physical_sha256": "bba1d18d6bf9969b7b1e2a2bd4e27149de5548255293098b9ed51af2173ff3d0",
+        "recipe": "canonical",
+        "seed": 23081002,
+        "sensor_seed": 2223668180,
+        "world_block": "23081002",
+        "base_case_id": "20a366ad596bc1fd",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "original_pp",
+      "case": {
+        "entry": {
+          "appearance": "visible",
+          "id": "721275401188c7c5",
+          "layout": {
+            "base_kind": "feshfesh",
+            "seed": 23081002,
+            "variant": "large_patch"
+          },
+          "layout_id": "89659d0c7c42",
+          "noise_repeat": 0,
+          "nominal": false,
+          "sensor_seed": 2223668180,
+          "world_block": "23081002"
+        },
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "id": "721275401188c7c5",
+        "label": "large_patch:visible",
+        "physical_sha256": "bba1d18d6bf9969b7b1e2a2bd4e27149de5548255293098b9ed51af2173ff3d0",
+        "recipe": "canonical",
+        "seed": 23081002,
+        "sensor_seed": 2223668180,
+        "world_block": "23081002",
+        "base_case_id": "20a366ad596bc1fd",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "family": "firm_crest",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "id": "77501e612d0ce888",
+        "label": "stress:firm_crest",
+        "physical_sha256": "fdc89fbbb4ef9f910512de69a46f02288304c0a2fce41478c731a261f0ff89a7",
+        "recipe": "stress",
+        "seed": 23081000,
+        "sensor_seed": 1179646171,
+        "world_block": "23081000",
+        "base_case_id": "40edaa5cc2da6a39",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "original_pp",
+      "case": {
+        "family": "firm_crest",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "id": "77501e612d0ce888",
+        "label": "stress:firm_crest",
+        "physical_sha256": "fdc89fbbb4ef9f910512de69a46f02288304c0a2fce41478c731a261f0ff89a7",
+        "recipe": "stress",
+        "seed": 23081000,
+        "sensor_seed": 1179646171,
+        "world_block": "23081000",
+        "base_case_id": "40edaa5cc2da6a39",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "family": "mild_shortcut",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "id": "ea3a5523251ae69c",
+        "label": "stress:mild_shortcut",
+        "physical_sha256": "e665422c264ff22329ae5ce39ec03de184f1214b1f58b4ff2c0078bea5ecf703",
+        "recipe": "stress",
+        "seed": 23081000,
+        "sensor_seed": 3530280330,
+        "world_block": "23081000",
+        "base_case_id": "aa341361e2e80edb",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "original_pp",
+      "case": {
+        "family": "mild_shortcut",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "id": "ea3a5523251ae69c",
+        "label": "stress:mild_shortcut",
+        "physical_sha256": "e665422c264ff22329ae5ce39ec03de184f1214b1f58b4ff2c0078bea5ecf703",
+        "recipe": "stress",
+        "seed": 23081000,
+        "sensor_seed": 3530280330,
+        "world_block": "23081000",
+        "base_case_id": "aa341361e2e80edb",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "family": "severe_hidden",
+        "hidden_sha256": "24128a146897c7e63d379d94d44a9a86d5397fbe1cde0c2df077d77c86b95304",
+        "id": "491a7832f6eba9e0",
+        "label": "stress:severe_hidden",
+        "physical_sha256": "ac4b032086d2f2000e7541de8a3eabbc66bf3b8299ff1c0a6dd368816619683e",
+        "recipe": "stress",
+        "seed": 23081000,
+        "sensor_seed": 1813753004,
+        "world_block": "23081000",
+        "base_case_id": "d6ed34961c263aa4",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "original_pp",
+      "case": {
+        "family": "severe_hidden",
+        "hidden_sha256": "24128a146897c7e63d379d94d44a9a86d5397fbe1cde0c2df077d77c86b95304",
+        "id": "491a7832f6eba9e0",
+        "label": "stress:severe_hidden",
+        "physical_sha256": "ac4b032086d2f2000e7541de8a3eabbc66bf3b8299ff1c0a6dd368816619683e",
+        "recipe": "stress",
+        "seed": 23081000,
+        "sensor_seed": 1813753004,
+        "world_block": "23081000",
+        "base_case_id": "d6ed34961c263aa4",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "family": "heterogeneous",
+        "hidden_sha256": "2d0af9e8c366ef24a3403e8e81a9ab5f5040a5bbaaa308c769df49296b8b054f",
+        "id": "863d7e0e33377bdc",
+        "label": "stress:heterogeneous",
+        "physical_sha256": "b3ff1308fe57719923da80cfb3ae306d64e1225d1c356a82032a066de2ed0a1a",
+        "recipe": "stress",
+        "seed": 23081000,
+        "sensor_seed": 1605352279,
+        "world_block": "23081000",
+        "base_case_id": "592355797ca8b967",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "original_pp",
+      "case": {
+        "family": "heterogeneous",
+        "hidden_sha256": "2d0af9e8c366ef24a3403e8e81a9ab5f5040a5bbaaa308c769df49296b8b054f",
+        "id": "863d7e0e33377bdc",
+        "label": "stress:heterogeneous",
+        "physical_sha256": "b3ff1308fe57719923da80cfb3ae306d64e1225d1c356a82032a066de2ed0a1a",
+        "recipe": "stress",
+        "seed": 23081000,
+        "sensor_seed": 1605352279,
+        "world_block": "23081000",
+        "base_case_id": "592355797ca8b967",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "family": "offset_core",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "id": "a570af047f5f9b17",
+        "label": "stress:offset_core",
+        "physical_sha256": "20adb0a42e986a4606829fa050a6e321405a8d689a31d265a0c3e59267b8aac8",
+        "recipe": "stress",
+        "seed": 23081000,
+        "sensor_seed": 1191789418,
+        "world_block": "23081000",
+        "base_case_id": "93733b66adfa9ebd",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "original_pp",
+      "case": {
+        "family": "offset_core",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "id": "a570af047f5f9b17",
+        "label": "stress:offset_core",
+        "physical_sha256": "20adb0a42e986a4606829fa050a6e321405a8d689a31d265a0c3e59267b8aac8",
+        "recipe": "stress",
+        "seed": 23081000,
+        "sensor_seed": 1191789418,
+        "world_block": "23081000",
+        "base_case_id": "93733b66adfa9ebd",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "family": "u_turn",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "id": "e66f8be52f2f3188",
+        "label": "stress:u_turn",
+        "physical_sha256": "212991e9c31cf97869ac5ad473a7a3860f600dd3f977300c84f9520ffc39f70f",
+        "recipe": "stress",
+        "seed": 23081000,
+        "sensor_seed": 4049859300,
+        "world_block": "23081000",
+        "base_case_id": "0dd5e89eb06882b8",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "original_pp",
+      "case": {
+        "family": "u_turn",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "id": "e66f8be52f2f3188",
+        "label": "stress:u_turn",
+        "physical_sha256": "212991e9c31cf97869ac5ad473a7a3860f600dd3f977300c84f9520ffc39f70f",
+        "recipe": "stress",
+        "seed": 23081000,
+        "sensor_seed": 4049859300,
+        "world_block": "23081000",
+        "base_case_id": "0dd5e89eb06882b8",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "family": "firm_crest",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "id": "0b07d31c7c0cd91b",
+        "label": "stress:firm_crest",
+        "physical_sha256": "0c7d3d648c15c4ae85afe1e2adfbb52689a08d4999e4ca2ee103e26acfb48995",
+        "recipe": "stress",
+        "seed": 23081001,
+        "sensor_seed": 2679434393,
+        "world_block": "23081001",
+        "base_case_id": "90a131ea608fd12c",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "original_pp",
+      "case": {
+        "family": "firm_crest",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "id": "0b07d31c7c0cd91b",
+        "label": "stress:firm_crest",
+        "physical_sha256": "0c7d3d648c15c4ae85afe1e2adfbb52689a08d4999e4ca2ee103e26acfb48995",
+        "recipe": "stress",
+        "seed": 23081001,
+        "sensor_seed": 2679434393,
+        "world_block": "23081001",
+        "base_case_id": "90a131ea608fd12c",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "family": "mild_shortcut",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "id": "473b7681f7061af4",
+        "label": "stress:mild_shortcut",
+        "physical_sha256": "868d20bde01ff60a4b96ba1a0b246eddb8add776e5f24dfd0874b87b63830ff0",
+        "recipe": "stress",
+        "seed": 23081001,
+        "sensor_seed": 743909900,
+        "world_block": "23081001",
+        "base_case_id": "f1583719cfd255a6",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "original_pp",
+      "case": {
+        "family": "mild_shortcut",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "id": "473b7681f7061af4",
+        "label": "stress:mild_shortcut",
+        "physical_sha256": "868d20bde01ff60a4b96ba1a0b246eddb8add776e5f24dfd0874b87b63830ff0",
+        "recipe": "stress",
+        "seed": 23081001,
+        "sensor_seed": 743909900,
+        "world_block": "23081001",
+        "base_case_id": "f1583719cfd255a6",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "family": "severe_hidden",
+        "hidden_sha256": "70913aa70238b8827d57cdf433446415f04159ca31ee18fb0324ad9e63a0b4cb",
+        "id": "2825f27f4502c10e",
+        "label": "stress:severe_hidden",
+        "physical_sha256": "70f7eead1cbc427b96459d3c5338497a1fea573e95858af3fa7213335d15e9cf",
+        "recipe": "stress",
+        "seed": 23081001,
+        "sensor_seed": 2472660214,
+        "world_block": "23081001",
+        "base_case_id": "ac56ab03ebbbc7ab",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "original_pp",
+      "case": {
+        "family": "severe_hidden",
+        "hidden_sha256": "70913aa70238b8827d57cdf433446415f04159ca31ee18fb0324ad9e63a0b4cb",
+        "id": "2825f27f4502c10e",
+        "label": "stress:severe_hidden",
+        "physical_sha256": "70f7eead1cbc427b96459d3c5338497a1fea573e95858af3fa7213335d15e9cf",
+        "recipe": "stress",
+        "seed": 23081001,
+        "sensor_seed": 2472660214,
+        "world_block": "23081001",
+        "base_case_id": "ac56ab03ebbbc7ab",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "family": "heterogeneous",
+        "hidden_sha256": "2d0af9e8c366ef24a3403e8e81a9ab5f5040a5bbaaa308c769df49296b8b054f",
+        "id": "e9d49cf10a84cd30",
+        "label": "stress:heterogeneous",
+        "physical_sha256": "de92f8b13537b631a1067edbd896bef71d0c19fd3925061da86b6999eef61b90",
+        "recipe": "stress",
+        "seed": 23081001,
+        "sensor_seed": 1367865687,
+        "world_block": "23081001",
+        "base_case_id": "3466190320220165",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "original_pp",
+      "case": {
+        "family": "heterogeneous",
+        "hidden_sha256": "2d0af9e8c366ef24a3403e8e81a9ab5f5040a5bbaaa308c769df49296b8b054f",
+        "id": "e9d49cf10a84cd30",
+        "label": "stress:heterogeneous",
+        "physical_sha256": "de92f8b13537b631a1067edbd896bef71d0c19fd3925061da86b6999eef61b90",
+        "recipe": "stress",
+        "seed": 23081001,
+        "sensor_seed": 1367865687,
+        "world_block": "23081001",
+        "base_case_id": "3466190320220165",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "family": "offset_core",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "id": "04162179d6138f6b",
+        "label": "stress:offset_core",
+        "physical_sha256": "b4eea2a01f7a99ea4dc866c877cddd1ce652aa9da2c10d7e7e3992e50b915514",
+        "recipe": "stress",
+        "seed": 23081001,
+        "sensor_seed": 989447737,
+        "world_block": "23081001",
+        "base_case_id": "7e928256853408e1",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "original_pp",
+      "case": {
+        "family": "offset_core",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "id": "04162179d6138f6b",
+        "label": "stress:offset_core",
+        "physical_sha256": "b4eea2a01f7a99ea4dc866c877cddd1ce652aa9da2c10d7e7e3992e50b915514",
+        "recipe": "stress",
+        "seed": 23081001,
+        "sensor_seed": 989447737,
+        "world_block": "23081001",
+        "base_case_id": "7e928256853408e1",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "family": "u_turn",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "id": "7baf22d3b9bcbc0b",
+        "label": "stress:u_turn",
+        "physical_sha256": "785704db98a47f3a082c13101ccfb58efba4a0f04ceb941070e117ff5ac524e4",
+        "recipe": "stress",
+        "seed": 23081001,
+        "sensor_seed": 3253849714,
+        "world_block": "23081001",
+        "base_case_id": "138da1e16ef82698",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "original_pp",
+      "case": {
+        "family": "u_turn",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "id": "7baf22d3b9bcbc0b",
+        "label": "stress:u_turn",
+        "physical_sha256": "785704db98a47f3a082c13101ccfb58efba4a0f04ceb941070e117ff5ac524e4",
+        "recipe": "stress",
+        "seed": 23081001,
+        "sensor_seed": 3253849714,
+        "world_block": "23081001",
+        "base_case_id": "138da1e16ef82698",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "family": "firm_crest",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "id": "aaa520fc3e3dc7ba",
+        "label": "stress:firm_crest",
+        "physical_sha256": "3d4c0f1bcd349898db80d85a566e367c5dd4baf736343fa43daa406c9b73f1c0",
+        "recipe": "stress",
+        "seed": 23081002,
+        "sensor_seed": 2839649536,
+        "world_block": "23081002",
+        "base_case_id": "f89e56c005e8b38d",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "original_pp",
+      "case": {
+        "family": "firm_crest",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "id": "aaa520fc3e3dc7ba",
+        "label": "stress:firm_crest",
+        "physical_sha256": "3d4c0f1bcd349898db80d85a566e367c5dd4baf736343fa43daa406c9b73f1c0",
+        "recipe": "stress",
+        "seed": 23081002,
+        "sensor_seed": 2839649536,
+        "world_block": "23081002",
+        "base_case_id": "f89e56c005e8b38d",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "family": "mild_shortcut",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "id": "faa96e0fce0f302c",
+        "label": "stress:mild_shortcut",
+        "physical_sha256": "be410c6636e016fd6c0f2914d0247b4219a20ea2a75d6846a943c0cda58d0b49",
+        "recipe": "stress",
+        "seed": 23081002,
+        "sensor_seed": 1677375865,
+        "world_block": "23081002",
+        "base_case_id": "af859900cfd617f0",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "original_pp",
+      "case": {
+        "family": "mild_shortcut",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "id": "faa96e0fce0f302c",
+        "label": "stress:mild_shortcut",
+        "physical_sha256": "be410c6636e016fd6c0f2914d0247b4219a20ea2a75d6846a943c0cda58d0b49",
+        "recipe": "stress",
+        "seed": 23081002,
+        "sensor_seed": 1677375865,
+        "world_block": "23081002",
+        "base_case_id": "af859900cfd617f0",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "family": "severe_hidden",
+        "hidden_sha256": "9039872ac85db0b75fdb057bf3d5cb49de4ed3e42a6b2068009f39d1fa64a207",
+        "id": "26b20da16191f450",
+        "label": "stress:severe_hidden",
+        "physical_sha256": "bba1d18d6bf9969b7b1e2a2bd4e27149de5548255293098b9ed51af2173ff3d0",
+        "recipe": "stress",
+        "seed": 23081002,
+        "sensor_seed": 2223668180,
+        "world_block": "23081002",
+        "base_case_id": "62560cc7cdfb84e2",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "original_pp",
+      "case": {
+        "family": "severe_hidden",
+        "hidden_sha256": "9039872ac85db0b75fdb057bf3d5cb49de4ed3e42a6b2068009f39d1fa64a207",
+        "id": "26b20da16191f450",
+        "label": "stress:severe_hidden",
+        "physical_sha256": "bba1d18d6bf9969b7b1e2a2bd4e27149de5548255293098b9ed51af2173ff3d0",
+        "recipe": "stress",
+        "seed": 23081002,
+        "sensor_seed": 2223668180,
+        "world_block": "23081002",
+        "base_case_id": "62560cc7cdfb84e2",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "family": "heterogeneous",
+        "hidden_sha256": "2d0af9e8c366ef24a3403e8e81a9ab5f5040a5bbaaa308c769df49296b8b054f",
+        "id": "021cdd90eec56546",
+        "label": "stress:heterogeneous",
+        "physical_sha256": "7a88a7961fa2459a9b9b4ea720d2b6097741e64815c872f634d4a4819d59c896",
+        "recipe": "stress",
+        "seed": 23081002,
+        "sensor_seed": 2701376149,
+        "world_block": "23081002",
+        "base_case_id": "740e1092b79cee3e",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "original_pp",
+      "case": {
+        "family": "heterogeneous",
+        "hidden_sha256": "2d0af9e8c366ef24a3403e8e81a9ab5f5040a5bbaaa308c769df49296b8b054f",
+        "id": "021cdd90eec56546",
+        "label": "stress:heterogeneous",
+        "physical_sha256": "7a88a7961fa2459a9b9b4ea720d2b6097741e64815c872f634d4a4819d59c896",
+        "recipe": "stress",
+        "seed": 23081002,
+        "sensor_seed": 2701376149,
+        "world_block": "23081002",
+        "base_case_id": "740e1092b79cee3e",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "family": "offset_core",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "id": "ceba6fa623daabdc",
+        "label": "stress:offset_core",
+        "physical_sha256": "fcd83c09b526e8db8166bf9e14fc64e5c8e829138ad3ee39b6f606d5a717b19b",
+        "recipe": "stress",
+        "seed": 23081002,
+        "sensor_seed": 106703367,
+        "world_block": "23081002",
+        "base_case_id": "4e228072ff1cc2f9",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "original_pp",
+      "case": {
+        "family": "offset_core",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "id": "ceba6fa623daabdc",
+        "label": "stress:offset_core",
+        "physical_sha256": "fcd83c09b526e8db8166bf9e14fc64e5c8e829138ad3ee39b6f606d5a717b19b",
+        "recipe": "stress",
+        "seed": 23081002,
+        "sensor_seed": 106703367,
+        "world_block": "23081002",
+        "base_case_id": "4e228072ff1cc2f9",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "family": "u_turn",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "id": "ad89aa56ccfae4c8",
+        "label": "stress:u_turn",
+        "physical_sha256": "f327e710c89595c7f1a763b04beafc1dab298b6a767b946396a1a6314b6edafe",
+        "recipe": "stress",
+        "seed": 23081002,
+        "sensor_seed": 1225696184,
+        "world_block": "23081002",
+        "base_case_id": "56a0c7b8edf08e77",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "original_pp",
+      "case": {
+        "family": "u_turn",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "id": "ad89aa56ccfae4c8",
+        "label": "stress:u_turn",
+        "physical_sha256": "f327e710c89595c7f1a763b04beafc1dab298b6a767b946396a1a6314b6edafe",
+        "recipe": "stress",
+        "seed": 23081002,
+        "sensor_seed": 1225696184,
+        "world_block": "23081002",
+        "base_case_id": "56a0c7b8edf08e77",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "recipe": "selective_ladder",
+        "family": "mild_narrow",
+        "label": "ladder:mild_narrow",
+        "seed": 23081000,
+        "world_block": "23081000",
+        "id": "79cec410ce763dc5",
+        "sensor_seed": 1737447079,
+        "physical_sha256": "5684ef40a31e82c7084f25bc2f7668d81756fa4d49c1f7dbf856e8c2c14a2adc",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "base_case_id": "3369c0d50b29b109",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "original_pp",
+      "case": {
+        "recipe": "selective_ladder",
+        "family": "mild_narrow",
+        "label": "ladder:mild_narrow",
+        "seed": 23081000,
+        "world_block": "23081000",
+        "id": "79cec410ce763dc5",
+        "sensor_seed": 1737447079,
+        "physical_sha256": "5684ef40a31e82c7084f25bc2f7668d81756fa4d49c1f7dbf856e8c2c14a2adc",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "base_case_id": "3369c0d50b29b109",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "recipe": "selective_ladder",
+        "family": "mild_wide",
+        "label": "ladder:mild_wide",
+        "seed": 23081000,
+        "world_block": "23081000",
+        "id": "9e65112dd716c874",
+        "sensor_seed": 1538290017,
+        "physical_sha256": "ac849327c06e9b0a694033c7f6fab91f90c324c92feb4d8ebb508363a76a6134",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "base_case_id": "5ebe5933097d2e61",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "original_pp",
+      "case": {
+        "recipe": "selective_ladder",
+        "family": "mild_wide",
+        "label": "ladder:mild_wide",
+        "seed": 23081000,
+        "world_block": "23081000",
+        "id": "9e65112dd716c874",
+        "sensor_seed": 1538290017,
+        "physical_sha256": "ac849327c06e9b0a694033c7f6fab91f90c324c92feb4d8ebb508363a76a6134",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "base_case_id": "5ebe5933097d2e61",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "recipe": "selective_ladder",
+        "family": "mild_hidden",
+        "label": "ladder:mild_hidden",
+        "seed": 23081000,
+        "world_block": "23081000",
+        "id": "e6bb00e0573b0fe0",
+        "sensor_seed": 911136385,
+        "physical_sha256": "68b17b36542ef45cf020edebd23be68b0d4e9193c272654b9e936cb29603a60a",
+        "hidden_sha256": "7052e68b8590a2673906dc2da981a747bf655b06925de2a42861c42092e81ed9",
+        "base_case_id": "d30b44c1e1cde106",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "original_pp",
+      "case": {
+        "recipe": "selective_ladder",
+        "family": "mild_hidden",
+        "label": "ladder:mild_hidden",
+        "seed": 23081000,
+        "world_block": "23081000",
+        "id": "e6bb00e0573b0fe0",
+        "sensor_seed": 911136385,
+        "physical_sha256": "68b17b36542ef45cf020edebd23be68b0d4e9193c272654b9e936cb29603a60a",
+        "hidden_sha256": "7052e68b8590a2673906dc2da981a747bf655b06925de2a42861c42092e81ed9",
+        "base_case_id": "d30b44c1e1cde106",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "recipe": "selective_ladder",
+        "family": "moderate_narrow",
+        "label": "ladder:moderate_narrow",
+        "seed": 23081000,
+        "world_block": "23081000",
+        "id": "b1e5481f12a5d976",
+        "sensor_seed": 946851526,
+        "physical_sha256": "e5036df71b2466b62431d3686a483e3d4858a568eaf4bfea2f682b5e47c8357a",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "base_case_id": "31f6e3fb105c1751",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "original_pp",
+      "case": {
+        "recipe": "selective_ladder",
+        "family": "moderate_narrow",
+        "label": "ladder:moderate_narrow",
+        "seed": 23081000,
+        "world_block": "23081000",
+        "id": "b1e5481f12a5d976",
+        "sensor_seed": 946851526,
+        "physical_sha256": "e5036df71b2466b62431d3686a483e3d4858a568eaf4bfea2f682b5e47c8357a",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "base_case_id": "31f6e3fb105c1751",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "recipe": "selective_ladder",
+        "family": "severe_visible",
+        "label": "ladder:severe_visible",
+        "seed": 23081000,
+        "world_block": "23081000",
+        "id": "5a477c42d6c5afdc",
+        "sensor_seed": 2144495431,
+        "physical_sha256": "8748c198edd0d2fdd8065ed0258550d1d24b9ca9a919b521f51c2266b80d3157",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "base_case_id": "c134669c80255b98",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "original_pp",
+      "case": {
+        "recipe": "selective_ladder",
+        "family": "severe_visible",
+        "label": "ladder:severe_visible",
+        "seed": 23081000,
+        "world_block": "23081000",
+        "id": "5a477c42d6c5afdc",
+        "sensor_seed": 2144495431,
+        "physical_sha256": "8748c198edd0d2fdd8065ed0258550d1d24b9ca9a919b521f51c2266b80d3157",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "base_case_id": "c134669c80255b98",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "recipe": "selective_ladder",
+        "family": "severe_hidden",
+        "label": "ladder:severe_hidden",
+        "seed": 23081000,
+        "world_block": "23081000",
+        "id": "7e58252f708cf427",
+        "sensor_seed": 2144495431,
+        "physical_sha256": "8748c198edd0d2fdd8065ed0258550d1d24b9ca9a919b521f51c2266b80d3157",
+        "hidden_sha256": "0e0f31490f2d63b889d1524a9cb846203e6e3abdd90697e231181780ece0edb5",
+        "base_case_id": "dfb7e145969880f5",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "original_pp",
+      "case": {
+        "recipe": "selective_ladder",
+        "family": "severe_hidden",
+        "label": "ladder:severe_hidden",
+        "seed": 23081000,
+        "world_block": "23081000",
+        "id": "7e58252f708cf427",
+        "sensor_seed": 2144495431,
+        "physical_sha256": "8748c198edd0d2fdd8065ed0258550d1d24b9ca9a919b521f51c2266b80d3157",
+        "hidden_sha256": "0e0f31490f2d63b889d1524a9cb846203e6e3abdd90697e231181780ece0edb5",
+        "base_case_id": "dfb7e145969880f5",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "recipe": "selective_ladder",
+        "family": "mild_narrow",
+        "label": "ladder:mild_narrow",
+        "seed": 23081001,
+        "world_block": "23081001",
+        "id": "bc020896620b0c2d",
+        "sensor_seed": 739389223,
+        "physical_sha256": "181d9d0548f2e769144597bb687db836853b083167119c5193423e6f94147804",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "base_case_id": "0d456916836d7b20",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "original_pp",
+      "case": {
+        "recipe": "selective_ladder",
+        "family": "mild_narrow",
+        "label": "ladder:mild_narrow",
+        "seed": 23081001,
+        "world_block": "23081001",
+        "id": "bc020896620b0c2d",
+        "sensor_seed": 739389223,
+        "physical_sha256": "181d9d0548f2e769144597bb687db836853b083167119c5193423e6f94147804",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "base_case_id": "0d456916836d7b20",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "recipe": "selective_ladder",
+        "family": "mild_wide",
+        "label": "ladder:mild_wide",
+        "seed": 23081001,
+        "world_block": "23081001",
+        "id": "3896097a180c68eb",
+        "sensor_seed": 1173099380,
+        "physical_sha256": "5749791de9343ee572872b0986dc0f171a1377266256494b97acf14c01f2b642",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "base_case_id": "853e5dfd1f3e8d57",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "original_pp",
+      "case": {
+        "recipe": "selective_ladder",
+        "family": "mild_wide",
+        "label": "ladder:mild_wide",
+        "seed": 23081001,
+        "world_block": "23081001",
+        "id": "3896097a180c68eb",
+        "sensor_seed": 1173099380,
+        "physical_sha256": "5749791de9343ee572872b0986dc0f171a1377266256494b97acf14c01f2b642",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "base_case_id": "853e5dfd1f3e8d57",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "recipe": "selective_ladder",
+        "family": "mild_hidden",
+        "label": "ladder:mild_hidden",
+        "seed": 23081001,
+        "world_block": "23081001",
+        "id": "c46c1ade9d54d7b9",
+        "sensor_seed": 3530452874,
+        "physical_sha256": "718b33dca6afff2cf21952f7a1c7e0e264f24c7afea8df410c0bdf7a3b40e396",
+        "hidden_sha256": "0e6297da8a8fbb7eb2d1adc2c63ea4003b49fcd2baf34ad1895520ce167f750c",
+        "base_case_id": "7e527e2df9fb5a4b",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "original_pp",
+      "case": {
+        "recipe": "selective_ladder",
+        "family": "mild_hidden",
+        "label": "ladder:mild_hidden",
+        "seed": 23081001,
+        "world_block": "23081001",
+        "id": "c46c1ade9d54d7b9",
+        "sensor_seed": 3530452874,
+        "physical_sha256": "718b33dca6afff2cf21952f7a1c7e0e264f24c7afea8df410c0bdf7a3b40e396",
+        "hidden_sha256": "0e6297da8a8fbb7eb2d1adc2c63ea4003b49fcd2baf34ad1895520ce167f750c",
+        "base_case_id": "7e527e2df9fb5a4b",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "recipe": "selective_ladder",
+        "family": "moderate_narrow",
+        "label": "ladder:moderate_narrow",
+        "seed": 23081001,
+        "world_block": "23081001",
+        "id": "147460cea173d971",
+        "sensor_seed": 184779698,
+        "physical_sha256": "61acb2c549acb00b830c6faeb8ce271c1818a31b35648b6c6ada2a8648643b68",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "base_case_id": "d51798b5b37b0455",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "original_pp",
+      "case": {
+        "recipe": "selective_ladder",
+        "family": "moderate_narrow",
+        "label": "ladder:moderate_narrow",
+        "seed": 23081001,
+        "world_block": "23081001",
+        "id": "147460cea173d971",
+        "sensor_seed": 184779698,
+        "physical_sha256": "61acb2c549acb00b830c6faeb8ce271c1818a31b35648b6c6ada2a8648643b68",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "base_case_id": "d51798b5b37b0455",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "recipe": "selective_ladder",
+        "family": "severe_visible",
+        "label": "ladder:severe_visible",
+        "seed": 23081001,
+        "world_block": "23081001",
+        "id": "826f312b6e0096a6",
+        "sensor_seed": 4133376620,
+        "physical_sha256": "260a1bcdd8979d055262e20c33a97f59435be645fc0e02c5205d4bd5275575b5",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "base_case_id": "7c95c5ad50b80a29",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "original_pp",
+      "case": {
+        "recipe": "selective_ladder",
+        "family": "severe_visible",
+        "label": "ladder:severe_visible",
+        "seed": 23081001,
+        "world_block": "23081001",
+        "id": "826f312b6e0096a6",
+        "sensor_seed": 4133376620,
+        "physical_sha256": "260a1bcdd8979d055262e20c33a97f59435be645fc0e02c5205d4bd5275575b5",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "base_case_id": "7c95c5ad50b80a29",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "recipe": "selective_ladder",
+        "family": "severe_hidden",
+        "label": "ladder:severe_hidden",
+        "seed": 23081001,
+        "world_block": "23081001",
+        "id": "fa415684d116fcc3",
+        "sensor_seed": 4133376620,
+        "physical_sha256": "260a1bcdd8979d055262e20c33a97f59435be645fc0e02c5205d4bd5275575b5",
+        "hidden_sha256": "f5bde1f1c8475edccc5b53b654e6a4c62d48bd16db38d6d703b374e1ccc26f7f",
+        "base_case_id": "1c9e986ac4a7aeea",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "original_pp",
+      "case": {
+        "recipe": "selective_ladder",
+        "family": "severe_hidden",
+        "label": "ladder:severe_hidden",
+        "seed": 23081001,
+        "world_block": "23081001",
+        "id": "fa415684d116fcc3",
+        "sensor_seed": 4133376620,
+        "physical_sha256": "260a1bcdd8979d055262e20c33a97f59435be645fc0e02c5205d4bd5275575b5",
+        "hidden_sha256": "f5bde1f1c8475edccc5b53b654e6a4c62d48bd16db38d6d703b374e1ccc26f7f",
+        "base_case_id": "1c9e986ac4a7aeea",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "recipe": "selective_ladder",
+        "family": "mild_narrow",
+        "label": "ladder:mild_narrow",
+        "seed": 23081002,
+        "world_block": "23081002",
+        "id": "31566627aa77395f",
+        "sensor_seed": 2545197369,
+        "physical_sha256": "c12b6ec7469389f7775ad9096e5300c6ad7b154802e485ecc7f0923f752b7a1a",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "base_case_id": "ed186c80a4ca0094",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "original_pp",
+      "case": {
+        "recipe": "selective_ladder",
+        "family": "mild_narrow",
+        "label": "ladder:mild_narrow",
+        "seed": 23081002,
+        "world_block": "23081002",
+        "id": "31566627aa77395f",
+        "sensor_seed": 2545197369,
+        "physical_sha256": "c12b6ec7469389f7775ad9096e5300c6ad7b154802e485ecc7f0923f752b7a1a",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "base_case_id": "ed186c80a4ca0094",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "recipe": "selective_ladder",
+        "family": "mild_wide",
+        "label": "ladder:mild_wide",
+        "seed": 23081002,
+        "world_block": "23081002",
+        "id": "fe2a477a348aa50b",
+        "sensor_seed": 2032987666,
+        "physical_sha256": "2c1a977a71af4e0670ede77d1a1113cce215bab31d9898cab9a49e8bdcc3dce5",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "base_case_id": "699115cb5a0f7e2b",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "original_pp",
+      "case": {
+        "recipe": "selective_ladder",
+        "family": "mild_wide",
+        "label": "ladder:mild_wide",
+        "seed": 23081002,
+        "world_block": "23081002",
+        "id": "fe2a477a348aa50b",
+        "sensor_seed": 2032987666,
+        "physical_sha256": "2c1a977a71af4e0670ede77d1a1113cce215bab31d9898cab9a49e8bdcc3dce5",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "base_case_id": "699115cb5a0f7e2b",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "recipe": "selective_ladder",
+        "family": "mild_hidden",
+        "label": "ladder:mild_hidden",
+        "seed": 23081002,
+        "world_block": "23081002",
+        "id": "82553f96e87d1e8e",
+        "sensor_seed": 136592754,
+        "physical_sha256": "c4ef5a1081b1e00ab4a466c8a401cbd42fbd49b2b58b2dcb73df3d43adeeb3ed",
+        "hidden_sha256": "2c62c413303bc805e31fb5361f90db36ba81a4f41e8a86924569a94f8c93a31c",
+        "base_case_id": "4f3f152d8ea38a9e",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "original_pp",
+      "case": {
+        "recipe": "selective_ladder",
+        "family": "mild_hidden",
+        "label": "ladder:mild_hidden",
+        "seed": 23081002,
+        "world_block": "23081002",
+        "id": "82553f96e87d1e8e",
+        "sensor_seed": 136592754,
+        "physical_sha256": "c4ef5a1081b1e00ab4a466c8a401cbd42fbd49b2b58b2dcb73df3d43adeeb3ed",
+        "hidden_sha256": "2c62c413303bc805e31fb5361f90db36ba81a4f41e8a86924569a94f8c93a31c",
+        "base_case_id": "4f3f152d8ea38a9e",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "recipe": "selective_ladder",
+        "family": "moderate_narrow",
+        "label": "ladder:moderate_narrow",
+        "seed": 23081002,
+        "world_block": "23081002",
+        "id": "a66f73fb18155873",
+        "sensor_seed": 2913506523,
+        "physical_sha256": "9dfa609dd2338e09772fa42737368b7448b5eceb3ead7af82c6943c728d8acef",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "base_case_id": "e7cefe1d94e889d9",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "original_pp",
+      "case": {
+        "recipe": "selective_ladder",
+        "family": "moderate_narrow",
+        "label": "ladder:moderate_narrow",
+        "seed": 23081002,
+        "world_block": "23081002",
+        "id": "a66f73fb18155873",
+        "sensor_seed": 2913506523,
+        "physical_sha256": "9dfa609dd2338e09772fa42737368b7448b5eceb3ead7af82c6943c728d8acef",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "base_case_id": "e7cefe1d94e889d9",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "recipe": "selective_ladder",
+        "family": "severe_visible",
+        "label": "ladder:severe_visible",
+        "seed": 23081002,
+        "world_block": "23081002",
+        "id": "43ccfd46ac07129b",
+        "sensor_seed": 2247368997,
+        "physical_sha256": "9735b8e69be0f6009082c846383a966ba8dac19f71da8fa680b93e990293a3fd",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "base_case_id": "8867fb1dc306e480",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "original_pp",
+      "case": {
+        "recipe": "selective_ladder",
+        "family": "severe_visible",
+        "label": "ladder:severe_visible",
+        "seed": 23081002,
+        "world_block": "23081002",
+        "id": "43ccfd46ac07129b",
+        "sensor_seed": 2247368997,
+        "physical_sha256": "9735b8e69be0f6009082c846383a966ba8dac19f71da8fa680b93e990293a3fd",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "base_case_id": "8867fb1dc306e480",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "recipe": "selective_ladder",
+        "family": "severe_hidden",
+        "label": "ladder:severe_hidden",
+        "seed": 23081002,
+        "world_block": "23081002",
+        "id": "c70691dd24778a8c",
+        "sensor_seed": 2247368997,
+        "physical_sha256": "9735b8e69be0f6009082c846383a966ba8dac19f71da8fa680b93e990293a3fd",
+        "hidden_sha256": "1cc6dfd6d168dcc7883c2acc2ad4e4250c30bb813533c49e3a7b5995298500f5",
+        "base_case_id": "3ba54b9158bf8cea",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    },
+    {
+      "arm": "original_pp",
+      "case": {
+        "recipe": "selective_ladder",
+        "family": "severe_hidden",
+        "label": "ladder:severe_hidden",
+        "seed": 23081002,
+        "world_block": "23081002",
+        "id": "c70691dd24778a8c",
+        "sensor_seed": 2247368997,
+        "physical_sha256": "9735b8e69be0f6009082c846383a966ba8dac19f71da8fa680b93e990293a3fd",
+        "hidden_sha256": "1cc6dfd6d168dcc7883c2acc2ad4e4250c30bb813533c49e3a7b5995298500f5",
+        "base_case_id": "3ba54b9158bf8cea",
+        "repeat": 0,
+        "cohort": "unseen"
+      }
+    }
+  ],
+  "study_notes": "OMR, actual terrain-aware Nav2, reduced literature mechanism baselines",
+  "id": "056218c7a7267f35256b"
+}

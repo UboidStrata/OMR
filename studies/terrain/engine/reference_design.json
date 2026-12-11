@@ -1,0 +1,1206 @@
+{
+  "protocol": "unified_historic_3pp_equal_wheel_v1",
+  "seed0": 5081000,
+  "worlds": 2,
+  "contact": "wheels",
+  "horizon_s": 160.0,
+  "selected_conditions": [
+    "ladder:mild_hidden",
+    "ladder:mild_narrow",
+    "ladder:mild_wide",
+    "ladder:moderate_narrow",
+    "ladder:severe_hidden",
+    "ladder:severe_visible",
+    "large_patch:hidden",
+    "large_patch:visible",
+    "nominal:visible",
+    "short_strip:hidden",
+    "short_strip:visible",
+    "stress:firm_crest",
+    "stress:heterogeneous",
+    "stress:mild_shortcut",
+    "stress:offset_core",
+    "stress:severe_hidden",
+    "stress:u_turn"
+  ],
+  "source_files": {
+    "old:omr/runner.py": "omr/runner.py",
+    "old:omr/planner.py": "omr/planner.py",
+    "old:omr/strategies.py": "omr/strategies.py",
+    "old:omr/configuration.py": "omr/configuration.py",
+    "old:omr/parameters.py": "omr/parameters.py",
+    "old:omr/mapping.py": "omr/mapping.py",
+    "old:omr/monitor.py": "omr/monitor.py",
+    "old:omr/mobility.py": "omr/mobility.py",
+    "old:omr/calibration.py": "omr/calibration.py",
+    "old:omr/terrain.py": "omr/terrain.py",
+    "old:omr/energy.py": "omr/energy.py",
+    "old:omr/instrumentation.py": "omr/instrumentation.py",
+    "old:omr/native_output.py": "omr/native_output.py",
+    "old:omr/sim.py": "omr/sim.py",
+    "old:configs/repaired_default.json": "configs/repaired_default.json",
+    "new:omr/sim.py": "omr/sim.py",
+    "new:omr/terrain.py": "omr/terrain.py",
+    "new:omr/energy.py": "omr/energy.py",
+    "new:omr/instrumentation.py": "omr/instrumentation.py",
+    "new:omr/terrain_experiments.py": "omr/terrain_experiments.py",
+    "controller:improved_pursuit.py": "improved_pursuit.py",
+    "controller:hybrid_pursuit.py": "hybrid_pursuit.py",
+    "controller:pp_episode_worker.py": "pp_episode_worker.py",
+    "controller:fresh_pp_hybrid.py": "fresh_pp_hybrid.py"
+  },
+  "source_hashes": {
+    "old:omr/runner.py": "9bf3b738edde204b03279b6f68a895a9777d681ef73ae38cc2b4e9722a50a884",
+    "old:omr/planner.py": "03268b60db4746e7f448f808078c84c27aefb94433e4edfa5c1b0b44f3311eaf",
+    "old:omr/strategies.py": "8e9fa75b5794f74898eabdaa65971224a551c23547505d537d8b962d4183e4d6",
+    "old:omr/configuration.py": "6c58db8a8dfe072a27508dd9a22be13423f912cebfd46a3925453b3dcf91d573",
+    "old:omr/parameters.py": "f672f1bd3bcef70eba142f659e7c73f6d75e5c9325373e244bae8fc075db939a",
+    "old:omr/mapping.py": "3b9a356841490d8d32a4d91208ae9af2c339fcfc98a0490c19d26bec6e321ed0",
+    "old:omr/monitor.py": "2eaec62ad74d287fb203744ddf647b4fbff5224b3929c084d080371f583bc5d0",
+    "old:omr/mobility.py": "457fd78c03b52aa0e7f2d5c650eaab109b7227f1144a1398f4e20a4ba08a073a",
+    "old:omr/calibration.py": "3c9497de0453bf6f3e84d536511d35b9322b84a33215a33faae4126e89ae6f10",
+    "old:omr/terrain.py": "9cc3b98caf1c3a3305135d7ac57d98cb19304ff3e3476130b43bb7e05596c4f4",
+    "old:omr/energy.py": "ecdb5f69c13c5b7b2ea5c3b1219e23fcddf8af2701c72549f6339651a0c3eaed",
+    "old:omr/instrumentation.py": "afaf313658a04451f0cd07d7b628eba9872c63c621313bd56c51de56c695a954",
+    "old:omr/native_output.py": "46eb002bc3df6b71250fe52959a277a6324ce2af96dc640d9c259724a6b340fa",
+    "old:omr/sim.py": "99c56ebfc09c14b3eb46a2621c09c7a07e4f2057546586e161ba7e210cfce69a",
+    "old:configs/repaired_default.json": "c94ac0fd260b2ed6c5ef445cc1e1471d629637abf709499a68b003fadab52853",
+    "new:omr/sim.py": "e936906dab421f2e1ab2fc82a2a9b5a62f11c51859980c8c9b856311e847341f",
+    "new:omr/terrain.py": "9cc3b98caf1c3a3305135d7ac57d98cb19304ff3e3476130b43bb7e05596c4f4",
+    "new:omr/energy.py": "ecdb5f69c13c5b7b2ea5c3b1219e23fcddf8af2701c72549f6339651a0c3eaed",
+    "new:omr/instrumentation.py": "afaf313658a04451f0cd07d7b628eba9872c63c621313bd56c51de56c695a954",
+    "new:omr/terrain_experiments.py": "690adf3a5bfe315c0bf11295febb3dc0f58d7494b00f8de7c9e1e4098735d4de",
+    "controller:improved_pursuit.py": "49d02770c606af0e2c6d7bb0f8c7506ba39b8ee11828ab7eeacd985c58c88efd",
+    "controller:hybrid_pursuit.py": "6ca52a57abd4d9b14f9825fa2290de6d8b0a2c016f3df4931bdc8cc3cb42662f",
+    "controller:pp_episode_worker.py": "2ef05bc9feacce463090e91302ee79dc3084a70a3816a201c00a98882b919454",
+    "controller:fresh_pp_hybrid.py": "08bdbf1254e65942c14ca557f65a9fb4f55f8ad8fd39ee851808b2dafc80f812"
+  },
+  "simulator_sha256": "e936906dab421f2e1ab2fc82a2a9b5a62f11c51859980c8c9b856311e847341f",
+  "families": [
+    "firm_crest",
+    "mild_shortcut",
+    "severe_hidden",
+    "heterogeneous",
+    "offset_core",
+    "u_turn"
+  ],
+  "cases": [
+    {
+      "entry": {
+        "appearance": "visible",
+        "id": "e67a493911ee8b13",
+        "layout": {
+          "base_kind": "feshfesh",
+          "seed": 5081000,
+          "variant": "nominal"
+        },
+        "layout_id": "a9c9bb29d7bb",
+        "noise_repeat": 0,
+        "nominal": true,
+        "sensor_seed": 574058830,
+        "world_block": "5081000"
+      },
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "id": "e67a493911ee8b13",
+      "label": "nominal:visible",
+      "physical_sha256": "a8ababae11c3bafc0eacdd02a7054ee153ae8109fba21b2b91f64aa3e9a5d7d8",
+      "recipe": "canonical",
+      "seed": 5081000,
+      "sensor_seed": 574058830,
+      "world_block": "5081000"
+    },
+    {
+      "entry": {
+        "appearance": "hidden",
+        "id": "5e68d166346759af",
+        "layout": {
+          "base_kind": "feshfesh",
+          "seed": 5081000,
+          "variant": "short_strip"
+        },
+        "layout_id": "2563a8dc4869",
+        "noise_repeat": 0,
+        "nominal": false,
+        "sensor_seed": 2831222170,
+        "world_block": "5081000"
+      },
+      "hidden_sha256": "01ab329c4d3266a59330b9fb73b00af744308a5332f7c9bc47ea45eaafd4c9a1",
+      "id": "5e68d166346759af",
+      "label": "short_strip:hidden",
+      "physical_sha256": "be5ec6877486b51781625f02cb55d704ab425d32d4ded60d9692f171c2dfba5c",
+      "recipe": "canonical",
+      "seed": 5081000,
+      "sensor_seed": 2831222170,
+      "world_block": "5081000"
+    },
+    {
+      "entry": {
+        "appearance": "visible",
+        "id": "83752d4e2822a9be",
+        "layout": {
+          "base_kind": "feshfesh",
+          "seed": 5081000,
+          "variant": "short_strip"
+        },
+        "layout_id": "2563a8dc4869",
+        "noise_repeat": 0,
+        "nominal": false,
+        "sensor_seed": 2831222170,
+        "world_block": "5081000"
+      },
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "id": "83752d4e2822a9be",
+      "label": "short_strip:visible",
+      "physical_sha256": "be5ec6877486b51781625f02cb55d704ab425d32d4ded60d9692f171c2dfba5c",
+      "recipe": "canonical",
+      "seed": 5081000,
+      "sensor_seed": 2831222170,
+      "world_block": "5081000"
+    },
+    {
+      "entry": {
+        "appearance": "hidden",
+        "id": "04ab58dbc000201b",
+        "layout": {
+          "base_kind": "feshfesh",
+          "seed": 5081000,
+          "variant": "large_patch"
+        },
+        "layout_id": "2dbfe58a6dff",
+        "noise_repeat": 0,
+        "nominal": false,
+        "sensor_seed": 3150517682,
+        "world_block": "5081000"
+      },
+      "hidden_sha256": "b62a7778bd8ff34934634a9a0c8b25c9d99a440d1cf6d69c123867007928795f",
+      "id": "04ab58dbc000201b",
+      "label": "large_patch:hidden",
+      "physical_sha256": "c867c364e9bc19233a0f838d45513d128927d24f927b345b12e575ed18d8854f",
+      "recipe": "canonical",
+      "seed": 5081000,
+      "sensor_seed": 3150517682,
+      "world_block": "5081000"
+    },
+    {
+      "entry": {
+        "appearance": "visible",
+        "id": "b590a4fd8b65bfe0",
+        "layout": {
+          "base_kind": "feshfesh",
+          "seed": 5081000,
+          "variant": "large_patch"
+        },
+        "layout_id": "2dbfe58a6dff",
+        "noise_repeat": 0,
+        "nominal": false,
+        "sensor_seed": 3150517682,
+        "world_block": "5081000"
+      },
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "id": "b590a4fd8b65bfe0",
+      "label": "large_patch:visible",
+      "physical_sha256": "c867c364e9bc19233a0f838d45513d128927d24f927b345b12e575ed18d8854f",
+      "recipe": "canonical",
+      "seed": 5081000,
+      "sensor_seed": 3150517682,
+      "world_block": "5081000"
+    },
+    {
+      "entry": {
+        "appearance": "visible",
+        "id": "9390fd364116264c",
+        "layout": {
+          "base_kind": "feshfesh",
+          "seed": 5081001,
+          "variant": "nominal"
+        },
+        "layout_id": "ffc14ac0b96d",
+        "noise_repeat": 0,
+        "nominal": true,
+        "sensor_seed": 2204105081,
+        "world_block": "5081001"
+      },
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "id": "9390fd364116264c",
+      "label": "nominal:visible",
+      "physical_sha256": "83b56232187db1cf9ce85db225808223b70da9f7630cdb63da1d4420ddc2e77f",
+      "recipe": "canonical",
+      "seed": 5081001,
+      "sensor_seed": 2204105081,
+      "world_block": "5081001"
+    },
+    {
+      "entry": {
+        "appearance": "hidden",
+        "id": "e2e144c11c46b6b3",
+        "layout": {
+          "base_kind": "feshfesh",
+          "seed": 5081001,
+          "variant": "short_strip"
+        },
+        "layout_id": "926c1a2b7c7e",
+        "noise_repeat": 0,
+        "nominal": false,
+        "sensor_seed": 2140738173,
+        "world_block": "5081001"
+      },
+      "hidden_sha256": "01ab329c4d3266a59330b9fb73b00af744308a5332f7c9bc47ea45eaafd4c9a1",
+      "id": "e2e144c11c46b6b3",
+      "label": "short_strip:hidden",
+      "physical_sha256": "db29d14d8cdd00c9de34731a90c7c60d175d2bf6308bb28d3a957b0b5f52706d",
+      "recipe": "canonical",
+      "seed": 5081001,
+      "sensor_seed": 2140738173,
+      "world_block": "5081001"
+    },
+    {
+      "entry": {
+        "appearance": "visible",
+        "id": "7f3a43ff538174db",
+        "layout": {
+          "base_kind": "feshfesh",
+          "seed": 5081001,
+          "variant": "short_strip"
+        },
+        "layout_id": "926c1a2b7c7e",
+        "noise_repeat": 0,
+        "nominal": false,
+        "sensor_seed": 2140738173,
+        "world_block": "5081001"
+      },
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "id": "7f3a43ff538174db",
+      "label": "short_strip:visible",
+      "physical_sha256": "db29d14d8cdd00c9de34731a90c7c60d175d2bf6308bb28d3a957b0b5f52706d",
+      "recipe": "canonical",
+      "seed": 5081001,
+      "sensor_seed": 2140738173,
+      "world_block": "5081001"
+    },
+    {
+      "entry": {
+        "appearance": "hidden",
+        "id": "792192762d414222",
+        "layout": {
+          "base_kind": "feshfesh",
+          "seed": 5081001,
+          "variant": "large_patch"
+        },
+        "layout_id": "4a8ad951c65c",
+        "noise_repeat": 0,
+        "nominal": false,
+        "sensor_seed": 822746686,
+        "world_block": "5081001"
+      },
+      "hidden_sha256": "2ff5809c877e5df5b119c80f19dfc83573ce579d5aef1600e0f3f807d8ab8be4",
+      "id": "792192762d414222",
+      "label": "large_patch:hidden",
+      "physical_sha256": "6cfd362d1058fbe9901e143c622ac68516c45bbd9300e747f9ee855f7bcbc1a2",
+      "recipe": "canonical",
+      "seed": 5081001,
+      "sensor_seed": 822746686,
+      "world_block": "5081001"
+    },
+    {
+      "entry": {
+        "appearance": "visible",
+        "id": "b7c77cba008f9bdd",
+        "layout": {
+          "base_kind": "feshfesh",
+          "seed": 5081001,
+          "variant": "large_patch"
+        },
+        "layout_id": "4a8ad951c65c",
+        "noise_repeat": 0,
+        "nominal": false,
+        "sensor_seed": 822746686,
+        "world_block": "5081001"
+      },
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "id": "b7c77cba008f9bdd",
+      "label": "large_patch:visible",
+      "physical_sha256": "6cfd362d1058fbe9901e143c622ac68516c45bbd9300e747f9ee855f7bcbc1a2",
+      "recipe": "canonical",
+      "seed": 5081001,
+      "sensor_seed": 822746686,
+      "world_block": "5081001"
+    },
+    {
+      "family": "firm_crest",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "id": "9c405950698c8ec6",
+      "label": "stress:firm_crest",
+      "physical_sha256": "6309aefe4a1389862c6be7e7dfdfb68bf6441b051895200654f91b0a7c9fc3a5",
+      "recipe": "stress",
+      "seed": 5081000,
+      "sensor_seed": 201941917,
+      "world_block": "5081000"
+    },
+    {
+      "family": "mild_shortcut",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "id": "210bae092b350185",
+      "label": "stress:mild_shortcut",
+      "physical_sha256": "885dc6cf70e3a57f29d436a656a92e44220649ad917e0e961e261e9ea4c20004",
+      "recipe": "stress",
+      "seed": 5081000,
+      "sensor_seed": 2366991284,
+      "world_block": "5081000"
+    },
+    {
+      "family": "severe_hidden",
+      "hidden_sha256": "b62a7778bd8ff34934634a9a0c8b25c9d99a440d1cf6d69c123867007928795f",
+      "id": "3fac07ebd779322d",
+      "label": "stress:severe_hidden",
+      "physical_sha256": "c867c364e9bc19233a0f838d45513d128927d24f927b345b12e575ed18d8854f",
+      "recipe": "stress",
+      "seed": 5081000,
+      "sensor_seed": 1491579495,
+      "world_block": "5081000"
+    },
+    {
+      "family": "heterogeneous",
+      "hidden_sha256": "2d0af9e8c366ef24a3403e8e81a9ab5f5040a5bbaaa308c769df49296b8b054f",
+      "id": "9d95a132e247124f",
+      "label": "stress:heterogeneous",
+      "physical_sha256": "2a357a9a61d064fd4b83e8f3f759bb0037a72d0b45be755e3d4288354cb77fad",
+      "recipe": "stress",
+      "seed": 5081000,
+      "sensor_seed": 4114658225,
+      "world_block": "5081000"
+    },
+    {
+      "family": "offset_core",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "id": "a82a2ccf00494aec",
+      "label": "stress:offset_core",
+      "physical_sha256": "798e157ce53763e8afac310a51900637e615f1f3cfc2b402465142181c57d8a1",
+      "recipe": "stress",
+      "seed": 5081000,
+      "sensor_seed": 891385692,
+      "world_block": "5081000"
+    },
+    {
+      "family": "u_turn",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "id": "59a368f305e9a8d5",
+      "label": "stress:u_turn",
+      "physical_sha256": "bcb35fc70a6555dce71d84cbcc30c73b4f01d583a3694b3484520ac806e02f41",
+      "recipe": "stress",
+      "seed": 5081000,
+      "sensor_seed": 3864449247,
+      "world_block": "5081000"
+    },
+    {
+      "family": "firm_crest",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "id": "60ea999daf365b03",
+      "label": "stress:firm_crest",
+      "physical_sha256": "7d390239a25fc18aaec755207cf7894edcf063bd5cd57ec1c4113e215951e392",
+      "recipe": "stress",
+      "seed": 5081001,
+      "sensor_seed": 2864217363,
+      "world_block": "5081001"
+    },
+    {
+      "family": "mild_shortcut",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "id": "9fad253c79fc1007",
+      "label": "stress:mild_shortcut",
+      "physical_sha256": "9e0eb598a0ef01ebab7ea5a066641229f95ef2b58e9d4520c9cb2455662a9ca0",
+      "recipe": "stress",
+      "seed": 5081001,
+      "sensor_seed": 2783848863,
+      "world_block": "5081001"
+    },
+    {
+      "family": "severe_hidden",
+      "hidden_sha256": "2ff5809c877e5df5b119c80f19dfc83573ce579d5aef1600e0f3f807d8ab8be4",
+      "id": "111c04be436ec978",
+      "label": "stress:severe_hidden",
+      "physical_sha256": "6cfd362d1058fbe9901e143c622ac68516c45bbd9300e747f9ee855f7bcbc1a2",
+      "recipe": "stress",
+      "seed": 5081001,
+      "sensor_seed": 2650349144,
+      "world_block": "5081001"
+    },
+    {
+      "family": "heterogeneous",
+      "hidden_sha256": "2d0af9e8c366ef24a3403e8e81a9ab5f5040a5bbaaa308c769df49296b8b054f",
+      "id": "bca261bf83ee4f8b",
+      "label": "stress:heterogeneous",
+      "physical_sha256": "d7d9096b4edf8fc5dd5aacb8bfee6fecbd2935841be9522590779b3df97a67df",
+      "recipe": "stress",
+      "seed": 5081001,
+      "sensor_seed": 1918030839,
+      "world_block": "5081001"
+    },
+    {
+      "family": "offset_core",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "id": "9b5c00ae81e8b148",
+      "label": "stress:offset_core",
+      "physical_sha256": "744f2eb1b7d2cc769f78804cc93c8266b869754eb8b269f12e91266a79235484",
+      "recipe": "stress",
+      "seed": 5081001,
+      "sensor_seed": 2263892581,
+      "world_block": "5081001"
+    },
+    {
+      "family": "u_turn",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+      "id": "e83797af61d26b20",
+      "label": "stress:u_turn",
+      "physical_sha256": "de022c79dd70c3f076849f97bd1385fbee88ad7fadf520916f4458e15411c94b",
+      "recipe": "stress",
+      "seed": 5081001,
+      "sensor_seed": 2386770330,
+      "world_block": "5081001"
+    },
+    {
+      "recipe": "selective_ladder",
+      "family": "mild_narrow",
+      "label": "ladder:mild_narrow",
+      "seed": 5081000,
+      "world_block": "5081000",
+      "id": "20e3b895273e701c",
+      "sensor_seed": 1792624660,
+      "physical_sha256": "c316325a17995629a881624aedfbeacd1a23abfe78ad823cf109474ce70d496a",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830"
+    },
+    {
+      "recipe": "selective_ladder",
+      "family": "mild_wide",
+      "label": "ladder:mild_wide",
+      "seed": 5081000,
+      "world_block": "5081000",
+      "id": "5258593f741e110e",
+      "sensor_seed": 3324046251,
+      "physical_sha256": "4ce9b22945307a2e3104a7ef8916d1261730875c0f4a6028f220306d7be93452",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830"
+    },
+    {
+      "recipe": "selective_ladder",
+      "family": "mild_hidden",
+      "label": "ladder:mild_hidden",
+      "seed": 5081000,
+      "world_block": "5081000",
+      "id": "e9fdd14977349c3c",
+      "sensor_seed": 1929631986,
+      "physical_sha256": "13dbeb5f22ad452a84ad0a8838b66feb834a9683e3c6665152b4880ae0a5e971",
+      "hidden_sha256": "166032e1541c6017acbb4f11417a3851ae88be34a57877af91efbfd3ace1c54e"
+    },
+    {
+      "recipe": "selective_ladder",
+      "family": "moderate_narrow",
+      "label": "ladder:moderate_narrow",
+      "seed": 5081000,
+      "world_block": "5081000",
+      "id": "0ef80ef4f5bb1ac7",
+      "sensor_seed": 3112068812,
+      "physical_sha256": "1528467491abec09ce994ab2876da818f76fd70d47dab69058e500fe6c6bab93",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830"
+    },
+    {
+      "recipe": "selective_ladder",
+      "family": "severe_visible",
+      "label": "ladder:severe_visible",
+      "seed": 5081000,
+      "world_block": "5081000",
+      "id": "83bb2d67f7224aa2",
+      "sensor_seed": 248049838,
+      "physical_sha256": "678a964ca9453e3e5d5530b55685ebb7a261d83a8d87f857b163f001e136de60",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830"
+    },
+    {
+      "recipe": "selective_ladder",
+      "family": "severe_hidden",
+      "label": "ladder:severe_hidden",
+      "seed": 5081000,
+      "world_block": "5081000",
+      "id": "a9c5bdd05bb7fbdd",
+      "sensor_seed": 2944776539,
+      "physical_sha256": "678a964ca9453e3e5d5530b55685ebb7a261d83a8d87f857b163f001e136de60",
+      "hidden_sha256": "e3b203dbaf2b23716cd0a01e8843e011ed33ce0e2756db8fd01c712ecf1a71c8"
+    },
+    {
+      "recipe": "selective_ladder",
+      "family": "mild_narrow",
+      "label": "ladder:mild_narrow",
+      "seed": 5081001,
+      "world_block": "5081001",
+      "id": "1bf54de98ed38b2c",
+      "sensor_seed": 866288007,
+      "physical_sha256": "099223761c7531b1b23bcba4559a2778aee97af3b6549190db9af3cd6a35210d",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830"
+    },
+    {
+      "recipe": "selective_ladder",
+      "family": "mild_wide",
+      "label": "ladder:mild_wide",
+      "seed": 5081001,
+      "world_block": "5081001",
+      "id": "eacf8bdbc6e62795",
+      "sensor_seed": 751833218,
+      "physical_sha256": "e9d3da8b135f5f56eea24d980718d049a0a07c50b18ecb37a474f26382f7d467",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830"
+    },
+    {
+      "recipe": "selective_ladder",
+      "family": "mild_hidden",
+      "label": "ladder:mild_hidden",
+      "seed": 5081001,
+      "world_block": "5081001",
+      "id": "6ed1c54261559ee1",
+      "sensor_seed": 3353407584,
+      "physical_sha256": "59409ef440d5612187bf8897a90099fb4587e04d32638c9874979552737d1a21",
+      "hidden_sha256": "4eda2a6e1afb4c5b49290e3c1f1d85db8289508bd8034c7d6351d784ea3ec19b"
+    },
+    {
+      "recipe": "selective_ladder",
+      "family": "moderate_narrow",
+      "label": "ladder:moderate_narrow",
+      "seed": 5081001,
+      "world_block": "5081001",
+      "id": "bd92c992b0ae01ca",
+      "sensor_seed": 3101066558,
+      "physical_sha256": "7aba406fde7264630d9b645c39c5f82c3b431751549c86f24a586bfac2420ebe",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830"
+    },
+    {
+      "recipe": "selective_ladder",
+      "family": "severe_visible",
+      "label": "ladder:severe_visible",
+      "seed": 5081001,
+      "world_block": "5081001",
+      "id": "316f308cd92b3467",
+      "sensor_seed": 976899091,
+      "physical_sha256": "0e82900fdf3c4a14f8db0355d405e8e05758472a034c3a0e974357d53aa7ed96",
+      "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830"
+    },
+    {
+      "recipe": "selective_ladder",
+      "family": "severe_hidden",
+      "label": "ladder:severe_hidden",
+      "seed": 5081001,
+      "world_block": "5081001",
+      "id": "75f81974fa6c7bf7",
+      "sensor_seed": 2743294667,
+      "physical_sha256": "0e82900fdf3c4a14f8db0355d405e8e05758472a034c3a0e974357d53aa7ed96",
+      "hidden_sha256": "e3746fa07af978f543443b31bfe28229bc8b064cd834f3295d7f1a575b3c7497"
+    }
+  ],
+  "arms": [
+    "hybrid_pp"
+  ],
+  "jobs": [
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "entry": {
+          "appearance": "visible",
+          "id": "e67a493911ee8b13",
+          "layout": {
+            "base_kind": "feshfesh",
+            "seed": 5081000,
+            "variant": "nominal"
+          },
+          "layout_id": "a9c9bb29d7bb",
+          "noise_repeat": 0,
+          "nominal": true,
+          "sensor_seed": 574058830,
+          "world_block": "5081000"
+        },
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "id": "e67a493911ee8b13",
+        "label": "nominal:visible",
+        "physical_sha256": "a8ababae11c3bafc0eacdd02a7054ee153ae8109fba21b2b91f64aa3e9a5d7d8",
+        "recipe": "canonical",
+        "seed": 5081000,
+        "sensor_seed": 574058830,
+        "world_block": "5081000"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "entry": {
+          "appearance": "hidden",
+          "id": "5e68d166346759af",
+          "layout": {
+            "base_kind": "feshfesh",
+            "seed": 5081000,
+            "variant": "short_strip"
+          },
+          "layout_id": "2563a8dc4869",
+          "noise_repeat": 0,
+          "nominal": false,
+          "sensor_seed": 2831222170,
+          "world_block": "5081000"
+        },
+        "hidden_sha256": "01ab329c4d3266a59330b9fb73b00af744308a5332f7c9bc47ea45eaafd4c9a1",
+        "id": "5e68d166346759af",
+        "label": "short_strip:hidden",
+        "physical_sha256": "be5ec6877486b51781625f02cb55d704ab425d32d4ded60d9692f171c2dfba5c",
+        "recipe": "canonical",
+        "seed": 5081000,
+        "sensor_seed": 2831222170,
+        "world_block": "5081000"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "entry": {
+          "appearance": "visible",
+          "id": "83752d4e2822a9be",
+          "layout": {
+            "base_kind": "feshfesh",
+            "seed": 5081000,
+            "variant": "short_strip"
+          },
+          "layout_id": "2563a8dc4869",
+          "noise_repeat": 0,
+          "nominal": false,
+          "sensor_seed": 2831222170,
+          "world_block": "5081000"
+        },
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "id": "83752d4e2822a9be",
+        "label": "short_strip:visible",
+        "physical_sha256": "be5ec6877486b51781625f02cb55d704ab425d32d4ded60d9692f171c2dfba5c",
+        "recipe": "canonical",
+        "seed": 5081000,
+        "sensor_seed": 2831222170,
+        "world_block": "5081000"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "entry": {
+          "appearance": "hidden",
+          "id": "04ab58dbc000201b",
+          "layout": {
+            "base_kind": "feshfesh",
+            "seed": 5081000,
+            "variant": "large_patch"
+          },
+          "layout_id": "2dbfe58a6dff",
+          "noise_repeat": 0,
+          "nominal": false,
+          "sensor_seed": 3150517682,
+          "world_block": "5081000"
+        },
+        "hidden_sha256": "b62a7778bd8ff34934634a9a0c8b25c9d99a440d1cf6d69c123867007928795f",
+        "id": "04ab58dbc000201b",
+        "label": "large_patch:hidden",
+        "physical_sha256": "c867c364e9bc19233a0f838d45513d128927d24f927b345b12e575ed18d8854f",
+        "recipe": "canonical",
+        "seed": 5081000,
+        "sensor_seed": 3150517682,
+        "world_block": "5081000"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "entry": {
+          "appearance": "visible",
+          "id": "b590a4fd8b65bfe0",
+          "layout": {
+            "base_kind": "feshfesh",
+            "seed": 5081000,
+            "variant": "large_patch"
+          },
+          "layout_id": "2dbfe58a6dff",
+          "noise_repeat": 0,
+          "nominal": false,
+          "sensor_seed": 3150517682,
+          "world_block": "5081000"
+        },
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "id": "b590a4fd8b65bfe0",
+        "label": "large_patch:visible",
+        "physical_sha256": "c867c364e9bc19233a0f838d45513d128927d24f927b345b12e575ed18d8854f",
+        "recipe": "canonical",
+        "seed": 5081000,
+        "sensor_seed": 3150517682,
+        "world_block": "5081000"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "entry": {
+          "appearance": "visible",
+          "id": "9390fd364116264c",
+          "layout": {
+            "base_kind": "feshfesh",
+            "seed": 5081001,
+            "variant": "nominal"
+          },
+          "layout_id": "ffc14ac0b96d",
+          "noise_repeat": 0,
+          "nominal": true,
+          "sensor_seed": 2204105081,
+          "world_block": "5081001"
+        },
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "id": "9390fd364116264c",
+        "label": "nominal:visible",
+        "physical_sha256": "83b56232187db1cf9ce85db225808223b70da9f7630cdb63da1d4420ddc2e77f",
+        "recipe": "canonical",
+        "seed": 5081001,
+        "sensor_seed": 2204105081,
+        "world_block": "5081001"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "entry": {
+          "appearance": "hidden",
+          "id": "e2e144c11c46b6b3",
+          "layout": {
+            "base_kind": "feshfesh",
+            "seed": 5081001,
+            "variant": "short_strip"
+          },
+          "layout_id": "926c1a2b7c7e",
+          "noise_repeat": 0,
+          "nominal": false,
+          "sensor_seed": 2140738173,
+          "world_block": "5081001"
+        },
+        "hidden_sha256": "01ab329c4d3266a59330b9fb73b00af744308a5332f7c9bc47ea45eaafd4c9a1",
+        "id": "e2e144c11c46b6b3",
+        "label": "short_strip:hidden",
+        "physical_sha256": "db29d14d8cdd00c9de34731a90c7c60d175d2bf6308bb28d3a957b0b5f52706d",
+        "recipe": "canonical",
+        "seed": 5081001,
+        "sensor_seed": 2140738173,
+        "world_block": "5081001"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "entry": {
+          "appearance": "visible",
+          "id": "7f3a43ff538174db",
+          "layout": {
+            "base_kind": "feshfesh",
+            "seed": 5081001,
+            "variant": "short_strip"
+          },
+          "layout_id": "926c1a2b7c7e",
+          "noise_repeat": 0,
+          "nominal": false,
+          "sensor_seed": 2140738173,
+          "world_block": "5081001"
+        },
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "id": "7f3a43ff538174db",
+        "label": "short_strip:visible",
+        "physical_sha256": "db29d14d8cdd00c9de34731a90c7c60d175d2bf6308bb28d3a957b0b5f52706d",
+        "recipe": "canonical",
+        "seed": 5081001,
+        "sensor_seed": 2140738173,
+        "world_block": "5081001"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "entry": {
+          "appearance": "hidden",
+          "id": "792192762d414222",
+          "layout": {
+            "base_kind": "feshfesh",
+            "seed": 5081001,
+            "variant": "large_patch"
+          },
+          "layout_id": "4a8ad951c65c",
+          "noise_repeat": 0,
+          "nominal": false,
+          "sensor_seed": 822746686,
+          "world_block": "5081001"
+        },
+        "hidden_sha256": "2ff5809c877e5df5b119c80f19dfc83573ce579d5aef1600e0f3f807d8ab8be4",
+        "id": "792192762d414222",
+        "label": "large_patch:hidden",
+        "physical_sha256": "6cfd362d1058fbe9901e143c622ac68516c45bbd9300e747f9ee855f7bcbc1a2",
+        "recipe": "canonical",
+        "seed": 5081001,
+        "sensor_seed": 822746686,
+        "world_block": "5081001"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "entry": {
+          "appearance": "visible",
+          "id": "b7c77cba008f9bdd",
+          "layout": {
+            "base_kind": "feshfesh",
+            "seed": 5081001,
+            "variant": "large_patch"
+          },
+          "layout_id": "4a8ad951c65c",
+          "noise_repeat": 0,
+          "nominal": false,
+          "sensor_seed": 822746686,
+          "world_block": "5081001"
+        },
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "id": "b7c77cba008f9bdd",
+        "label": "large_patch:visible",
+        "physical_sha256": "6cfd362d1058fbe9901e143c622ac68516c45bbd9300e747f9ee855f7bcbc1a2",
+        "recipe": "canonical",
+        "seed": 5081001,
+        "sensor_seed": 822746686,
+        "world_block": "5081001"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "family": "firm_crest",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "id": "9c405950698c8ec6",
+        "label": "stress:firm_crest",
+        "physical_sha256": "6309aefe4a1389862c6be7e7dfdfb68bf6441b051895200654f91b0a7c9fc3a5",
+        "recipe": "stress",
+        "seed": 5081000,
+        "sensor_seed": 201941917,
+        "world_block": "5081000"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "family": "mild_shortcut",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "id": "210bae092b350185",
+        "label": "stress:mild_shortcut",
+        "physical_sha256": "885dc6cf70e3a57f29d436a656a92e44220649ad917e0e961e261e9ea4c20004",
+        "recipe": "stress",
+        "seed": 5081000,
+        "sensor_seed": 2366991284,
+        "world_block": "5081000"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "family": "severe_hidden",
+        "hidden_sha256": "b62a7778bd8ff34934634a9a0c8b25c9d99a440d1cf6d69c123867007928795f",
+        "id": "3fac07ebd779322d",
+        "label": "stress:severe_hidden",
+        "physical_sha256": "c867c364e9bc19233a0f838d45513d128927d24f927b345b12e575ed18d8854f",
+        "recipe": "stress",
+        "seed": 5081000,
+        "sensor_seed": 1491579495,
+        "world_block": "5081000"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "family": "heterogeneous",
+        "hidden_sha256": "2d0af9e8c366ef24a3403e8e81a9ab5f5040a5bbaaa308c769df49296b8b054f",
+        "id": "9d95a132e247124f",
+        "label": "stress:heterogeneous",
+        "physical_sha256": "2a357a9a61d064fd4b83e8f3f759bb0037a72d0b45be755e3d4288354cb77fad",
+        "recipe": "stress",
+        "seed": 5081000,
+        "sensor_seed": 4114658225,
+        "world_block": "5081000"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "family": "offset_core",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "id": "a82a2ccf00494aec",
+        "label": "stress:offset_core",
+        "physical_sha256": "798e157ce53763e8afac310a51900637e615f1f3cfc2b402465142181c57d8a1",
+        "recipe": "stress",
+        "seed": 5081000,
+        "sensor_seed": 891385692,
+        "world_block": "5081000"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "family": "u_turn",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "id": "59a368f305e9a8d5",
+        "label": "stress:u_turn",
+        "physical_sha256": "bcb35fc70a6555dce71d84cbcc30c73b4f01d583a3694b3484520ac806e02f41",
+        "recipe": "stress",
+        "seed": 5081000,
+        "sensor_seed": 3864449247,
+        "world_block": "5081000"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "family": "firm_crest",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "id": "60ea999daf365b03",
+        "label": "stress:firm_crest",
+        "physical_sha256": "7d390239a25fc18aaec755207cf7894edcf063bd5cd57ec1c4113e215951e392",
+        "recipe": "stress",
+        "seed": 5081001,
+        "sensor_seed": 2864217363,
+        "world_block": "5081001"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "family": "mild_shortcut",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "id": "9fad253c79fc1007",
+        "label": "stress:mild_shortcut",
+        "physical_sha256": "9e0eb598a0ef01ebab7ea5a066641229f95ef2b58e9d4520c9cb2455662a9ca0",
+        "recipe": "stress",
+        "seed": 5081001,
+        "sensor_seed": 2783848863,
+        "world_block": "5081001"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "family": "severe_hidden",
+        "hidden_sha256": "2ff5809c877e5df5b119c80f19dfc83573ce579d5aef1600e0f3f807d8ab8be4",
+        "id": "111c04be436ec978",
+        "label": "stress:severe_hidden",
+        "physical_sha256": "6cfd362d1058fbe9901e143c622ac68516c45bbd9300e747f9ee855f7bcbc1a2",
+        "recipe": "stress",
+        "seed": 5081001,
+        "sensor_seed": 2650349144,
+        "world_block": "5081001"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "family": "heterogeneous",
+        "hidden_sha256": "2d0af9e8c366ef24a3403e8e81a9ab5f5040a5bbaaa308c769df49296b8b054f",
+        "id": "bca261bf83ee4f8b",
+        "label": "stress:heterogeneous",
+        "physical_sha256": "d7d9096b4edf8fc5dd5aacb8bfee6fecbd2935841be9522590779b3df97a67df",
+        "recipe": "stress",
+        "seed": 5081001,
+        "sensor_seed": 1918030839,
+        "world_block": "5081001"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "family": "offset_core",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "id": "9b5c00ae81e8b148",
+        "label": "stress:offset_core",
+        "physical_sha256": "744f2eb1b7d2cc769f78804cc93c8266b869754eb8b269f12e91266a79235484",
+        "recipe": "stress",
+        "seed": 5081001,
+        "sensor_seed": 2263892581,
+        "world_block": "5081001"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "family": "u_turn",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830",
+        "id": "e83797af61d26b20",
+        "label": "stress:u_turn",
+        "physical_sha256": "de022c79dd70c3f076849f97bd1385fbee88ad7fadf520916f4458e15411c94b",
+        "recipe": "stress",
+        "seed": 5081001,
+        "sensor_seed": 2386770330,
+        "world_block": "5081001"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "recipe": "selective_ladder",
+        "family": "mild_narrow",
+        "label": "ladder:mild_narrow",
+        "seed": 5081000,
+        "world_block": "5081000",
+        "id": "20e3b895273e701c",
+        "sensor_seed": 1792624660,
+        "physical_sha256": "c316325a17995629a881624aedfbeacd1a23abfe78ad823cf109474ce70d496a",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "recipe": "selective_ladder",
+        "family": "mild_wide",
+        "label": "ladder:mild_wide",
+        "seed": 5081000,
+        "world_block": "5081000",
+        "id": "5258593f741e110e",
+        "sensor_seed": 3324046251,
+        "physical_sha256": "4ce9b22945307a2e3104a7ef8916d1261730875c0f4a6028f220306d7be93452",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "recipe": "selective_ladder",
+        "family": "mild_hidden",
+        "label": "ladder:mild_hidden",
+        "seed": 5081000,
+        "world_block": "5081000",
+        "id": "e9fdd14977349c3c",
+        "sensor_seed": 1929631986,
+        "physical_sha256": "13dbeb5f22ad452a84ad0a8838b66feb834a9683e3c6665152b4880ae0a5e971",
+        "hidden_sha256": "166032e1541c6017acbb4f11417a3851ae88be34a57877af91efbfd3ace1c54e"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "recipe": "selective_ladder",
+        "family": "moderate_narrow",
+        "label": "ladder:moderate_narrow",
+        "seed": 5081000,
+        "world_block": "5081000",
+        "id": "0ef80ef4f5bb1ac7",
+        "sensor_seed": 3112068812,
+        "physical_sha256": "1528467491abec09ce994ab2876da818f76fd70d47dab69058e500fe6c6bab93",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "recipe": "selective_ladder",
+        "family": "severe_visible",
+        "label": "ladder:severe_visible",
+        "seed": 5081000,
+        "world_block": "5081000",
+        "id": "83bb2d67f7224aa2",
+        "sensor_seed": 248049838,
+        "physical_sha256": "678a964ca9453e3e5d5530b55685ebb7a261d83a8d87f857b163f001e136de60",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "recipe": "selective_ladder",
+        "family": "severe_hidden",
+        "label": "ladder:severe_hidden",
+        "seed": 5081000,
+        "world_block": "5081000",
+        "id": "a9c5bdd05bb7fbdd",
+        "sensor_seed": 2944776539,
+        "physical_sha256": "678a964ca9453e3e5d5530b55685ebb7a261d83a8d87f857b163f001e136de60",
+        "hidden_sha256": "e3b203dbaf2b23716cd0a01e8843e011ed33ce0e2756db8fd01c712ecf1a71c8"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "recipe": "selective_ladder",
+        "family": "mild_narrow",
+        "label": "ladder:mild_narrow",
+        "seed": 5081001,
+        "world_block": "5081001",
+        "id": "1bf54de98ed38b2c",
+        "sensor_seed": 866288007,
+        "physical_sha256": "099223761c7531b1b23bcba4559a2778aee97af3b6549190db9af3cd6a35210d",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "recipe": "selective_ladder",
+        "family": "mild_wide",
+        "label": "ladder:mild_wide",
+        "seed": 5081001,
+        "world_block": "5081001",
+        "id": "eacf8bdbc6e62795",
+        "sensor_seed": 751833218,
+        "physical_sha256": "e9d3da8b135f5f56eea24d980718d049a0a07c50b18ecb37a474f26382f7d467",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "recipe": "selective_ladder",
+        "family": "mild_hidden",
+        "label": "ladder:mild_hidden",
+        "seed": 5081001,
+        "world_block": "5081001",
+        "id": "6ed1c54261559ee1",
+        "sensor_seed": 3353407584,
+        "physical_sha256": "59409ef440d5612187bf8897a90099fb4587e04d32638c9874979552737d1a21",
+        "hidden_sha256": "4eda2a6e1afb4c5b49290e3c1f1d85db8289508bd8034c7d6351d784ea3ec19b"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "recipe": "selective_ladder",
+        "family": "moderate_narrow",
+        "label": "ladder:moderate_narrow",
+        "seed": 5081001,
+        "world_block": "5081001",
+        "id": "bd92c992b0ae01ca",
+        "sensor_seed": 3101066558,
+        "physical_sha256": "7aba406fde7264630d9b645c39c5f82c3b431751549c86f24a586bfac2420ebe",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "recipe": "selective_ladder",
+        "family": "severe_visible",
+        "label": "ladder:severe_visible",
+        "seed": 5081001,
+        "world_block": "5081001",
+        "id": "316f308cd92b3467",
+        "sensor_seed": 976899091,
+        "physical_sha256": "0e82900fdf3c4a14f8db0355d405e8e05758472a034c3a0e974357d53aa7ed96",
+        "hidden_sha256": "45133ea7dd125d0bf24afcd6c293f0a448c8b386fe2da95842f126e5bd658830"
+      }
+    },
+    {
+      "arm": "hybrid_pp",
+      "case": {
+        "recipe": "selective_ladder",
+        "family": "severe_hidden",
+        "label": "ladder:severe_hidden",
+        "seed": 5081001,
+        "world_block": "5081001",
+        "id": "75f81974fa6c7bf7",
+        "sensor_seed": 2743294667,
+        "physical_sha256": "0e82900fdf3c4a14f8db0355d405e8e05758472a034c3a0e974357d53aa7ed96",
+        "hidden_sha256": "e3746fa07af978f543443b31bfe28229bc8b064cd834f3295d7f1a575b3c7497"
+      }
+    }
+  ],
+  "study_notes": "Selective continuation development; fixed physics/evaluator",
+  "id": "6e7d35f3a776616e6a6b"
+}

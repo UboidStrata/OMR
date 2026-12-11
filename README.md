@@ -1,45 +1,34 @@
-# OMR
+# OMR · Slip-aware off-road navigation
 
-**OMR** studies off-road assumption monitoring and response. It is a research simulator for off-road navigation under uncertain terrain. A simulated Husky uses range, terrain-appearance, attitude, and wheel-slip observations to track a planned route. It can continue, revise the route, or return to an earlier decision point when the assumptions behind that route break down.
+OMR (Online Monitoring, Reverting and Revising) is a PyBullet research simulator for a Husky-class rover. It estimates terrain support from synthetic range, appearance and wheel-slip observations. It can continue its route, plan from its current position, return to a previously reached waypoint, or recover traction with a bounded physical retreat.
 
-OMR runs headless in PyBullet. The same engine supports navigation, matched comparisons, terrain scouting, and optional traction experiments.
+This project includes 60 sand maps, several navigation profiles, persistent terrain mapping across drives, and tools for plotting distance and mechanical wheel work. [Project website](https://uboidstrata.github.io/OMR-research/)
 
-## Quickstart
+## Try one mission
 
-From the repository root on Linux or Ubuntu WSL, use Python 3.11 and [uv](https://docs.astral.sh/uv/).
+From this repository's root on Linux or Ubuntu WSL, install Python 3.11 and [uv](https://docs.astral.sh/uv/), then run:
 
 ```bash
 uv sync --locked --python 3.11
-uv run --locked python -m omr mission --list
-uv run --locked python -m omr run --kind feshfesh --seed 101 --out results/first-run
+uv run --locked python -m omr terrain-bank --check --all
+uv run --locked python -m omr terrain-bank --maps L4_03 --out results/first-drive
 ```
 
-The mission list runs zero simulations. The last command attempts one mission and writes the outcome to `results/first-run_summary.json`. A mission that fails to reach its goal is a valid result and returns exit code 1. Use a fresh output prefix for each independent run.
+The check validates all 60 maps without launching the simulator. The last command runs one Graded Continue mission. Open `results/first-drive/mission_results.csv` for the outcome, or add `--videos` to render a trajectory replay with FFmpeg. Use a fresh output directory when changing profiles, maps or seed.
 
-For the Combined Escape candidate, see the [test guide](docs/COMBINED_ESCAPE.md).
+## Pick a workflow
 
-## What you can do
+| Task | Command after `uv run --locked python -m omr` |
+| --- | --- |
+| List available commands | `--help` |
+| Run OMR-B on severe sand | `terrain-bank --profile omr_b --maps L3_01 --out results/severe` |
+| Run the four-pass profile | `escape heterogeneous-sweep --local-detours --out results/four-pass` |
+| Check the Level 1–4 roaming setup | `roam --stage check --limit 1 --out results/roam-check` |
+| Check the Level 5 held-out setup | `roam-level5 --check --limit 1 --out results/level5-check` |
+| Preview a matched OMR/Nav2 comparison | `nav2-bank --plan --maps L4_06 --out results/nav2-plan` |
 
-| Task | Command | Output |
-| --- | --- | --- |
-| Run an exact saved mission | `python -m omr mission --mission 0 --out results/saved-0` | Mission result and timing |
-| Record a demo | `python -m omr video --mission 0 --out results/saved-0.mp4` | Map, telemetry, and camera video |
-| Compare hypotheses on paired cases | `python -m omr compare --help` | Frozen case design, episode results, and paired summary |
-| Scout terrain and assess contact memory | `python -m omr profile --help` | Spatial contact profiles and paired deliveries |
-| Evaluate or tune policies | `python -m omr --help` | Benchmarks, diagnostics, calibration, and optional learning |
+Use the [run guide](docs/USAGE.md) for output files, simulation costs, test commands and optional ROS 2 setup. The [architecture notes](docs/ARCHITECTURE.md) explain the differences between route revision, physical recovery, contact profiling and across-mission learning.
 
-Use the project environment for these commands, for example `uv run --locked python -m omr compare --help`.
+The optional evidence package has the same code and docs plus the experiment records indexed in the [evidence guide](docs/EVIDENCE.md). Generated run outputs go under `results/`.
 
-## Learn more
-
-- [Using OMR](docs/USAGE.md) covers profiles, matched comparisons, and recording.
-- [Architecture](docs/ARCHITECTURE.md) describes data flow, model assumptions, and recovery.
-- [Reproducibility](docs/REPRODUCIBILITY.md) gives evidence boundaries and archive requirements.
-
-## Development
-
-```bash
-uv run --locked python -m unittest discover -s tests
-```
-
-The repository contains the active code, small configuration and test fixtures, and the robot assets. Private research artifacts include archived benchmark source, raw trajectories, and release records. The Husky description carries the Clearpath Robotics BSD notice in its URDF files. The supplied OMR source has no project-level license file.
+Developed at Khalifa University by Ali Al-Behadili, Tasneem Ahmad and Mohammed Alameri. The Husky URDF files include Clearpath Robotics notices. See [LICENSE](LICENSE).

@@ -1,0 +1,38 @@
+{
+  "overrides": {
+    "mobility_avoid_forward_m": 6.0,
+    "mobility_avoid_lateral_m": 3.0,
+    "patch_radius_m": 4.0,
+    "patch_decay_m": 2.0,
+    "corridor_length_m": 4.0,
+    "corridor_decay_m": 2.0,
+    "patch_update": "common",
+    "alarm_propagation": false,
+    "mobility_anchor_fallback_m": 1.5,
+    "mobility_max_backtrack_m": 12.0,
+    "mobility_max_returns": 5,
+    "h_map": 12.0,
+    "switch_margin_s": 5.0
+  },
+  "guard": {
+    "min_speed": 0.38,
+    "min_ratio": 0.38,
+    "min_progress": 0.35,
+    "max_ema": 0.6,
+    "max_raw": 0.72,
+    "trial_s": 1.1,
+    "trial_m": 1.4,
+    "rise": 0.09,
+    "ratio_drop": 0.13,
+    "speed_drop": 0.2,
+    "max_defer_s": 20.0,
+    "max_defer_m": 12.0
+  },
+  "strategy": "omr",
+  "controller": "hybrid_pp",
+  "legacy": null,
+  "local_contact": false,
+  "propagation": "common",
+  "share_map": true,
+  "drop_alarm": null
+}

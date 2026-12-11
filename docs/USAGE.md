@@ -1,69 +1,75 @@
-# Using OMR
+# Running OMR
 
-Run from the repository root after the [quickstart](../README.md#quickstart).
-The examples use the repository's `.venv/bin/python`.
+Run these commands from the repository root after `uv sync --locked --python 3.11`. Linux or Ubuntu WSL is the supported environment. Install FFmpeg if you want replays. Simulation runs headless by default. For offline checks on an installed environment, `python -m omr …` also works.
 
-## Select what changes in an experiment
+## Sand bank
 
-The default is the existing repaired OMR policy. A profile is a JSON override for the same engine.
-
-| Profile | Mechanism |
-| --- | --- |
-| `reference` | Repaired OMR reference configuration |
-| `hybrid_pursuit` | Native Pure Pursuit with a bounded, checked regulated fallback after a chord veto |
-| `selective_continuation` | Graded response to slip, permitting measured progress with caution |
-| `adaptive_recovery` | Return-anchor time estimates, firm reverse checkpoints, and bounded execution |
-| `forecast_observer` | Records predictions while leaving actuation and decisions to the reference |
-| `current_mobility` and `predictive_mobility` | Matched current-only and transition-aware forecasts with the same intervention options |
-| `matched_probe_cap` and `active_probe` | Same probe admission and speed cap, with forecast-dependent early exit in the active arm |
-
-Run a profile with `run --profile NAME`. `--cfg-file PATH` loads a JSON override directly, and `--cfg` applies final overrides. Use separate prefixes for independent runs.
+The bank has 12 maps per level. Levels 1–3 progress from mild to severe single patches. Level 4 mixes patch severities and shapes. Level 5 uses multiple dense hazards.
 
 ```bash
-PY=.venv/bin/python
-"$PY" -m omr run --profile forecast_observer --seed 101 --save-traces \
-  --out results/forecast-observer
+uv run --locked python -m omr terrain-bank --check --all
+uv run --locked python -m omr terrain-bank --maps L4_03 --out results/l4-graded --videos
+uv run --locked python -m omr terrain-bank --maps L4_03 --profile omr_b --out results/l4-omrb
 ```
 
-## Matched comparisons
+The last two commands make a two-mission comparison on the same map, endpoints and sensor seed. Graded Continue can keep moving through supported sand while measured speed and slip remain stable and its continuation budget allows it. OMR-B is a separate comparator and a useful starting point for severe Level 3. The bank also exposes `combined_escape`, `goal_directed` and `graded_goal`. The ordinary `run` and `escape` commands use the main OMR runtime.
 
-A design freezes world identity, separate sensor seeds, policies, profiles, physics, horizon, and source provenance. Design costs zero missions. To check observer passivity and compare current-only and transition-aware interventions on one saved terrain, the following design schedules **four missions**.
+Select maps with `--maps`, entire levels with `--levels`, or all 60 with `--all`. The map arrays stay fixed when changing `--seed`. Choose `--mode crossing` for endpoints whose direct segment intersects a patch, `random` for endpoint sampling without that constraint, or `mixed` for a combination. Repeat the same command to resume verified runs. Use a fresh directory for different settings.
+
+- `mission_results.csv` records one row per mission, including outcome, critical ticks, time, wheel work and distance.
+- `level_summary.csv` aggregates by terrain level and across the selected maps.
+- `missions/<map>/<profile>/` holds result, trace and checksum receipt. With `--videos` the rendered replay is under the map directory. `--camera` additionally captures and encodes the simulated chase view.
+- A completed navigation failure remains an outcome. Worker or setup errors are recorded separately.
+
+## Four-pass profiling and contact memory
 
 ```bash
-"$PY" -m omr compare design --group mobility_prediction --missions 0 \
-  --contact-mode wheels --out results/prediction-pair
-"$PY" -m omr compare run --design results/prediction-pair/design.json --workers 1 \
-  --save-traces
-"$PY" -m omr compare report --design results/prediction-pair/design.json
+uv run --locked python -m omr escape heterogeneous-sweep --local-detours --out results/four-pass
+uv run --locked python -m omr escape plot-sweep --run results/four-pass
 ```
 
-A larger bank costs cases times profiles times strategies. Use `--group mobility_recovery` for the selective-continuation and adaptive-recovery comparison, or `--group mobility_probe` for probe controls. The experiment reports record safe completions, failures, and matched outcomes. Independent qualification requires a separate, frozen holdout.
+The first command is one continuous simulated mission with four alternating legs. The second redraws the saved run with zero new missions. The mission folder contains `pose_work.csv`, `contact_profile.csv.gz`, `result.json` and `trajectory_work.png`. The plot links pass changes, retreats and bypasses between panels. Positive wheel shaft work measures positive mechanical power integrated over time. It excludes battery and auxiliary loads. Use `python -m omr profile --help` for controlled scout-to-delivery experiments that isolate contact-memory reuse.
 
-## Terrain scouting
-
-For alternating north and south sand crossings on one heterogeneous map, use
-`python -m omr escape heterogeneous-sweep --out results/heterogeneous_sweep_03`.
-See [the sweep guide](COMBINED_ESCAPE.md#heterogeneous-sand-sweep).
-
-For a single out-and-back with position, simulated time and wheel-work plots,
-use `python -m omr escape out-and-back --out results/out_and_back_firm_01` in the
-project environment. See [Combined Escape](COMBINED_ESCAPE.md#simple-out-and-back)
-for the hidden-sand option and outputs.
-
-For one continuous eight-leg episode and the associated recovery acceptance cases, see [Combined Escape](COMBINED_ESCAPE.md). The existing profiling command schedules separate traverses.
-
-A finite plan uses the same scout passes before comparing delivery with and without retained qualified contact evidence. With one world, two scout passes, and one delivery repeat, the default pair costs **four missions**. Create the plan first, inspect its routes, and then run the plan.
+## Learning across missions
 
 ```bash
-"$PY" -m omr profile plan --scout-passes 2 --delivery-repeats 1 \
-  --out results/contact-memory
-"$PY" -m omr profile run --plan results/contact-memory/design.json --workers 1
-"$PY" -m omr profile report --plan results/contact-memory/design.json
+uv run --locked python -m omr roam --stage check --limit 1 --out results/roam-check
+uv run --locked python -m omr roam --stage run --limit 1 --min-roams 2 --max-roams 2 --finals 1 --jobs 1 --no-videos --out results/roam-demo
+uv run --locked python -m omr roam-level5 --check --limit 1 --out results/level5-check
+uv run --locked python -m omr roam-level5 --limit 1 --jobs 1 --minutes 15 --no-videos --out results/level5-demo
 ```
 
-## Supporting tools
+Set an explicit map limit with `--limit` for larger roaming runs. The Level 1–4 example has two exploration runs and two execution arms for one held-out endpoint pair. It retains observations per map and admits limited local inference. The Level 5 example schedules five exploration runs and one held-out mission. It keeps direct evidence and requires support at both endpoints and across a connected corridor to follow a frozen route. If that search fails, the vehicle uses guarded online navigation initialized with retained memory. Progress and completed maps are written under `maps/`; the Level 5 command also writes aggregate CSVs. The wall-clock cap reserves time to collect results. Remove `--no-videos` to render replays.
 
-- `benchmark` compares saved-suite outcomes to the compact reference record. Use `--reference none` to report only the new run.
-- `report` generates standalone HTML from saved outcomes. `observe` provides the AVLite integration and `video` reproduces an exact case.
-- `configure` and `checkpoint` expose parameter search and qualification stages. Use `--help` before scheduling a bank.
-- Learning uses its own environment under `learning/`. Install its CPU or CUDA dependencies using that directory's `pyproject.toml` and lock before running `learn` and `evaluate-learning` from the repository root.
+## Matching against Nav2
+
+```bash
+uv run --locked python -m omr nav2-bank --plan --levels 3 4 --out results/nav2-plan
+```
+
+The plan enumerates 24 maps and 72 episodes without ROS or simulation. For a live comparison on Ubuntu, install ROS 2 Jazzy, Nav2 and PyYAML, source the ROS environment, then use a single map first:
+
+```bash
+source /opt/ros/jazzy/setup.bash
+uv run --locked --with pyyaml python -m omr nav2-bank --maps L4_06 --out results/nav2-one
+```
+
+The bridge uses ROS's system Python while simulation uses the project environment. The independent Nav2 arm uses Regulated Pure Pursuit with 2.0 m/s desired speed and observation-derived terrain costs. The harness checks common terrain, simulator identity, initial sensor observations, schedules and command envelopes. A regenerated run is a new evaluation.
+
+## Mobility prediction
+
+```bash
+uv run --locked python -m omr transition-study --stage plan --out results/transition-plan
+uv run --locked python -m omr predictive-navigation --stage plan --out results/predictive-plan
+```
+
+Planning costs zero simulated trials. `traction-study --stage calibrate` collects and labels controlled slip/progress trials. To fit and validate the transition model from an existing complete calibration archive, use `transition-study --stage develop --history PATH_TO_CALIBRATION_ZIP --out results/transition-fit`. Fresh evaluation and predictive navigation are research workflows. Use their `--help` options for the protocol and inputs. Controlled predictor scores describe the specified forecast targets and do not measure navigation success.
+
+## Tests
+
+```bash
+uv run --locked python -m unittest discover -s tests
+uv run --locked python scripts/test_terrain.py
+```
+
+The unit suites use small fixtures. The terrain command isolates the benchmark runtime in separate test processes. Run the one-map smoke commands above to exercise PyBullet and the selected controller end to end. Larger campaigns require explicit map or level selection.

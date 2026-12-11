@@ -1,28 +1,23 @@
 # Architecture
 
-The simulator advances physics at 120 Hz and runs the control loop at 10 Hz. LiDAR and terrain-appearance fusion run at 5 Hz. These are simulation rates.
+The simulator advances wheel dynamics at 120 Hz. Control and proprioception run at 10 Hz, and range and synthetic terrain-appearance sensing run at 5 Hz. Ground-truth terrain drives simulation and evaluation. Navigation consumes observations and its belief map.
 
-```mermaid
-flowchart TD
-  S["Simulated sensors"] --> B["Belief and contact memory"]
-  S --> F["Optional mobility forecast"]
-  B --> P["Planner and commitment monitor"]
-  P --> D["Continue, revise, or strategic return"]
-  F --> D
-  B --> R["Physical recovery supervisor"]
-  R --> C["Checked command dispatch"]
-  D --> C
-  F --> C
-  C --> S
-```
+1. **Belief** — Range and appearance update geometry and terrain estimates. Qualified forward motion adds local slip evidence.
+2. **Route supervision** — The planner searches the grid using time and terrain risk. The CUSUM monitor tests the committed route's slip, attitude and map-cost predictions. Revision starts from the current pose. Strategic return evaluates a reverse leg to a driven waypoint and a feasible onward route.
+3. **Tracking and recovery** — The controller checks outgoing motion against geometry and progress. The mobility guard can independently retreat to recover traction. Physical retreat can occur without a strategic return.
+4. **Persistent evidence** — Terrain-bank roaming stores observations across relocations. The Level 1–4 protocol allows local inference. The Level 5 protocol admits directly observed evidence only and records whether a final mission used a supported frozen route or online fallback.
+5. **Mobility prediction** — Controlled trials distinguish stable slow driving from deteriorating progress. The transition study labels future loss of mobility, scores a 0.6 s predictor and reports onset recall, false alarms and calibration. Predictive navigation and probing are separate opt-in studies.
 
-- `omr/runner.py` owns the episode loop, command order, and evaluator. Ground truth is reserved for scoring in normal mode.
-- `omr/mapping.py`, `traction.py`, and `profiling.py` hold geometry, slip evidence, and repeat-traverse contact memory.
-- `omr/planner.py` searches by route cost. `monitor.py` and `strategies.py` compare the current commitment to revision and return options.
-- `omr/control.py`, `mobility.py`, and `executive.py` track the path and check overrides against observed geometry. Physical recovery can take control independently of a strategic return. The estimated time reserve ranks observed reverse paths and does not certify that the vehicle can drive them.
-- `omr/prediction.py` uses five consecutive eligible observations, ending at the current tick, to estimate deterioration over a 0.6-second horizon. It reads the previous dispatched command and measured signals. Its weights come from the archived controlled trials.
-- `scripts/` contains entry points and research workflows. `configs/` contains experiment settings and small frozen inputs. Tests cover the active engine and reproducible contracts.
+## Where to make changes
 
-The original fixed and adaptive speed, local severity, forward and reverse recovery variants used different simulator, map, or controller revisions. The active profiles express related mechanisms on the common engine. Their mission scores require new matched evaluation.
+| Location | Responsibility |
+| --- | --- |
+| `omr/` | Main simulation, belief, monitoring, planning and action selection. Also contains four-pass profiling and common trace/reporting tools. |
+| `configs/`, `assets/` | Tunable settings, shared Husky model and small regression inputs. |
+| `studies/terrain/` | The 60 maps, mission generator, graded continuation, roaming and matched OMR/Nav2 and mobility experiments. |
+| `studies/terrain/runtime/` | Benchmark decision and wheel-physics implementations used in isolated workers so the published study settings remain reproducible. |
+| `tests/` | Main runtime contracts and regression tests. |
 
-The wheel-contact simulator represents traction with friction and drag. It does not model deformable sand or establish hardware safety.
+The terrain-bank profiles run together on the benchmark runtime. It shares the Husky assets with the main runtime. Keeping this boundary allows the latest four-pass and recovery work to keep its current behavior while the benchmark profiles preserve their controller, physics and decision semantics. Case identities and resolved settings are recorded for audit and resume.
+
+The friction-and-drag sand model is suitable for comparative simulation studies. Hardware deployment requires separate calibration and validation.

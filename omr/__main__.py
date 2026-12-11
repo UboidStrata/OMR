@@ -7,6 +7,8 @@ Tools are imported under their real names so spawned workers are picklable.
 from __future__ import annotations
 
 from importlib import import_module
+from pathlib import Path
+import subprocess
 import sys
 
 
@@ -35,8 +37,20 @@ COMMANDS = {
 }
 
 
+STUDY_SCRIPTS = {
+    "terrain-bank": ("run_omr.py", "run Graded Continue or a comparator on the 60-map bank"),
+    "roam": ("roaming_study.py", "persistent terrain observations and paired held-out routes, Levels 1–4"),
+    "roam-level5": ("level5_roaming.py", "direct-evidence mapping and held-out navigation, Level 5"),
+    "nav2-bank": ("matched_bank.py", "matched OMR-B, Graded Continue and ROS 2 Nav2 RPP"),
+    "traction-study": ("engine/mobility_study.py", "controlled traction trials and progress prediction"),
+    "transition-study": ("engine/transition_study.py", "short-horizon mobility predictor evaluation"),
+    "predictive-navigation": ("engine/predictive_navigation_study.py", "experimental observer, speed cap and active probe"),
+}
+COMMANDS.update({name: (None, help_text) for name, (_, help_text) in STUDY_SCRIPTS.items()})
+
 COMMAND_GROUPS = (
     ("Run a mission", ("run", "mission", "escape", "video", "observe")),
+    ("Terrain and mobility studies", tuple(STUDY_SCRIPTS)),
     ("Evaluate", ("compare", "benchmark", "profile", "report", "plot", "ablate")),
     ("Develop and reproduce", ("configure", "checkpoint", "learn", "evaluate-learning",
                                "dataset", "study", "verify", "audit-runtime", "stage2a", "package")),
@@ -57,6 +71,9 @@ def main(argv=None):
     if command not in COMMANDS:
         print(f"Unknown command {command!r}; use python -m omr --help", file=sys.stderr)
         return 2
+    if command in STUDY_SCRIPTS:
+        script = Path(__file__).resolve().parents[1] / "studies/terrain" / STUDY_SCRIPTS[command][0]
+        return subprocess.run([sys.executable, str(script), *args], check=False).returncode
     implementation = COMMANDS[command][0]
     module = implementation if "." in implementation else "scripts." + implementation
     previous = sys.argv

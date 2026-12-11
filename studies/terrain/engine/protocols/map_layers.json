@@ -1,0 +1,386 @@
+{
+  "scope": "Archived terminal beliefs, independent sparse graph, no physics or selector replay",
+  "missing": [
+    "M1 26.2 s",
+    "M1 51.2 s",
+    "M3 U-turn 4.2 s"
+  ],
+  "snapshots": [
+    {
+      "file": "frozen/977d28e86058723427ba.npz",
+      "sha256": "977d28e86058723427bac05e0ee50211a3d0a3f5d8c1d5fbf4922a5d894d2a18",
+      "origin": "stage1",
+      "source_file": "parity/00_029_snapshot_terminal.npz",
+      "index": 29,
+      "profile": null,
+      "strategy": null,
+      "snapshot_time_s": 37.700000000000266,
+      "queries": {
+        "baseline": {
+          "severity_mean": 0.7873179174258906,
+          "hard_mobility_cells": 3825,
+          "finite_mobility_cost_cells": 0,
+          "lethal_cells": 4654,
+          "stored_path": {
+            "modeled_mean": 57.51074659817089,
+            "modeled_dispersion": 31.78324171351521,
+            "risk_surrogate": 0.14510680283100902,
+            "length_m": 58.95584412271571,
+            "screen": {
+              "ok": false,
+              "reason": "raw_hazard",
+              "layer": "mobility_exclusion",
+              "cell": [
+                93,
+                68
+              ]
+            }
+          },
+          "fresh_route": null
+        },
+        "severity_prior_only": {
+          "severity_mean": 0.7404672841353364,
+          "hard_mobility_cells": 3825,
+          "finite_mobility_cost_cells": 0,
+          "lethal_cells": 4654,
+          "stored_path": {
+            "modeled_mean": 55.99775055137695,
+            "modeled_dispersion": 30.516252749392457,
+            "risk_surrogate": 0.1316972796539076,
+            "length_m": 58.95584412271571,
+            "screen": {
+              "ok": false,
+              "reason": "raw_hazard",
+              "layer": "mobility_exclusion",
+              "cell": [
+                93,
+                68
+              ]
+            }
+          },
+          "fresh_route": null
+        },
+        "omit_mobility_only": {
+          "severity_mean": 0.7873179174258906,
+          "hard_mobility_cells": 0,
+          "finite_mobility_cost_cells": 0,
+          "lethal_cells": 373,
+          "stored_path": {
+            "modeled_mean": 57.51074659817089,
+            "modeled_dispersion": 31.78324171351521,
+            "risk_surrogate": 0.14510680283100902,
+            "length_m": 58.95584412271571,
+            "screen": {
+              "ok": false,
+              "reason": "inflated_hazard",
+              "layer": null,
+              "cell": null
+            }
+          },
+          "fresh_route": {
+            "modeled_mean": 40.723771392588326,
+            "modeled_dispersion": 27.0445407241927,
+            "risk_surrogate": 0.09996862697913576,
+            "length_m": 47.00609665440987,
+            "screen": {
+              "ok": true,
+              "reason": null,
+              "layer": null,
+              "cell": null
+            }
+          }
+        },
+        "both": {
+          "severity_mean": 0.7404672841353364,
+          "hard_mobility_cells": 0,
+          "finite_mobility_cost_cells": 0,
+          "lethal_cells": 373,
+          "stored_path": {
+            "modeled_mean": 55.99775055137695,
+            "modeled_dispersion": 30.516252749392457,
+            "risk_surrogate": 0.1316972796539076,
+            "length_m": 58.95584412271571,
+            "screen": {
+              "ok": false,
+              "reason": "inflated_hazard",
+              "layer": null,
+              "cell": null
+            }
+          },
+          "fresh_route": {
+            "modeled_mean": 39.66480659451562,
+            "modeled_dispersion": 25.89674803311454,
+            "risk_surrogate": 0.09073038594352484,
+            "length_m": 47.00609665440987,
+            "screen": {
+              "ok": true,
+              "reason": null,
+              "layer": null,
+              "cell": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "file": "frozen/6a92786b3c4785655b15.npz",
+      "sha256": "6a92786b3c4785655b15b848fde7f42cddb76758193a1f10082ed910f5458b64",
+      "origin": "stage1",
+      "source_file": "sentinel/episodes/582bb033986414190a574185_terminal.npz",
+      "index": 20,
+      "profile": "reference",
+      "strategy": "omr",
+      "snapshot_time_s": 159.9999999999952,
+      "queries": {
+        "baseline": {
+          "severity_mean": 0.7544692631278785,
+          "hard_mobility_cells": 0,
+          "finite_mobility_cost_cells": 0,
+          "lethal_cells": 363,
+          "stored_path": {
+            "modeled_mean": 117.31602532478936,
+            "modeled_dispersion": 21.491454172521028,
+            "risk_surrogate": 0.060577441587413225,
+            "length_m": 18.656854249492376,
+            "screen": {
+              "ok": false,
+              "reason": "raw_hazard",
+              "layer": "slope_probability",
+              "cell": [
+                89,
+                136
+              ]
+            }
+          },
+          "fresh_route": {
+            "modeled_mean": 19.29423826640727,
+            "modeled_dispersion": 21.502544703440076,
+            "risk_surrogate": 0.060577441587413225,
+            "length_m": 20.106601717798213,
+            "screen": {
+              "ok": false,
+              "reason": "inflated_hazard",
+              "layer": null,
+              "cell": null
+            }
+          }
+        },
+        "severity_prior_only": {
+          "severity_mean": 0.7404672841353364,
+          "hard_mobility_cells": 0,
+          "finite_mobility_cost_cells": 0,
+          "lethal_cells": 363,
+          "stored_path": {
+            "modeled_mean": 117.16978070588819,
+            "modeled_dispersion": 21.25222827948011,
+            "risk_surrogate": 0.05914597379125458,
+            "length_m": 18.656854249492376,
+            "screen": {
+              "ok": false,
+              "reason": "raw_hazard",
+              "layer": "slope_probability",
+              "cell": [
+                89,
+                136
+              ]
+            }
+          },
+          "fresh_route": {
+            "modeled_mean": 19.144157499031504,
+            "modeled_dispersion": 21.263215223392706,
+            "risk_surrogate": 0.05914597379125458,
+            "length_m": 20.106601717798213,
+            "screen": {
+              "ok": false,
+              "reason": "inflated_hazard",
+              "layer": null,
+              "cell": null
+            }
+          }
+        },
+        "omit_mobility_only": {
+          "severity_mean": 0.7544692631278785,
+          "hard_mobility_cells": 0,
+          "finite_mobility_cost_cells": 0,
+          "lethal_cells": 363,
+          "stored_path": {
+            "modeled_mean": 117.31602532478936,
+            "modeled_dispersion": 21.491454172521028,
+            "risk_surrogate": 0.060577441587413225,
+            "length_m": 18.656854249492376,
+            "screen": {
+              "ok": false,
+              "reason": "raw_hazard",
+              "layer": "slope_probability",
+              "cell": [
+                89,
+                136
+              ]
+            }
+          },
+          "fresh_route": {
+            "modeled_mean": 19.29423826640727,
+            "modeled_dispersion": 21.502544703440076,
+            "risk_surrogate": 0.060577441587413225,
+            "length_m": 20.106601717798213,
+            "screen": {
+              "ok": false,
+              "reason": "inflated_hazard",
+              "layer": null,
+              "cell": null
+            }
+          }
+        },
+        "both": {
+          "severity_mean": 0.7404672841353364,
+          "hard_mobility_cells": 0,
+          "finite_mobility_cost_cells": 0,
+          "lethal_cells": 363,
+          "stored_path": {
+            "modeled_mean": 117.16978070588819,
+            "modeled_dispersion": 21.25222827948011,
+            "risk_surrogate": 0.05914597379125458,
+            "length_m": 18.656854249492376,
+            "screen": {
+              "ok": false,
+              "reason": "raw_hazard",
+              "layer": "slope_probability",
+              "cell": [
+                89,
+                136
+              ]
+            }
+          },
+          "fresh_route": {
+            "modeled_mean": 19.144157499031504,
+            "modeled_dispersion": 21.263215223392706,
+            "risk_surrogate": 0.05914597379125458,
+            "length_m": 20.106601717798213,
+            "screen": {
+              "ok": false,
+              "reason": "inflated_hazard",
+              "layer": null,
+              "cell": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "file": "frozen/bfd57853d6ab11ef4aae.npz",
+      "sha256": "bfd57853d6ab11ef4aae4e218036a67cef3ab290a3450a66e9f19eb0d2a2b8be",
+      "origin": "stage1",
+      "source_file": "sentinel/episodes/93d65cd42fd5fba58662e0fc_terminal.npz",
+      "index": 34,
+      "profile": "reference",
+      "strategy": "omr",
+      "snapshot_time_s": 29.800000000000153,
+      "queries": {
+        "baseline": {
+          "severity_mean": 0.7727258629025737,
+          "hard_mobility_cells": 2081,
+          "finite_mobility_cost_cells": 0,
+          "lethal_cells": 2585,
+          "stored_path": {
+            "modeled_mean": 58.15918441864943,
+            "modeled_dispersion": 33.10811312287223,
+            "risk_surrogate": 0.1603054628206757,
+            "length_m": 55.09188309203678,
+            "screen": {
+              "ok": false,
+              "reason": "raw_hazard",
+              "layer": "mobility_exclusion",
+              "cell": [
+                73,
+                66
+              ]
+            }
+          },
+          "fresh_route": null
+        },
+        "severity_prior_only": {
+          "severity_mean": 0.7404672841353364,
+          "hard_mobility_cells": 2081,
+          "finite_mobility_cost_cells": 0,
+          "lethal_cells": 2585,
+          "stored_path": {
+            "modeled_mean": 57.11229364797153,
+            "modeled_dispersion": 32.2875741981222,
+            "risk_surrogate": 0.15073874341002955,
+            "length_m": 55.09188309203678,
+            "screen": {
+              "ok": false,
+              "reason": "raw_hazard",
+              "layer": "mobility_exclusion",
+              "cell": [
+                73,
+                66
+              ]
+            }
+          },
+          "fresh_route": null
+        },
+        "omit_mobility_only": {
+          "severity_mean": 0.7727258629025737,
+          "hard_mobility_cells": 0,
+          "finite_mobility_cost_cells": 0,
+          "lethal_cells": 165,
+          "stored_path": {
+            "modeled_mean": 58.15918441864943,
+            "modeled_dispersion": 33.10811312287223,
+            "risk_surrogate": 0.1603054628206757,
+            "length_m": 55.09188309203678,
+            "screen": {
+              "ok": true,
+              "reason": null,
+              "layer": null,
+              "cell": null
+            }
+          },
+          "fresh_route": {
+            "modeled_mean": 49.5165887398089,
+            "modeled_dispersion": 33.15503713274402,
+            "risk_surrogate": 0.16111830647677847,
+            "length_m": 46.970562748477136,
+            "screen": {
+              "ok": true,
+              "reason": null,
+              "layer": null,
+              "cell": null
+            }
+          }
+        },
+        "both": {
+          "severity_mean": 0.7404672841353364,
+          "hard_mobility_cells": 0,
+          "finite_mobility_cost_cells": 0,
+          "lethal_cells": 165,
+          "stored_path": {
+            "modeled_mean": 57.11229364797153,
+            "modeled_dispersion": 32.2875741981222,
+            "risk_surrogate": 0.15073874341002955,
+            "length_m": 55.09188309203678,
+            "screen": {
+              "ok": true,
+              "reason": null,
+              "layer": null,
+              "cell": null
+            }
+          },
+          "fresh_route": {
+            "modeled_mean": 48.442261681034324,
+            "modeled_dispersion": 32.33335471850594,
+            "risk_surrogate": 0.1515030781317153,
+            "length_m": 46.970562748477136,
+            "screen": {
+              "ok": true,
+              "reason": null,
+              "layer": null,
+              "cell": null
+            }
+          }
+        }
+      }
+    }
+  ]
+}

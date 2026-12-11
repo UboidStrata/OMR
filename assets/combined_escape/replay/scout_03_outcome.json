@@ -1,44 +1,8 @@
 {
-  "action_time_semantics": "first_post_initial_commit",
-  "activity": {
-    "committed_plan_versions": 4,
-    "continue_decisions": 0,
-    "decisions": 0,
-    "hold_decisions": 0,
-    "return_selections": 0,
-    "return_to_forward_transitions": 0,
-    "revise_decisions": 0
-  },
-  "capped_mission_time_s": 160.0,
-  "control_dt_s": 0.1,
-  "controller_replan_attempts": 3,
+  "failure": "controller_blocked",
   "controller_stop_reason": "rotation_unverified_or_blocked",
-  "critical_causes": {
-    "overlap": 0,
-    "rock": 0,
-    "slope": 0,
-    "soft": 0,
-    "union": 0
-  },
-  "decisions": [],
-  "distance": 0.0431198557874137,
-  "energy": {
-    "battery_energy_j": null,
-    "elapsed_s": 4.199999999999998,
-    "estimated_battery_energy_j": null,
-    "mechanical_cost_of_transport": 0.00022221312105613755,
-    "model": "wheel_shaft_work_v2",
-    "negative_work_j": 1.137834587419085,
-    "net_work_j": -1.1318184695374558,
-    "note": "Simulated wheel shaft work; electrical loss estimates are separate.",
-    "positive_work_j": 0.006016117881629253,
-    "positive_work_per_m": 0.1395208256560381,
-    "sample_hz": 120,
-    "samples": 504,
-    "specific_work_j_per_kg_m": 0.00217991071756071,
-    "unit": "J",
-    "work_per_m_j": 0.1395208256560381
-  },
+  "controller_replan_attempts": 3,
+  "violations": 0,
   "events": [
     [
       0.0,
@@ -77,63 +41,6 @@
       "controller_blocked:rotation_unverified_or_blocked"
     ]
   ],
-  "experimental_stack": {
-    "evidence_mode": "legacy",
-    "mobility_avoidance_mode": "core_plus_soft",
-    "native_qualified": false,
-    "objective_mode": "legacy",
-    "route_contract": "layered",
-    "tracker": "legacy",
-    "version": "stage1-20261124"
-  },
-  "failure": "controller_blocked",
-  "first_action_t": 1.0999999999999999,
-  "first_hazard_t": null,
-  "hazard_time": 0.0,
-  "horizon_s": 160.0,
-  "information_mode": "normal",
-  "kind": "feshfesh",
-  "max_roll": 8.613434476156382,
-  "max_soft": 0.0,
-  "mechanisms": {
-    "global_severity_tail": 0.4155974511953503
-  },
-  "metric_version": "episode-repaired-v1",
-  "mobility": {
-    "anchor": null,
-    "avoidance_cells": 0,
-    "contact": null,
-    "diagnostic": {},
-    "enabled": true,
-    "forward_elapsed_s": 0.0,
-    "forward_resumptions": 0,
-    "reason": null,
-    "retreats_completed": 0,
-    "retreats_started": 0,
-    "return_extension_s": 0.0,
-    "sampled_at_s": 4.100000000000001,
-    "state": "driving",
-    "warning_elapsed_s": 0.0
-  },
-  "n_alarms": 0,
-  "n_mobility_returns": 0,
-  "n_mobility_returns_completed": 0,
-  "n_recoveries": 0,
-  "n_replans": 4,
-  "n_reverts": 0,
-  "plan_id_semantics": "commit_version",
-  "repairs": {
-    "goal_region_fallbacks": 0,
-    "hold_retries": 0,
-    "hold_retry_events": []
-  },
-  "retreat_contacts": [],
-  "safe_success": false,
-  "seed": 1300008,
-  "stack_version": "omr-unified-repaired-20261116",
-  "strategy": "omr",
-  "success": false,
   "time": 4.200000000000001,
-  "violations": 0,
-  "wall": 0.6543408099996668
+  "distance": 0.0431198557874137
 }
