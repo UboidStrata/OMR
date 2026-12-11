@@ -160,6 +160,9 @@ class Gate:
         offset = self.half_x - .25
         return (self.x + direction*offset*(1 if entered else -1), self.y)
 
+    def reached_exit(self, xy, direction):
+        return self.contains(xy) and direction*(xy[0]-self.x) >= max(.25, self.half_x-.7)
+
 
 @dataclass(frozen=True)
 class Leg:
@@ -179,17 +182,23 @@ def eight_legs(west, east):
 class ContinuousRoute:
     """Goal-scoped plan state, with evidence attributed to the executing leg."""
 
-    def __init__(self, legs, leg_limit=160.):
+    def __init__(self, legs, leg_limit=160., *, approaches=None, optional_windows=False):
         self.legs = tuple(legs)
         if not self.legs:
             raise ValueError("Continuous route requires a leg")
+        self.approaches = (None,)*len(self.legs) if approaches is None else tuple(approaches)
+        if len(self.approaches) != len(self.legs):
+            raise ValueError("One approach slot is required per leg")
         self.leg_limit = leg_limit
+        self.optional_windows = optional_windows
         self.index = 0
+        self.approach_reached = False
         self.gate_index = 0
         self.entered = False
         self.done = False
         self.cells = set()
         self.passed = []
+        self.skipped = []
         self.leg_reports = []
         self.start_metrics = (0., 0., 0., 0., 0)
         self.last_position = None
@@ -206,10 +215,28 @@ class ContinuousRoute:
         return self.leg.gates[self.gate_index] if self.gate_index < len(self.leg.gates) else None
 
     @property
+    def approach(self):
+        return None if self.approach_reached else self.approaches[self.index]
+
+    @property
     def target(self):
+        if self.approach is not None:
+            return self.approach
         if self.gate is not None:
             return self.gate.target(self.leg.direction, self.entered)
         return self.leg.target if self.staging is None else self.staging
+
+    @property
+    def sampling_window(self):
+        return self.optional_windows and self.approach is None and self.gate is not None
+
+    def skip_window(self, now, reason):
+        self.skipped.append(dict(leg=self.index+1, gate=self.gate_index+1, time_s=now,
+                                 target=self.target, reason=reason, cells=sorted(self.cells)))
+        self.gate_index += 1
+        self.entered = False
+        self.cells.clear()
+        return "gate_skipped"
 
     def observe(self, belief, pose, prop, now, applied, previous_command):
         previous = self.last_position
@@ -227,7 +254,7 @@ class ContinuousRoute:
         if measured:
             cell = (sample["iy"], sample["ix"])
             self.profile_cells.add(cell)
-            if (self.gate is not None and self.entered and self.gate.contains(pose[:2])
+            if (self.approach is None and self.gate is not None and self.entered and self.gate.contains(pose[:2])
                     and self.leg.direction*(pose[0]-previous[0]) > MOTION_TOL):
                 self.cells.add(cell)
 
@@ -235,6 +262,11 @@ class ContinuousRoute:
         """Commit progress after the tick; the caller changes the navigation goal."""
         if metrics[0]-self.start_metrics[0] >= self.leg_limit + 1e-8:
             return "leg_timeout"
+        if self.approach is not None:
+            if math.dist(pose[:2], self.approach) < 1.5:
+                self.approach_reached = True
+                return "lane_start"
+            return None
         gate = self.gate
         if gate is None:
             if math.dist(pose[:2], self.leg.target) >= 1.5:
@@ -246,6 +278,7 @@ class ContinuousRoute:
                 self.done = True
                 return "complete"
             self.index += 1
+            self.approach_reached = False
             self.staging = None
             self.gate_index = 0
             self.start_metrics = metrics
@@ -259,11 +292,12 @@ class ContinuousRoute:
                 return "gate_entry"
             return None
         if not gate.contains(pose[:2]):
+            if self.optional_windows:
+                return self.skip_window(metrics[0], "left_window")
             self.entered = False
             self.cells.clear()
             return "gate_reapproach"
-        along = self.leg.direction*(pose[0]-gate.x)
-        if gate.contains(pose[:2]) and along >= max(.25, gate.half_x-.7):
+        if gate.reached_exit(pose[:2], self.leg.direction):
             if len(self.cells) >= 2:
                 self.passed.append(dict(leg=self.index+1, gate=self.gate_index+1,
                                         cells=sorted(self.cells), time_s=metrics[0]))
@@ -272,6 +306,8 @@ class ContinuousRoute:
                 self.cells.clear()
                 return "gate_passed"
             if math.dist(pose[:2], self.target) <= .25:
+                if self.optional_windows:
+                    return self.skip_window(metrics[0], "insufficient_samples")
                 return "gate_evidence_missing"
         return None
 
@@ -620,11 +656,13 @@ class EscapeMission:
     """Runner adapter. Evaluation fields never feed back into action selection."""
 
     def __init__(self, route, directory=None, *, supervise=True, data=True, diagnostics=True,
-                 probing=True, graded_mobility=False):
+                 probing=True, graded_mobility=False, out_and_back=False, reserve_recovery_from_leg=None):
         self.route = route
         self.directory = directory
         self.supervise = supervise
-        self.graded_mobility = supervise and graded_mobility
+        self.graded_mobility = graded_mobility
+        self.reserve_recovery_from_leg = reserve_recovery_from_leg
+        self.out_and_back = out_and_back
         self.write_data = data
         self.write_diagnostics = diagnostics
         self.probe = Probe() if supervise and probing else None
@@ -642,6 +680,11 @@ class EscapeMission:
         self.traversal = None
         self.terminal_reason = None
         self.stop_deadline = None
+        self.window_progress = None
+
+    @property
+    def preserve_return_reserve(self):
+        return self.reserve_recovery_from_leg is not None and self.route.index+1 >= self.reserve_recovery_from_leg
 
     def begin(self, sim, pose, strategy):
         strategy.goal = np.array(self.route.target)
@@ -654,6 +697,48 @@ class EscapeMission:
         return dict(tick=tick, time_s=sim.time, x_m=pose[0], y_m=pose[1], yaw_rad=pose[2],
                     distance_m=distance, positive_work_j=sim.work.positive_j, executing_leg=self.route.index+1,
                     terminal=False)
+
+    def bypass_window(self, pose, now, reason):
+        if not self.route.sampling_window:
+            return None
+        transition = self.route.skip_window(now, reason)
+        self.transitions.append(dict(event=transition, t=now, executing_leg=self.route.index+1,
+                                     pose=pose, target=self.route.target))
+        return self.route.target
+
+    def window_failure(self, pose, now, strategy, map_updated):
+        route = self.route
+        if not route.sampling_window or getattr(strategy.plan, "kind", None)=="revert":
+            self.window_progress = None
+            return None
+        target = route.target
+        key = route.index, route.gate_index, route.entered
+        distance = math.dist(pose[:2], target)
+        new_target = self.window_progress is None or self.window_progress[0] != key
+        if new_target:
+            self.window_progress = (key, distance, now, now+12.+distance/.6)
+        _, best, last_progress, deadline = self.window_progress
+        if best-distance >= .2:
+            best, last_progress = distance, now
+            self.window_progress = (key, best, last_progress, deadline)
+        if new_target or map_updated:
+            from .feasibility import layers
+            cell = strategy.belief.xy_to_ij(*target)
+            physical, slope, exclusion = layers(strategy.belief)
+            if exclusion[cell]:
+                return "target_excluded_after_slip"
+            if physical[cell] or slope[cell]:
+                return "target_blocked_by_geometry"
+        if strategy.plan is None:
+            return "no_route_to_window"
+        end = strategy.plan.path_xy[-1]
+        usable = (route.gate.reached_exit(end,route.leg.direction) if route.entered else
+                  route.gate.contains(end) and math.dist(end,target)<=APPROACH_RADIUS)
+        if not usable:
+            return "fallback_outside_window"
+        if now-last_progress >= 8. or now >= deadline:
+            return "window_no_progress" if now-last_progress >= 8. else "window_time_budget"
+        return None
 
     def filter(self, belief, pose, prop, sim_time, dt, strategy, recovery, command):
         if not self.supervise:
@@ -758,7 +843,7 @@ class EscapeMission:
 
     def stage_arrival(self, belief, pose, now, strategy, recovery):
         route = self.route
-        if (not self.supervise or route.gate is not None or route.staging is not None
+        if (self.out_and_back or not self.supervise or route.gate is not None or route.staging is not None
                 or route.index >= len(route.legs)-1 or recovery.state != "driving"
                 or math.dist(pose[:2], route.leg.target) > 5.):
             return
@@ -823,6 +908,14 @@ class EscapeMission:
                 critical_causes=dict(zip(("soft","rock","slope"),critical)), hazard=bool(hazard),
                 body_contact_substeps=sim.body_contacts.active_ticks))
         failure = fail or strategy.navigation_failure or ("recovery_failed" if recovery.state == "failed" else None)
+        if sim.body_contacts.active_ticks and self.route.optional_windows:
+            return "body_collision"
+        if (failure == "controller_blocked" and fail is None and recovery.state == "driving"
+                and self.route.sampling_window):
+            target = self.bypass_window(pose, sim.time, failure)
+            strategy.navigation_failure = None
+            strategy.retarget(pose, sim.time, target)
+            return None
         if failure and (not self.supervise or fail not in (None, "stuck")):
             return failure
         if sim.body_contacts.active_ticks and self.supervise:
@@ -840,11 +933,15 @@ class EscapeMission:
             return None
         # The geometric gate state can advance only when no physical retreat
         # has control and no active failure took precedence.
-        if self.supervise and recovery.state != "driving":
+        if (self.supervise or self.out_and_back) and recovery.state != "driving":
             return None
         metrics = (sim.time, dist, sim.work.positive_j, sim.hazard_time, sim.violations)
         transition = self.route.advance(pose, metrics)
         if transition is None:
+            reason = self.window_failure(pose, sim.time, strategy, map_updated)
+            if reason is not None:
+                target = self.bypass_window(pose, sim.time, reason)
+                strategy.retarget(pose, sim.time, target)
             return None
         completed_leg = self.route.index if transition == "next_leg" else self.route.index+1
         self.transitions.append(dict(event=transition, t=sim.time, executing_leg=completed_leg,
@@ -857,6 +954,9 @@ class EscapeMission:
         if transition != "complete":
             self.departure.reset_progress(pose)
             self.departure.active = None
+            if self.out_and_back and transition == "next_leg":
+                recovery.begin_leg()
+                recovery.preserve_return_reserve = self.preserve_return_reserve
             strategy.retarget(pose, sim.time, self.route.target)
         return None
 
@@ -881,11 +981,14 @@ class EscapeMission:
             probe_attempts=0 if self.probe is None else len(self.probe.attempts),
             success=bool(self.route.done and result["safe_success"] and not sim.body_contacts.active_ticks
                          and not sim.body_contacts.initial_contact and sim.time <= result["horizon_s"]+1e-8))
+        if self.route.optional_windows:
+            result["combined_escape"].update(optional_windows=True, skipped_windows=self.route.skipped)
         if self.directory is None:
             return
         if self.trace:
             self.trace[-1]["terminal"] = True
-            self.write_csv("pose_work.csv.gz", self.trace)
+            filename = "pose_work.csv" if self.out_and_back else "pose_work.csv.gz"
+            self.write_csv(filename, self.trace)
         if self.write_data and profile:
             self.write_csv("contact_profile.csv.gz", profile)
         if self.write_diagnostics:
@@ -899,7 +1002,8 @@ class EscapeMission:
             (self.directory/"departure_snapshots.json").write_text(json.dumps(to_jsonable(snapshot),indent=2)+"\n")
 
     def write_csv(self, name, rows):
-        with gzip.open(self.directory/name, "wt", encoding="utf-8", newline="") as f:
+        opener = gzip.open if name.endswith(".gz") else open
+        with opener(self.directory/name, "wt", encoding="utf-8", newline="") as f:
             w = csv.DictWriter(f, fieldnames=list(rows[0]))
             w.writeheader()
             w.writerows(rows)

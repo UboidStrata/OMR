@@ -47,6 +47,8 @@ def run_episode(kind="soft_field", seed=0, strategy="omr", cfg=None, max_time=16
             extra["terrain_contact_mode"]=cfg["terrain_contact_mode"]
         if escape is not None:
             extra["record_body_contacts"] = True
+            if escape.route.optional_windows:
+                extra["relative_stuck_speed"] = True
         sim = OffroadSim(terrain, seed=seed if sensor_seed is None else sensor_seed, with_texture=with_texture,
                          energy_model=cfg.get("energy_model"),**extra)
     try:
@@ -103,8 +105,11 @@ def _episode_steps(sim, terrain, strategy, cfg, max_time, frame_cb, frame_every,
     strat.control_dt = sim.control_dt
     strat.diagnostics = diagnostics
     recovery = MobilityRecovery(belief, strat.cfg,
-                                escape_graded=escape is not None and escape.graded_mobility)
+                                escape_graded=escape is not None and escape.graded_mobility,
+                                preserve_return_reserve=escape is not None and escape.preserve_return_reserve)
     recovery.mission_horizon = max_time
+    legacy_tracker = cfg.get("tracker", "legacy")=="legacy"
+    local_turns = legacy_tracker and cfg.get("turn_unknown_policy")=="nearfield_prior"
     forecast_mode = cfg.get("mobility_forecast", "off")
     forecast = forecast_validator = None
     if forecast_mode != "off":
@@ -197,8 +202,10 @@ def _episode_steps(sim, terrain, strategy, cfg, max_time, frame_cb, frame_every,
         prop = sim.proprio()
         if getattr(belief,"adaptive",None) is not None or cfg.get("attitude_inference_mode")=="local":
             belief.begin_observation(sim.time,{**prop,"command_w":previous_command[1]})
-        if cfg.get("tracker","legacy")!="legacy":
+        if not legacy_tracker:
             strat.tracker.observe(prop,previous_command,sim.control_dt,time_s=sim.time)
+        elif local_turns and recovery.state=="driving":
+            strat.tracker.observe_turn(prop,previous_command,sim.control_dt)
         map_updated = False
         if k % sim.lidar_every == 0:
             pts, origin = sim.lidar()
@@ -218,6 +225,8 @@ def _episode_steps(sim, terrain, strategy, cfg, max_time, frame_cb, frame_every,
         from .contracts import qualified_slip
         contact_gate=(prop["v_wheel"]>.3 and (not cfg.get("contact_validity_gate",False)
                       or qualified_slip(prop,cfg.get("contact_max_yaw_rate",.35),cfg.get("contact_max_tilt_deg",12.))))
+        if local_turns:
+            contact_gate &= previous_command[0] > 0.
         profile_sample = None
         if sample_cb is not None:
             from .profiling import precontact_sample
@@ -279,7 +288,11 @@ def _episode_steps(sim, terrain, strategy, cfg, max_time, frame_cb, frame_every,
                 if m_before is not None:
                     m_before.begin_tick()
                 if recovery.state == "replan" and not stopping:
-                    recovery.resume(sim.time, pose, strat)
+                    if escape is not None and escape.route.sampling_window:
+                        recovery.resume(sim.time, pose, strat,
+                            bypass_window=lambda reason: escape.bypass_window(pose,sim.time,reason))
+                    else:
+                        recovery.resume(sim.time, pose, strat)
                 v, w = recovery_command
                 idx = strat.tracker.idx
                 event = "mobility:" + recovery.state
@@ -328,7 +341,7 @@ def _episode_steps(sim, terrain, strategy, cfg, max_time, frame_cb, frame_every,
                 strat.events.append((sim.time, "stall_recovery"))
         else:
             stall_timer = 0.0
-        if cfg.get("mobility_response")=="graded":
+        if recovery.value("mobility_response", "legacy")=="graded":
             limited=recovery.limit_command(v,w)
             if limited!=(v,w):
                 override="mobility_caution_cap" if override is None else override+"+mobility_caution_cap"

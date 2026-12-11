@@ -78,7 +78,7 @@ class SemanticSensor:
 class OffroadSim:
     def __init__(self, terrain: Terrain, seed=0, physics_hz=120, control_hz=10, lidar_hz=5,
                  lidar_channels=16, lidar_az_step_deg=2.0, lidar_range=25.0, with_texture=True, energy_model=None,
-                 terrain_contact_mode="center", record_body_contacts=False):
+                 terrain_contact_mode="center", record_body_contacts=False, relative_stuck_speed=False):
         if terrain_contact_mode not in ("center","wheels"):
             raise ValueError("Unknown terrain contact mode")
         self.terrain_contact_mode=terrain_contact_mode
@@ -116,6 +116,7 @@ class OffroadSim:
         self._wheel_velocity = tuple(s[1] for s in p.getJointStates(self.robot, self.left + self.right))
         self.v_cmd, self.w_cmd = 0.0, 0.0
         self.stuck_timer = 0.0
+        self.relative_stuck_speed = relative_stuck_speed
         self.last_soft = -1.0
         self.failure = None
         self.violations = 0
@@ -409,11 +410,16 @@ class OffroadSim:
         vf, _, _ = self.body_velocity()
         # stuck: the vehicle is commanded to move (forward OR reverse) but does not; turn-in-place
         # commands (|v| < 0.4) are not counted, for every policy alike
-        if abs(self.v_cmd) >= 0.4 and abs(vf) < 0.25:
+        speed = abs(vf)
+        floor = .25
+        if self.relative_stuck_speed:
+            speed = math.copysign(1.,self.v_cmd)*vf
+            floor = min(floor,.25*abs(self.v_cmd))
+        if abs(self.v_cmd) >= 0.4 and speed < floor:
             self.stuck_timer += self.control_dt
         else:
             self.stuck_timer = 0.0
-        if self.stuck_timer > 6.0:
+        if self.stuck_timer > 6.0 and (not self.relative_stuck_speed or self.failure is None):
             self.failure = "stuck"
         iy, ix = self.t.xy_to_ij(x, y)
         if self._truth_hazard[iy, ix]:

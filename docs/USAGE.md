@@ -41,6 +41,15 @@ A larger bank costs cases times profiles times strategies. Use `--group mobility
 
 ## Terrain scouting
 
+For alternating north and south sand crossings on one heterogeneous map, use
+`python -m omr escape heterogeneous-sweep --out results/heterogeneous_sweep_03`.
+See [the sweep guide](COMBINED_ESCAPE.md#heterogeneous-sand-sweep).
+
+For a single out-and-back with position, simulated time and wheel-work plots,
+use `python -m omr escape out-and-back --out results/out_and_back_firm_01` in the
+project environment. See [Combined Escape](COMBINED_ESCAPE.md#simple-out-and-back)
+for the hidden-sand option and outputs.
+
 For one continuous eight-leg episode and the associated recovery acceptance cases, see [Combined Escape](COMBINED_ESCAPE.md). The existing profiling command schedules separate traverses.
 
 A finite plan uses the same scout passes before comparing delivery with and without retained qualified contact evidence. With one world, two scout passes, and one delivery repeat, the default pair costs **four missions**. Create the plan first, inspect its routes, and then run the plan.

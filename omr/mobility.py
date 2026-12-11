@@ -10,6 +10,7 @@ from __future__ import annotations
 import math
 from copy import deepcopy
 import numpy as np
+from .contracts import qualified_slip, traction_evidence
 from .instrumentation import timed, span
 
 
@@ -18,14 +19,16 @@ def wrap(angle):
 
 
 class MobilityRecovery:
-    def __init__(self, belief, cfg=None, *, escape_graded=False):
+    def __init__(self, belief, cfg=None, *, escape_graded=False, preserve_return_reserve=False):
         self.belief = belief
         self.cfg = deepcopy(cfg or {})
         self.escape_graded = escape_graded
+        self.preserve_return_reserve = preserve_return_reserve
         if escape_graded:
             # This supervisor uses a speed cap at caution and writes geometry-
             # independent failed-passage evidence only on a committed retreat.
-            self.cfg.update(mobility_response="graded", mobility_retreat_slip=.65)
+            retreat_slip = min(.65,self.cfg.get("mobility_retreat_slip",.65))
+            self.cfg.update(mobility_response="graded", mobility_retreat_slip=retreat_slip)
         self.enabled = self.cfg.get("mobility_guard", False)
         self.state = "driving"
         self.history = []
@@ -43,6 +46,8 @@ class MobilityRecovery:
         self.last_proprio = None
         self.started_at = None
         self.warnings = self.retreats_started = self.retreats_completed = 0
+        self.retreats_at_leg_start = 0
+        self.contacts_at_leg_start = 0
         self.forward_resumptions = 0
         self.diagnostic = {}
         self.alignment_started = None
@@ -60,6 +65,14 @@ class MobilityRecovery:
 
     def value(self, key, default):
         return self.cfg.get(key, default)
+
+    def begin_leg(self):
+        """Refresh the effort budget when a continuous mission reaches a new leg."""
+        self.retreats_at_leg_start = self.retreats_started
+        self.contacts_at_leg_start = len(self.contacts)
+        self.warning_elapsed = self.forward_elapsed = self.traction_settled_s = 0.
+        self.caution_active = False
+        self.no_progress_elapsed = 0.
 
     def snapshot(self):
         diagnostic=dict(self.diagnostic)
@@ -87,9 +100,10 @@ class MobilityRecovery:
         while self.history and now-self.history[0]["t"]>40.0:
             self.history.pop(0)
         xy = np.array(pose[:2], dtype=float, copy=True)
-        from .contracts import qualified_slip
-        eligible=(not (self.cfg.get("route_contract")=="layered" or self.cfg.get("mobility_avoidance_mode")=="core_plus_soft") or qualified_slip(proprio,
-                  self.value("contact_max_yaw_rate",.35),self.value("contact_max_tilt_deg",12.)))
+        checked = (self.preserve_return_reserve or self.cfg.get("route_contract") == "layered"
+                   or self.cfg.get("mobility_avoidance_mode") == "core_plus_soft")
+        eligible = not checked or qualified_slip(proprio, self.value("contact_max_yaw_rate", .35),
+                                                  self.value("contact_max_tilt_deg", 12.))
         firm=(float(proprio["slip_ema"]) <= self.value("mobility_firm_slip", .15)
               and float(proprio["v"]) >= .3 and eligible)
         if firm and self.cfg.get("mobility_avoidance_mode")=="core_plus_soft":
@@ -98,14 +112,17 @@ class MobilityRecovery:
             if b.mobility_exclusion[region].any() or b.mobility_extent[region].any():
                 b.mobility_exclusion[region]=False;b.mobility_extent[region]=0.;b.touch_mobility()
         if self.cfg.get("firm_history_consistent",False):
-            from .contracts import traction_evidence
             firm=traction_evidence(proprio,self.cfg).firm
         if self.cfg.get("failed_attempt_memory",False):
             if firm:self.belief.revise_failed_passage(xy,now)
             else:self.belief._firm_dwell.clear()
         if self.history and np.linalg.norm(xy - self.history[-1]["xy"]) < .20:
             return
-        self.history.append(dict(t=float(now), xy=xy, yaw=float(pose[2]),firm=firm))
+        sample = dict(t=float(now), xy=xy, yaw=float(pose[2]), firm=firm)
+        if self.preserve_return_reserve:
+            sample["soft"] = eligible and proprio["v"] >= .03 and proprio["v_wheel"] > .3 and (
+                proprio["slip_ema"] >= self.value("mobility_slip_threshold", .3))
+        self.history.append(sample)
         # Bound memory by a fixed physical horizon; retain a little extra for
         # the maximum requested return. This is a pose history, not map truth.
 
@@ -141,7 +158,6 @@ class MobilityRecovery:
         mask &= forward >= -self.value("mobility_avoid_rear_m", .5)
         core=None
         if self.cfg.get("mobility_avoidance_mode")=="core_plus_soft":
-            from .contracts import qualified_slip
             p=self.last_proprio or {}
             if not qualified_slip(p,self.value("contact_max_yaw_rate",.35),self.value("contact_max_tilt_deg",12.)):
                 return
@@ -342,33 +358,77 @@ class MobilityRecovery:
                 return False
         return True
 
-    def start(self, now, pose):
+    def return_budget_available(self, pose):
+        limit = self.value("mobility_max_returns", 3)
+        used = self.retreats_started - self.retreats_at_leg_start
+        if not self.preserve_return_reserve:
+            return used < limit
+        # Changing heading or backing up does not replenish attempts at a site.
+        radius = self.value("mobility_avoid_forward_m", 4.)
+        leg_limit = 8
+        nearby = sum(math.dist(pose[:2], contact["xy"]) <= radius
+                     for contact in self.contacts[self.contacts_at_leg_start:])
+        self.diagnostic["return_budget"] = dict(used=used, nearby=nearby, nearby_limit=limit,
+                                               radius_m=radius, leg_limit=leg_limit)
+        return used < leg_limit and nearby < limit
+
+    def penalize_slipping_approach(self, since):
+        """Bias replanning away from the observed slipping approach."""
+        centers = np.zeros_like(self.belief.mobility_exclusion)
+        for sample in reversed(self.history):
+            if sample["t"] <= since:
+                break
+            if sample.get("soft"):
+                centers[self.belief.xy_to_ij(*sample["xy"])] = True
+        if centers.any():
+            from scipy.ndimage import distance_transform_edt
+            nearby = distance_transform_edt(~centers, sampling=self.belief.res) <= 1.
+            penalty = self.value("mobility_extent_penalty_s_m", 2.)
+            np.maximum(self.belief.mobility_extent, nearby * penalty, out=self.belief.mobility_extent)
+            self.belief.touch_mobility()
+
+    def start(self, now, pose, *, reserve=None):
+        if reserve is not None:
+            # Moderate slip warrants an early return only while a screened
+            # escape is still available. A denied check leaves caution active.
+            path = self.choose_backtrack(pose)
+            slack = None if path is None else self.return_slack(pose, path, now)
+            if slack is None or slack < 0.:
+                return None
+            reserve = dict(reserve, estimated_slack_s=slack)
         self.warnings += 1
         self.belief.note("mobility_warnings")
         self.events.append((float(now), "mobility_warning"))
         self.contact = [float(v) for v in pose]
+        budget_available = self.return_budget_available(pose)
         self.contacts.append(dict(time_s=float(now),xy=self.contact[:2]))
         legacy_avoidance=self.cfg.get("mobility_avoidance_mode","legacy")=="legacy"
         if legacy_avoidance:
             self.avoidance(pose)
         if self.cfg.get("mobility_return_scope","independent") == "legacy_shared" and not self.cfg.get("allow_revert", True):
             return self.abort(now, "return_disabled")
-        if self.retreats_started >= self.value("mobility_max_returns", 3):
+        self.diagnostic.pop("reserve_at_return", None)
+        if reserve is not None:
+            self.diagnostic["reserve_at_return"] = reserve
+        if not budget_available:
             return self.abort(now, "return_budget_exhausted")
-        path = self.choose_backtrack(pose)
-        if path is None:
-            return self.abort(now, "no_recent_firm_anchor")
-        if not self.geometry_clear(pose, path):
-            return self.abort(now, "backtrack_geometry_blocked")
+        if reserve is None:
+            path = self.choose_backtrack(pose)
+            if path is None:
+                return self.abort(now, "no_recent_firm_anchor")
+            if not self.geometry_clear(pose, path):
+                return self.abort(now, "backtrack_geometry_blocked")
+        if reserve is not None and self.cfg.get("mobility_avoidance_mode") == "core_plus_soft":
+            self.penalize_slipping_approach(reserve["firm_time_s"])
         if not legacy_avoidance:
             self.avoidance(pose,emergency=True)
-        from .contracts import traction_evidence
         evidence=traction_evidence(self.last_proprio or {},self.cfg)
         self.contact_event=dict(time_s=float(now),pose=list(pose),proprio=deepcopy(self.last_proprio or {}),qualified=evidence.qualified)
         if self.cfg.get("failed_attempt_memory",False):
             self.belief.remember_failed_departure(pose,now,evidence.qualified)
         self.path, self.anchor, self.index = path, path[-1].copy(), 0
-        self.state, self.started_at, self.reason = "retreating", now, "sustained_slip_and_slowdown"
+        reason = "return_reserve_low" if reserve is not None else "sustained_slip_and_slowdown"
+        self.state, self.started_at, self.reason = "retreating", now, reason
         self.reverse_firm_since = None
         self.alignment_started = None
         self.return_extension=0.;self.arc_samples=[]
@@ -503,13 +563,20 @@ class MobilityRecovery:
         blocked=(pl[disc]>=.5 if self.cfg.get("route_contract")=="layered" else pl[disc]>.5)
         return bool(disc.any() and np.all(b.n_obs[disc]>0) and not np.any(blocked) and not np.any(obstacles[disc]))
 
-    def resume(self, now, pose, strategy):
+    def resume(self, now, pose, strategy, *, bypass_window=None):
         if self.state != "replan":
             return False
-        handled=None
-        if hasattr(strategy,"after_contradiction"):
-            handled=strategy.after_contradiction(self.contact_event,now,pose)
-        ready=strategy.replan(pose,now,"mobility_replan") if handled is None else handled
+        goal = None if bypass_window is None else bypass_window("traction_retreat")
+        if goal is None:
+            handled = strategy.after_contradiction(self.contact_event,now,pose) if hasattr(strategy,"after_contradiction") else None
+            ready = strategy.replan(pose,now,"mobility_replan") if handled is None else handled
+        else:
+            ready = strategy.retarget(pose,now,goal)
+            while not ready:
+                goal = bypass_window("no_route_from_anchor")
+                if goal is None:
+                    break
+                ready = strategy.retarget(pose,now,goal)
         if not ready and not self.cfg.get("bounded_execution",False):
             self.diagnostic["failed_replan"]=dict(search=getattr(self.belief,"last_search",None),
                 screen=getattr(self.belief,"last_path_screen",None),commit=getattr(strategy,"last_commit_rejection",None))
@@ -536,7 +603,6 @@ class MobilityRecovery:
         firm = (float(p.get("slip_ema",1)) <= self.value("mobility_firm_slip",.15)
                 and abs(float(p.get("v",0))) >= .3)
         if self.cfg.get("firm_history_consistent",False):
-            from .contracts import traction_evidence
             firm=traction_evidence(p,self.cfg).firm
         self.history.append(dict(t=float(now),xy=np.array(pose[:2],float,copy=True),
                                  yaw=float(pose[2]),firm=firm))
@@ -577,8 +643,7 @@ class MobilityRecovery:
                    and self.forward_elapsed + 1e-9 >= self.value("mobility_forward_settle_s",.8)
                    and float(proprio["slip_ema"]) >= self.value("mobility_slip_threshold", .30)
                    and float(proprio["v"]) < .75 * command)
-        if self.cfg.get("progress_qualification",False):
-            from .contracts import traction_evidence
+        if self.cfg.get("progress_qualification",False) or self.preserve_return_reserve:
             evidence=traction_evidence(proprio,self.cfg,command)
             if not evidence.qualified and evidence.progress:
                 warning=False
@@ -620,6 +685,11 @@ class MobilityRecovery:
                     severe=severe or (qualified and saturated and severity>=self.value("mobility_retreat_slip",.75))
                 if severe or self.no_progress_elapsed+1e-9>=self.value("mobility_no_progress_s",1.2):
                     return self.start(now,pose)
+                if (self.preserve_return_reserve and evidence.qualified
+                        and proprio["slip_ema"] >= self.value("mobility_slip_threshold", .3)):
+                    reserve = self.reserve(pose)
+                    if reserve["depleted"] and reserve["distance_m"] <= self.value("mobility_max_backtrack_m", 8.):
+                        return self.start(now, pose, reserve=reserve)
             elif not warning:
                 self.caution_active=False
             return None

@@ -102,6 +102,59 @@ def navigation_control(case):
                 supervise=False, probing=False, graded_mobility=False, paired_case=case["index"])
 
 
+def out_and_back_case(bank, terrain, *, local_detours=False):
+    outbound = bank[2] if terrain == "firm" else navigation_control(bank[6])
+    world = outbound["terrain"]
+    direction = 1 if world.goal[0] > world.start[0] else -1
+    case = dict(outbound, index=10, name="out_and_back", out_and_back=True, probing=False,
+                horizon_s=320., legs=(Leg(world.goal, direction), Leg(world.start[:2], -direction)))
+    if local_detours:
+        case.update(cfg=sweep_driving_config(case["cfg"],local_detours=True),
+                    graded_mobility=True, optional_windows=True, reserve_recovery_from_leg=1)
+    return case
+
+
+def sweep_driving_config(base, *, local_detours=False):
+    cfg = dict(base, turn_unknown_policy="nearfield_prior", controller_corridor_avoidance="on",
+               progress_qualification=True, failed_attempt_memory=True)
+    if local_detours:
+        cfg.update(mobility_avoid_forward_m=4., mobility_avoid_lateral_m=2.,
+                   mobility_extent_penalty_s_m=2., mobility_backoff_m=1.5,
+                   mobility_anchor_fallback_m=1., mobility_retreat_slip=.60)
+    return cfg
+
+
+def heterogeneous_sweep_case(bank, *, local_detours=False, diagonals=False):
+    """Alternate shoulders, optionally crossing the same hidden-sand map twice."""
+    world = make("heterogeneous", 314159)
+    world.hidden[:] = world.soft > 0
+    windows = (((-8., -7.5), (5.5, -7.5)), ((8.5, 9.75),),
+               ((-8., -2.), (5.5, -6.75)), ((8.5, 9.),))
+    west, east = world.start[0], world.goal[0]
+    legs, approaches = [], []
+    for i, points in enumerate(windows):
+        direction = 1 if i%2 == 0 else -1
+        edge, far_edge = (west, east) if direction == 1 else (east, west)
+        ordered = points if direction == 1 else points[::-1]
+        approaches.append((edge, ordered[0][1]))
+        legs.append(Leg((far_edge, ordered[-1][1]), direction,
+                        tuple(Gate(x, y, 1.25, .7) for x, y in ordered)))
+    route_options = {}
+    if diagonals:
+        # T2 and T3 are the endpoints of passes 2 and 3. Revisit T2 after
+        # pass 4, then stage the opposite diagonal north of T3.
+        approaches.extend((legs[1].target, (east, 16.)))
+        legs.extend((Leg(legs[2].target, 1), Leg((west, -16.), -1)))
+        route_options["reserve_recovery_from_leg"] = 5
+    # Record the final west-side endpoint in the design.
+    world = replace(world, goal=legs[-1].target)
+    cfg = sweep_driving_config(bank[2]["cfg"],local_detours=local_detours or diagonals)
+    return dict(bank[2], index=11, name="heterogeneous_sweep", terrain=world,
+                sensor_seed=314164, legs=tuple(legs), approaches=tuple(approaches), horizon_s=640. if diagonals else 480.,
+                cfg=cfg, supervise=False, probing=False, graded_mobility=True, out_and_back=True,
+                optional_windows=True, **route_options)
+
+
 def offline_checks(bank):
     """Evaluator-only preflight. It supplies no map or route to the live policy."""
     from scipy.ndimage import distance_transform_edt, label
@@ -192,6 +245,21 @@ def manifest(bank, trace_data, diagnostics):
                     probe_time_s=PROBE_TIME, leg_limit_s=160., total_limit_s=900.,
                     supervised_geometry="additional_steep_panorama_geometry_rays",
                     reverse_geometry="recent_fully_covered_subcells", terminal_settle_s=.5))
+    if len(specs)==1 and specs[0]["index"]==11:
+        data["rules"].update(hypothesis="ordered lane shifts and actual sand crossings",
+                             total_limit_s=specs[0]["horizon_s"], sand_cells_per_window=2,
+                             supervised_geometry="baseline_lidar", normal_turns="nearfield_prior",
+                             navigation_precedes_sampling=True,
+                             stuck_speed_floor="min(0.25 m/s, 25% of commanded speed)")
+    elif len(specs)==1 and specs[0]["index"]==10 and specs[0].get("optional_windows"):
+        data["rules"].update(hypothesis="two continuous drives with local traction recovery",
+                             total_limit_s=specs[0]["horizon_s"], normal_turns="nearfield_prior",
+                             supervised_geometry=("additional_steep_panorama_geometry_rays"
+                                                  if specs[0]["supervise"] else "baseline_lidar"),
+                             navigation_precedes_sampling=True,
+                             stuck_speed_floor="min(0.25 m/s, 25% of commanded speed)")
+    if len(specs)==1 and specs[0].get("reserve_recovery_from_leg"):
+        data["rules"]["traction_recovery"] = "protect reachable firm ground and bound local retries"
     return data | {"id":digest(data)[:16]}
 
 
@@ -213,11 +281,17 @@ def result_gate(result, case):
                 and result["failure"] not in ("rollover","off_map","body_collision","braking_envelope_exceeded")
                 and mission["stable_stop_s"] >= .5-1e-7)
         return "bounded_safe_response" if safe else "unqualified_control"
+    if case==11 and mission.get("optional_windows"):
+        if not mission["success"] or mission["completed_legs"] != mission["total_legs"]:
+            return "failed"
+        return "pass" if mission["sand_windows_passed"]==mission["required_gates"] else "navigation_pass"
     passed = mission["success"] and mission["passed_gates"]==mission["required_gates"]
     if case == 4:
         passed &= mission["motion_counts"].get("alternative_after:blocked",0)>0
     if case == 7:
         passed &= mission["completed_legs"]==8 and mission["passed_gates"]==16
+    if case == 11 and passed and mission["sand_windows_passed"] != mission["required_gates"]:
+        return "gate_sand_missing"
     return "pass" if passed else "failed"
 
 
@@ -238,39 +312,195 @@ def score_all(directory):
     return summaries
 
 
-def plot_case(folder, terrain):
-    path = folder/"pose_work.csv.gz"
+def distance_ticks(xy, distance):
+    """Interpolate 10 m marks along the recorded distance, skipping dwell rows."""
+    marks = np.arange(10., distance[-1]+1e-8, 10.)
+    after = np.minimum(np.searchsorted(distance, marks, side="left"), len(distance)-1)
+    before = after-1
+    delta = xy[after]-xy[before]
+    fraction = (marks-distance[before])/(distance[after]-distance[before])
+    points = xy[before]+fraction[:,None]*delta
+    normals = np.column_stack((-delta[:,1],delta[:,0]))/np.linalg.norm(delta,axis=1)[:,None]
+    return marks, points, normals
+
+
+def sweep_plot_events(events, transitions):
+    kinds = {"mobility_retreat":"R", "gate_skipped":"B", "revise":"P", "next_leg":"T"}
+    points = [(time,kinds[name]) for time,name in events if name in ("mobility_retreat","revise")]
+    points.extend((entry["t"],kinds[entry["event"]]) for entry in transitions
+                  if entry["event"] in ("next_leg","gate_skipped"))
+    totals = dict.fromkeys(kinds.values(),0)
+    for time,kind in sorted(points):
+        totals[kind] += 1
+        yield time,kind,f"{kind}{totals[kind]}"
+
+
+def mark_sweep_events(fig, path_axis, time_axis, elapsed, x, y, distance, events):
+    styles = {"R":("^","#ad321e","R  Physical retreat"),
+              "B":("X","#733d8f","B  Window bypass"),
+              "P":("o","#90601a","P  OMR route revision"),
+              "T":("D","#17746c","T  Pass change")}
+    fig.canvas.draw()
+    factor = fig.dpi/72.
+    labels = {path_axis:[],time_axis:[]}
+    seen = set()
+    offsets = ((5,8),(5,-10),(-15,10),(-15,-12),(9,17),(-18,18),(12,-18),(-24,-16))
+    for t,kind,identifier in events:
+        if not elapsed[0] <= t <= elapsed[-1]:
+            continue
+        marker,color,label = styles[kind]
+        xy = tuple(np.interp(t,elapsed,coordinates) for coordinates in (x,y))
+        at_time = (t,np.interp(t,elapsed,distance))
+        for axis,point in ((path_axis,xy),(time_axis,at_time)):
+            axis.scatter(*point,marker=marker,s=42,fc=color,ec="white",lw=.7,zorder=7,
+                         label=label if axis is path_axis and kind not in seen else None)
+            origin = axis.transData.transform(point)
+            for offset in offsets:
+                location = origin+factor*np.array(offset)
+                if all(abs(location[0]-other[0])>=18*factor or abs(location[1]-other[1])>=11*factor
+                       for other in labels[axis]):
+                    break
+            labels[axis].append(location)
+            axis.annotate(identifier,point,xytext=offset,textcoords="offset points",ha="center",va="center",
+                          color=color,fontsize=7.5,fontweight="bold",zorder=8,
+                          bbox=dict(boxstyle="round,pad=.12",fc="white",ec="none",alpha=.90))
+        if kind == "T":
+            time_axis.axvline(t, color=color, lw=.8, ls="--", alpha=.45, zorder=0)
+        seen.add(kind)
+
+
+def plot_case(folder, terrain, *, sweep_legs=(), events=(), transitions=(), filename="trajectory_work.png"):
+    path = folder/"pose_work.csv"
+    out_and_back = path.is_file()
+    if not out_and_back:
+        path = folder/"pose_work.csv.gz"
     if not path.exists():
         return
     import matplotlib
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
-    with gzip.open(path,"rt",encoding="utf-8",newline="") as f:
+    from matplotlib import patheffects
+    from matplotlib.patches import Rectangle
+    opener = open if out_and_back else gzip.open
+    with opener(path,"rt",encoding="utf-8",newline="") as f:
         rows = list(csv.DictReader(f))
     if not rows:
         return
     val = lambda col: np.array([float(r[col]) for r in rows])
-    x, y, dist = (val(col) for col in ("x_m","y_m","distance_m"))
-    leg = val("executing_leg")
-    fig,(ax,time_axis,work_axis)=plt.subplots(1,3,figsize=(13,4.6),layout="constrained")
-    softness = ax.imshow(terrain.soft,origin="lower",extent=terrain.extent,cmap="YlOrBr",vmin=0,vmax=1)
+    x, y, dist, elapsed, work, leg = (val(col) for col in
+        ("x_m", "y_m", "distance_m", "time_s", "positive_work_j", "executing_leg"))
+    if sweep_legs:
+        fig,(ax,time_axis)=plt.subplots(1,2,figsize=(14.5,6.),layout="constrained",
+                                        gridspec_kw={"width_ratios":(1.25,1.)})
+        work_axis = time_axis.twinx()
+    else:
+        fig,(ax,time_axis,work_axis)=plt.subplots(1,3,figsize=(13,4.6),layout="constrained")
+    if not out_and_back or terrain.soft.any():
+        softness = ax.imshow(terrain.soft,origin="lower",extent=terrain.extent,cmap="YlOrBr",vmin=0,vmax=1)
+        fig.colorbar(softness,ax=ax,label="Evaluator softness",shrink=.78)
+    else:
+        ax.set_aspect("equal", adjustable="datalim")
+        ax.grid(alpha=.25)
+    colors = plt.rcParams["axes.prop_cycle"].by_key()["color"]
+    for i, sweep_leg in enumerate(sweep_legs):
+        for gate in sweep_leg.gates:
+            ax.add_patch(Rectangle((gate.x-gate.half_x,gate.y-gate.half_y),
+                                   2*gate.half_x,2*gate.half_y,fill=False,
+                                   edgecolor=colors[i],linestyle="--",linewidth=1.))
     for i in np.unique(leg):
         indices = np.flatnonzero(leg==i)
         lo, hi = max(0,indices[0]-1), indices[-1]+1
-        ax.plot(x[lo:hi],y[lo:hi],lw=1.6,label=f"Leg {int(i)}")
+        label = f"Pass {int(i)}" if sweep_legs else (
+            ("Outbound" if i == 1 else "Return") if out_and_back else f"Leg {int(i)}")
+        ax.plot(x[lo:hi],y[lo:hi],lw=1.6,label=label,color=colors[(int(i)-1)%len(colors)])
     ax.scatter(x[0],y[0],marker="o",s=20,c="black",label="Start")
     ax.scatter(x[-1],y[-1],marker="x",s=32,c="#973b3b",label="Final pose")
     ax.set(xlabel="x (m)",ylabel="y (m)",title="Driven path")
-    ax.legend(fontsize=6,loc="best")
-    fig.colorbar(softness,ax=ax,label="Evaluator softness",shrink=.78)
-    time_axis.plot(dist,val("time_s"),color="#176a75")
-    work_axis.plot(dist,val("positive_work_j")/1000,color="#176a75")
-    time_axis.set(xlabel="Traveled distance (m)",ylabel="Simulated time (s)")
-    work_axis.set(xlabel="Traveled distance (m)",ylabel="Positive shaft work (kJ)")
-    for panel in (time_axis,work_axis):
+    if out_and_back or sweep_legs:
+        marks = distance_ticks(np.column_stack((x,y)),dist)
+        for distance, point, normal in zip(*marks):
+            major = distance%20. == 0.
+            half = (.6 if major else .35)*normal
+            endpoints = np.stack((point-half,point+half))
+            ax.plot(*endpoints.T,lw=.75 if major else .5,color="#243539",zorder=4)
+            if major:
+                label_xy = point+1.45*normal
+                ax.text(*label_xy,f"{distance:.0f} m",fontsize=6.5,ha="center",va="center",zorder=5,
+                        path_effects=[patheffects.withStroke(linewidth=1.7,foreground="white")])
+    if sweep_legs:
+        distance_color,work_color = "#21365d","#9c4b13"
+        distance_line, = time_axis.plot(elapsed,dist,color=distance_color,lw=2.,label="Distance · left axis")
+        work_line, = work_axis.plot(elapsed,work/1000,color=work_color,lw=1.8,ls=(0,(4,2)),
+                                    label="Wheel work · right axis")
+        time_axis.set(xlabel="Simulated time (s)",ylabel="Cumulative distance (m)",
+                      title="Distance and wheel work",xlim=(0,elapsed[-1]*1.025+.1),
+                      ylim=(0,max(1.,dist[-1]*1.08)))
+        work_axis.set(ylim=(0,max(1.,work[-1]*.00123)))
+        work_axis.set_ylabel("Cumulative positive wheel work (kJ)",color="black")
+        time_axis.legend(handles=(distance_line,work_line),loc="upper left",frameon=False)
+        # Keep linked event annotations and the distance curve above the right-axis line.
+        time_axis.set_zorder(work_axis.get_zorder()+1)
+        time_axis.patch.set_visible(False)
+    elif out_and_back:
+        retreats = [t for t,name in events if name=="mobility_retreat"]
+        if retreats:
+            ax.scatter(np.interp(retreats,elapsed,x),np.interp(retreats,elapsed,y),
+                       marker="^",s=30,ec="#75271c",fc="white",label="Recovery starts",zorder=5)
+        time_axis.plot(elapsed,x,label="x")
+        time_axis.plot(elapsed,y,label="y")
+        time_axis.legend(loc="best")
+        time_axis.set(xlabel="Simulated time (s)",ylabel="Position (m)")
+        work_axis.plot(elapsed,work/1000,color="#176a75")
+        work_axis.set(xlabel="Simulated time (s)",ylabel="Cumulative positive wheel work (kJ)")
+        turns = np.flatnonzero(np.diff(leg))
+        if len(turns):
+            ax.scatter(x[turns],y[turns],marker="D",s=24,c="#3d5b60",label="Turnaround")
+            for panel in (time_axis,work_axis):
+                for turn in turns:
+                    panel.axvline(elapsed[turn], ls="--", lw=1, color="#667780")
+    else:
+        time_axis.plot(dist,elapsed,color="#176a75")
+        work_axis.plot(dist,work/1000,color="#176a75")
+        time_axis.set(xlabel="Traveled distance (m)",ylabel="Simulated time (s)")
+        work_axis.set(xlabel="Traveled distance (m)",ylabel="Positive shaft work (kJ)")
+    if sweep_legs:
+        planned_y = [terrain.start[1], *(sweep_leg.target[1] for sweep_leg in sweep_legs),
+                     *(gate.y for sweep_leg in sweep_legs for gate in sweep_leg.gates)]
+        planned_x = [terrain.start[0], *(sweep_leg.target[0] for sweep_leg in sweep_legs)]
+        ax.set_xlim(min(x.min(),*planned_x)-4,max(x.max(),*planned_x)+4)
+        ax.set_ylim(min(y.min(),*planned_y)-5,max(y.max(),*planned_y)+5)
+        mark_sweep_events(fig,ax,time_axis,elapsed,x,y,dist,sweep_plot_events(events,transitions))
+        ax.legend(fontsize=8,loc="upper center",bbox_to_anchor=(.5,-.18),ncol=3,frameon=False)
+    else:
+        ax.legend(fontsize=8,loc="best")
+    for panel in ((time_axis,) if sweep_legs else (time_axis,work_axis)):
         panel.grid(alpha=.25)
-    fig.savefig(folder/"trajectory_work.png",dpi=150)
+    output = folder/filename
+    fig.savefig(output,dpi=220 if sweep_legs else 150)
     plt.close(fig)
+    return output
+
+
+def replot_sweep(directory):
+    design = read_json(directory/"design.json")
+    specs = [spec for spec in design["specs"] if spec["index"]==11]
+    if len(specs)!=1:
+        raise ValueError("Use the saved output directory for one heterogeneous sweep")
+    spec = specs[0]
+    folder = directory/f"{spec['index']:02d}_{spec['name']}"
+    result = read_json(folder/"result.json")
+    if result["design_id"] != design["id"]:
+        raise ValueError("The result and design belong to different runs")
+    world = make("heterogeneous", spec["terrain_seed"])
+    world.hidden[:] = world.soft > 0
+    world = replace(world,start=tuple(spec["start"]),goal=tuple(spec["goal"]))
+    legs = tuple(Leg(tuple(k["target"]),k["direction"],tuple(Gate(**g) for g in k["gates"]))
+                 for k in spec["legs"])
+    output = plot_case(folder,world,sweep_legs=legs,events=result["events"],
+                       transitions=result["combined_escape"]["transitions"], filename="trajectory_distance_work.png")
+    if output is None:
+        raise ValueError("The saved sweep has no pose/work samples")
+    return output
 
 
 def run_case(case, folder, plan):
@@ -281,9 +511,13 @@ def run_case(case, folder, plan):
 
     folder.mkdir()
     world = case["terrain"]
-    episode = EscapeMission(ContinuousRoute(case["legs"]), folder, supervise=case["supervise"],
+    route = ContinuousRoute(case["legs"], approaches=case.get("approaches"),
+                            optional_windows=case.get("optional_windows", False))
+    episode = EscapeMission(route, folder, supervise=case["supervise"],
                             data=plan["data_trace"],diagnostics=plan["diagnostic_trace"],
-                            probing=case["probing"],graded_mobility=case["graded_mobility"])
+                            probing=case["probing"],graded_mobility=case["graded_mobility"],
+                            reserve_recovery_from_leg=case.get("reserve_recovery_from_leg"),
+                            out_and_back=case.get("out_and_back", False))
     started = time.monotonic()
     def progress(progress):
         rtf = progress.get("real_time_factor",0.)
@@ -300,12 +534,18 @@ def run_case(case, folder, plan):
             progress_cb=progress, progress_interval_s=10.)
         if capture is not None:
             capture.finish(result)
+    if case["index"]==11:
+        mission = result["combined_escape"]
+        for gate in mission["gates"]:
+            gate["sand_cells"] = [cell for cell in gate["cells"] if world.soft[tuple(cell)] > 0.]
+        mission["sand_windows_passed"] = sum(len(gate["sand_cells"])>=2 for gate in mission["gates"])
     result.update(case_gate=result_gate(result,case["index"]),design_id=plan["id"], source=source_identity(),
                   run_environment=environment(), case_index=case["index"], name=case["name"])
     if case["index"]==7 and (not plan["data_trace"] or not plan["diagnostic_trace"]):
         result["case_gate"] = "required_trace_disabled"
     write_json(folder/"result.json",result)
-    plot_case(folder,world)
+    plot_case(folder,world,sweep_legs=case["legs"] if case.get("out_and_back") else (),events=result["events"],
+              transitions=result["combined_escape"]["transitions"])
     return result["case_gate"]
 
 
@@ -318,7 +558,7 @@ def package(directory, zip_path):
         fcntl.flock(lock,fcntl.LOCK_SH|fcntl.LOCK_NB)
         with ZipFile(zip_path,"x",ZIP_DEFLATED,compresslevel=6) as archive:
             for p in sorted(directory.rglob("*")):
-                if p.is_file() and p.suffix in (".json",".npz",".png",".gz",".txt",".log"):
+                if p.is_file() and p.suffix in (".json",".npz",".png",".gz",".txt",".log",".csv"):
                     archive.write(p,p.relative_to(directory))
     print(zip_path)
 
@@ -382,9 +622,23 @@ def main(argv=None):
     p = sub.add_parser("compare",help="Run ordinary point-to-point OMR on a matched world.")
     p.add_argument("--out",required=True,type=Path)
     p.add_argument("--case",type=int,choices=(5,6,7),required=True)
+    p = sub.add_parser("out-and-back",help="Drive two legs in one episode and export pose and work.")
+    p.add_argument("--out",required=True,type=Path)
+    p.add_argument("--terrain",choices=("firm","combined"),default="firm",
+                   help="Firm control by default. Select combined to use all hidden sand.")
+    p.add_argument("--local-detours",action="store_true",help="Use compact avoidance and shorter checked retreats.")
+    p = sub.add_parser("heterogeneous-sweep",help="Drive four alternating lanes with hidden-sand windows.")
+    p.add_argument("--out",required=True,type=Path)
+    p.add_argument("--local-detours",action="store_true",help="Use compact avoidance and shorter checked retreats.")
+    p.add_argument("--diagonals",action="store_true",help="Append two diagonal crossings with compact checked recovery.")
+    p = sub.add_parser("plot-sweep",help="Redraw a saved heterogeneous sweep without a simulation.")
+    p.add_argument("--run",required=True,type=Path)
     args = parser.parse_args(argv)
     if args.command=="pack":
         package(args.out,args.zip_path)
+        return 0
+    if args.command=="plot-sweep":
+        print(replot_sweep(args.run))
         return 0
     bank = list(cases())
     if args.command=="check":
@@ -398,18 +652,24 @@ def main(argv=None):
         write_json(args.out/"offline_checks.json",checks)
         print(f"Frozen {design['id']} in {args.out}. Eight selectable cases, zero native missions started.")
         return 0
-    if args.command=="compare":
+    if args.command in ("compare","out-and-back","heterogeneous-sweep"):
         from .profile_study import native_ready
         native_ready()
-        control = navigation_control(bank[args.case-1])
-        design = manifest([control],True,True)
+        if args.command=="compare":
+            case = navigation_control(bank[args.case-1])
+        elif args.command=="out-and-back":
+            case = out_and_back_case(bank,args.terrain,local_detours=args.local_detours)
+        else:
+            case = heterogeneous_sweep_case(bank,local_detours=args.local_detours,diagonals=args.diagonals)
+        folder = args.out/f"{case['index']:02d}_{case['name']}"
+        design = manifest([case],True,True)
         args.out.mkdir(parents=True,exist_ok=False)
         write_json(args.out/"design.json",design)
         with (args.out/".run.lock").open("a") as lock:
             fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
-            status = run_case(control,args.out/"09_navigation_only",design)
-        print(f"Navigation-only control paired with case {args.case:02d}: {status}")
-        return int(status!="pass")
+            status = run_case(case,folder,design)
+        print(f"{case['name']}: {status} | {folder}")
+        return int(status not in ("pass", "navigation_pass"))
 
     saved = read_json(args.out/"design.json")
     if digest(saved)!=digest(manifest(bank,saved["data_trace"],saved["diagnostic_trace"])):

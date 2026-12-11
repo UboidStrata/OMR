@@ -604,10 +604,23 @@ class PurePursuit:
         self.a_brake = a_brake
         self.idx = 0
         self.last_stop_reason = None
+        self.turn_tilt_deg = math.inf
+        self.turn_no_progress_s = 0.
 
     def reset(self):
         self.idx = 0
         self.last_stop_reason = None
+
+    def observe_turn(self, proprio, previous_command, dt):
+        """Track measured rotation of ordinary pivots in the near-field mode."""
+        self.turn_tilt_deg = math.degrees(np.max(np.abs((proprio["roll"], proprio["pitch"]))))
+        v, w = previous_command
+        if abs(v) <= 1e-6 and abs(w) > .1:
+            rate = math.copysign(1., w)*proprio["yaw_rate"]
+            self.turn_no_progress_s = 0. if rate >= .08 else self.turn_no_progress_s+dt
+        elif abs(v) > .1 and math.copysign(1., v)*proprio["v"] >= .05:
+            self.turn_no_progress_s = 0.
+        # Waiting and recommitting a route do not count as measured progress.
 
     @timed("tracker.step")
     def step(self, pose, path_xy, belief=None, speed_scale=1.0, reverse_ok=False):
@@ -672,9 +685,14 @@ class PurePursuit:
             from .configuration import enabled
             if belief is not None and enabled(belief.cfg,"checked_turns"):
                 from .control import FootprintValidator
+                nearfield_turn = not reverse_ok and belief.cfg.get("turn_unknown_policy")=="nearfield_prior"
+                if nearfield_turn and self.turn_no_progress_s+1e-9>=belief.cfg.get("decision_interval_s",1.):
+                    self.last_stop_reason = "turn_no_progress"
+                    return 0.0, 0.0, self.idx
                 validator=FootprintValidator(belief,dict(belief.cfg,footprint_margin_m=0.) if belief.cfg.get("geometry_contract",False) else belief.cfg,include_exclusion=False)
                 states=validator.rollout(pose,np.tile([0.,np.clip(2*err,-self.w_max,self.w_max)],(10,1)),.1)
-                if not validator.valid(states,observed_rotation=True)[0]:
+                if not validator.valid(states,observed_rotation=True,
+                                       allow_nearfield_prior=nearfield_turn and self.turn_tilt_deg<8.)[0]:
                     self.last_stop_reason="rotation_unverified_or_blocked"
                     return 0.,0.,self.idx
                 return 0.,float(np.clip(2*err,-self.w_max,self.w_max)),self.idx
