@@ -1,0 +1,276 @@
+{
+  "cfg": {
+    "alarm_propagation": true,
+    "alarm_write_hygiene": true,
+    "allow_revert": true,
+    "att_sigma_deg": 6.0,
+    "attitude_inference_mode": "legacy",
+    "body_conflict_observe_s": 2.0,
+    "bounded_execution": false,
+    "checked_route_dispatch": false,
+    "checked_turns": "inherit",
+    "circular_start_relaxation": false,
+    "common_patch_min_move_m": 2.0,
+    "common_patch_slip_threshold": 0.3,
+    "connector_radius_m": 1.0,
+    "contact_max_tilt_deg": 12.0,
+    "contact_max_yaw_rate": 0.35,
+    "contact_model": "raw_slip",
+    "contact_radius_m": 1.5,
+    "contact_validity_gate": true,
+    "contact_weight": 4.0,
+    "controller_accel": 0.8,
+    "controller_angular_accel": 1.5,
+    "controller_corridor_avoidance": "off",
+    "controller_horizon_s": 2.0,
+    "controller_retry_progress_m": 0.0,
+    "controller_seed": 0,
+    "cooldown_s": 2.0,
+    "corridor_decay_m": 6.0,
+    "corridor_length_m": 10.0,
+    "corridor_weight": 4.0,
+    "decision_interval_s": 1.0,
+    "departure_radius_m": 1.5,
+    "derived_layer_cache": false,
+    "dp_bound_pruning": false,
+    "dp_max_ratio": 2.5,
+    "dp_spacing_m": 8.0,
+    "energy_model": null,
+    "evidence_correlation_s": 1.0,
+    "evidence_log_odds_bound": 5.0,
+    "evidence_memory": 20.0,
+    "evidence_mode": "legacy",
+    "execution_hold_limit_s": 15.0,
+    "failed_attempt_memory": false,
+    "failure_cost_s": 90.0,
+    "feasibility_mode": "checked",
+    "firm_history_consistent": false,
+    "footprint_length_m": 1.2,
+    "footprint_margin_m": 0.08,
+    "footprint_width_m": 0.85,
+    "geometry_contract": false,
+    "goal_acceptance_margin_m": 0.1,
+    "goal_region_fallback": true,
+    "goal_region_radius_m": 1.5,
+    "goal_region_search": "shared",
+    "goal_region_skip_block_m": 1.6,
+    "h": 5.0,
+    "h_att": 5.0,
+    "h_map": 8.0,
+    "h_slip": 5.0,
+    "hold_observation_turns": 0,
+    "hold_reassessment": true,
+    "hold_watchdog_s": 0.0,
+    "hypothesis_half_life_s": 20.0,
+    "hypothesis_mode": "legacy",
+    "hypothesis_severity": false,
+    "hypothesis_strength": 2.0,
+    "information_mode": "normal",
+    "k": 1.0,
+    "lam": 0.7,
+    "lam_plan": 0.7,
+    "local_revision_radius_m": 3.0,
+    "max_candidate_stuck": 1.0,
+    "mobility_alignment_timeout_s": 8.0,
+    "mobility_anchor_fallback_m": 0.0,
+    "mobility_avoid_forward_m": 24.0,
+    "mobility_avoid_lateral_m": 14.0,
+    "mobility_avoid_rear_m": 0.5,
+    "mobility_avoidance_mode": "core_plus_soft",
+    "mobility_backoff_m": 3.0,
+    "mobility_caution_speed": 0.6,
+    "mobility_core_radius_m": 1.5,
+    "mobility_exclusion_inflation_cells": 0,
+    "mobility_extent_penalty_s_m": 60.0,
+    "mobility_firm_slip": 0.15,
+    "mobility_forward_settle_s": 0.8,
+    "mobility_guard": true,
+    "mobility_max_backtrack_m": 8.0,
+    "mobility_max_returns": 3,
+    "mobility_no_progress_s": 1.2,
+    "mobility_progress_mode": "legacy",
+    "mobility_response": "legacy",
+    "mobility_retreat_slip": 0.75,
+    "mobility_return_controller": "checked_alignment",
+    "mobility_return_extension_min_rate": 0.25,
+    "mobility_return_extension_s": 0.0,
+    "mobility_return_scope": "independent",
+    "mobility_return_timeout_s": 20.0,
+    "mobility_reverse_speed": 0.6,
+    "mobility_reverse_speed_mode": "constant",
+    "mobility_rotation_radius_m": 2.0,
+    "mobility_severity_cue": false,
+    "mobility_slip_threshold": 0.3,
+    "mobility_warning_s": 0.3,
+    "monitor_actions_enabled": true,
+    "monitor_arming_s": 1.0,
+    "monitor_corrected_writes": "inherit",
+    "monitor_lookahead_m": 20.0,
+    "monitor_validity_gate": true,
+    "mppi_samples": 96,
+    "mppi_temperature": 1.0,
+    "near_field_obs": "inherit",
+    "objective_mode": "legacy",
+    "obstacle_height_m": 0.1,
+    "obstacle_neighborhood_m": 3.0,
+    "omr_contradiction_handoff": false,
+    "omr_local_revision_cost": false,
+    "omr_reserve_monitor": false,
+    "patch_decay_m": 7.0,
+    "patch_radius_m": 14.0,
+    "patch_rear_allowance_m": 1.0,
+    "patch_update": "monitor",
+    "patch_weight": 4.0,
+    "period": 2.0,
+    "prior_slope_deg": 6.0,
+    "prior_slope_std": 12.0,
+    "prior_soft": 0.15,
+    "prior_strength": 2.0,
+    "progress_qualification": false,
+    "propagation_gain": 1.0,
+    "reserve_fraction": 0.75,
+    "retain_return_alternative": true,
+    "return_avoid_horizon_m": 0.0,
+    "return_margin_fraction": 0.08,
+    "return_margin_s": 4.0,
+    "risk_correlation_m": 3.0,
+    "route_contract": "layered",
+    "semantic_negative_cap": 0.0,
+    "shared_admissibility": true,
+    "slip_label_threshold": 0.25,
+    "slip_sigma": 0.15,
+    "soft_prior_level": 0.75,
+    "strong_z": 3.0,
+    "switch_margin_fraction": 0.05,
+    "switch_margin_s": 3.0,
+    "tau": 0.25,
+    "terrain_contact_mode": "center",
+    "tracker": "legacy",
+    "tracker_a_brake": 1.2,
+    "tracker_lookahead_m": 2.2,
+    "tracker_w_max": 1.3,
+    "traction_bins": 31,
+    "traction_sigma": 0.12,
+    "turn_cost_s": 6.0,
+    "turn_unknown_policy": "observed",
+    "v_max": 2.0
+  },
+  "config_hash": "bfb378bc6cfc9f69bf449ae19fde1f5ba7968772cd0c6637a1f0709c14b9e34c",
+  "environment_at_design": {
+    "cpu_count": 16,
+    "executable": "/home/hypercontrol/Downloads/Vesktop/omr/omr_final/.venv/bin/python",
+    "machine": "x86_64",
+    "processor": "",
+    "python": "3.11.15 (main, Mar 24 2026, 22:50:29) [Clang 22.1.1 ]",
+    "system": "Linux-6.18.64-1-lts-x86_64-with-glibc2.44",
+    "thread_environment": {
+      "BLIS_NUM_THREADS": null,
+      "MKL_NUM_THREADS": null,
+      "OMP_NUM_THREADS": null,
+      "OPENBLAS_NUM_THREADS": null,
+      "VECLIB_MAXIMUM_THREADS": null
+    },
+    "versions": {
+      "matplotlib": "3.11.2",
+      "numpy": "2.3.5",
+      "pybullet": "3.2.7",
+      "scikit-image": "0.26.0",
+      "scipy": "1.17.1"
+    }
+  },
+  "evaluator_id": "episode-repaired-v1",
+  "horizon_s": 160.0,
+  "hypothesis": "Does retained qualified contact evidence improve prediction or delivery after equal finite scouting?",
+  "id": "1699899d5619f247615a",
+  "interpretation": "preliminary same-world study; not new-world transfer or SOTA comparison",
+  "memory_scope": "qualified contact only; geometry/semantics/control state reset",
+  "method": "contact_mean_once_per_scout_traverse_cell",
+  "repeats": 1,
+  "reset_contract": "independent simulator restarts at declared poses; physical relocation time/cost not modeled",
+  "scheduled_episodes": 6,
+  "schema": "terrain-profile-v1",
+  "source_at_design": "5db01b1ece12566d1d48eed5ad27a4592d5b6d01728391f9a164b16453a4820b",
+  "strategy": "omr",
+  "worlds": [
+    {
+      "case": {
+        "appearance": "hidden",
+        "layout": {
+          "base_kind": "feshfesh",
+          "seed": 1300008,
+          "variant": "short_strip"
+        }
+      },
+      "delivery": [
+        {
+          "goal": [
+            32.0,
+            0.0
+          ],
+          "start": [
+            -32.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "id": "world_000",
+      "n": 161,
+      "res": 0.5,
+      "scout": [
+        {
+          "goal": [
+            32.0,
+            -4.0
+          ],
+          "start": [
+            -32.0,
+            -4.0,
+            0.0
+          ]
+        },
+        {
+          "goal": [
+            -32.0,
+            -4.0
+          ],
+          "start": [
+            32.0,
+            -4.0,
+            3.141592653589793
+          ]
+        },
+        {
+          "goal": [
+            32.0,
+            4.0
+          ],
+          "start": [
+            -32.0,
+            4.0,
+            0.0
+          ]
+        },
+        {
+          "goal": [
+            -32.0,
+            4.0
+          ],
+          "start": [
+            32.0,
+            4.0,
+            3.141592653589793
+          ]
+        }
+      ],
+      "sensor_seeds": [
+        2329581040,
+        2758760431,
+        1049949925,
+        1667916835,
+        257180699
+      ],
+      "world_id": "e4dce59c20903cd74113be6bdc7edb209f4944d28f8326a77725cad54c165d3e"
+    }
+  ]
+}

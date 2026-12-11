@@ -126,6 +126,8 @@ class Strategy:
         command when the physical stuck detector cannot apply.
         """
         self._execution_pose=pose
+        if getattr(self, "external_departure_supervisor", False):
+            return None
         required=self.cfg.get("controller_retry_progress_m",0.)
         if (required>0 and self.controller_retry_origin is not None
                 and np.linalg.norm(np.asarray(pose[:2])-self.controller_retry_origin)>=required):
@@ -167,6 +169,31 @@ class Strategy:
 
     def reset(self, pose, t):
         return self.replan(pose, t, "initial")
+
+    def retarget(self, pose, t, goal, *, plan=None):
+        """Release goal-specific state and commit normally against the current belief."""
+        self.goal = np.asarray(goal, dtype=float)
+        self.plan = self.last_decision = self.committed_remaining = None
+        self.controller_stop_reason = self.controller_stop_started = None
+        self.controller_retry_origin = None
+        self.controller_retry_count = 0
+        self.controller_retry_at = 0.
+        self.hold = True
+        if hasattr(self, "dp_memory"):
+            # Alternatives and their costs refer to the outgoing goal.
+            self.dp_memory.clear()
+            self.used_dps.clear()
+            self.used_dp_ids.clear()
+            self.alt_start_index = None
+            self.last_alarms.clear()
+            self.cooldown = 0.
+        self.tracker.reset()
+        if plan is not None:
+            self._execution_pose = pose
+            self.belief.execution_pose = tuple(pose)
+            self.t_last_replan = t
+            return self._commit(plan, t, "mission_staging_target")
+        return self.replan(pose, t, "mission_target")
 
     def blocked(self, idx, skip_m=1.6):
         """Is the committed path ahead blocked by likely-lethal cells? The first `skip_m` metres

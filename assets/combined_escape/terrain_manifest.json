@@ -1,0 +1,64 @@
+{
+  "schema": "omr_combined_escape_v1",
+  "origin": "Approved Combined Escape screenshot",
+  "terrain_file": "combined_escape_v1.npz",
+  "file_sha256": "e83a9269b4e2fee003df9755a5a655121694933dd52d65e99f495531ebd383c2",
+  "world_identity": "c04d711161c2ca0830c9f10e9c86e4b5f4b9d8f726ad63970d4281665c3dfe8e",
+  "physical_identity": "2134d5caf9ef6264f5a974238567135353e1e00d79817e2db5936aba91e4fc8a",
+  "seed": 314159,
+  "resolution_m": 0.5,
+  "shape": [
+    161,
+    161
+  ],
+  "start": [
+    -27.46360153256705,
+    -2.642857142857146,
+    0.7504915783575618
+  ],
+  "goal": [
+    32.31162196679438,
+    17.96938775510204
+  ],
+  "minimum_elevation_m": 0.0,
+  "maximum_elevation_m": 0.6695853471755981,
+  "maximum_slope_deg": 2.0086700916290283,
+  "peak_softness": 0.9100684523582458,
+  "sand_cells": 8517,
+  "rock_cells": 0,
+  "truth_critical_cells": 1109,
+  "static_connected_gate_cells_evaluator_only": {
+    "-20": [
+      45,
+      45
+    ],
+    "-13": [
+      45,
+      45
+    ],
+    "-7.5": [
+      45,
+      45
+    ],
+    "-2.5": [
+      45,
+      45
+    ],
+    "2.5": [
+      45,
+      45
+    ],
+    "7.5": [
+      45,
+      45
+    ],
+    "13": [
+      45,
+      45
+    ],
+    "20": [
+      45,
+      45
+    ]
+  }
+}

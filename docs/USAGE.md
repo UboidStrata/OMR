@@ -41,6 +41,8 @@ A larger bank costs cases times profiles times strategies. Use `--group mobility
 
 ## Terrain scouting
 
+For one continuous eight-leg episode and the associated recovery acceptance cases, see [Combined Escape](COMBINED_ESCAPE.md). The existing profiling command schedules separate traverses.
+
 A finite plan uses the same scout passes before comparing delivery with and without retained qualified contact evidence. With one world, two scout passes, and one delivery repeat, the default pair costs **four missions**. Create the plan first, inspect its routes, and then run the plan.
 
 ```bash

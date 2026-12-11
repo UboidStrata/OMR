@@ -17,6 +17,7 @@ COMMANDS = {
     "report": ("report_results", "offline HTML analysis across supported result formats"),
     "run": ("run_headless", "one ordinary native episode"),
     "mission": ("run_mission", "saved mission selection or listing"),
+    "escape": ("omr.combined_escape", "validated terrain, continuous scouting and paired recovery acceptance"),
     "benchmark": ("benchmark", "saved-suite evaluation and preservation comparison"),
     "audit-runtime": ("audit_preservation", "same-host current versus earlier engine diagnosis"),
     "compare": ("compare_stack", "paired policy/profile design, run and report"),
@@ -35,7 +36,7 @@ COMMANDS = {
 
 
 COMMAND_GROUPS = (
-    ("Run a mission", ("run", "mission", "video", "observe")),
+    ("Run a mission", ("run", "mission", "escape", "video", "observe")),
     ("Evaluate", ("compare", "benchmark", "profile", "report", "plot", "ablate")),
     ("Develop and reproduce", ("configure", "checkpoint", "learn", "evaluate-learning",
                                "dataset", "study", "verify", "audit-runtime", "stage2a", "package")),

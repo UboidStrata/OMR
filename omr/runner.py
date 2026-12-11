@@ -26,7 +26,7 @@ def run_episode(kind="soft_field", seed=0, strategy="omr", cfg=None, max_time=16
                 frame_cb=None, frame_every=5, verbose=False, with_texture=None, *,
                 terrain_override=None, sensor_seed=None, diagnostics=False,
                 progress_cb=None, progress_interval_s=1.0,fast_reads=True,
-                sample_cb=None, initial_contacts=None):
+                sample_cb=None, initial_contacts=None, escape=None):
     """Run an episode with the repaired profile by default, closing on errors.
 
     Returns (result, log, terrain). Optional injected terrain and sensor seed permit
@@ -45,12 +45,14 @@ def run_episode(kind="soft_field", seed=0, strategy="omr", cfg=None, max_time=16
         extra={}
         if cfg.get("terrain_contact_mode","center")!="center":
             extra["terrain_contact_mode"]=cfg["terrain_contact_mode"]
+        if escape is not None:
+            extra["record_body_contacts"] = True
         sim = OffroadSim(terrain, seed=seed if sensor_seed is None else sensor_seed, with_texture=with_texture,
                          energy_model=cfg.get("energy_model"),**extra)
     try:
         return _run_episode_impl(sim, terrain, strategy, cfg, max_time, frame_cb, frame_every,
                                  verbose, t0_wall, diagnostics, kind, seed, progress_cb, progress_interval_s,fast_reads,
-                                 sample_cb, initial_contacts)
+                                 sample_cb, initial_contacts, escape)
     finally:
         with span("runner.simulator_teardown"):
             sim.close()
@@ -58,11 +60,11 @@ def run_episode(kind="soft_field", seed=0, strategy="omr", cfg=None, max_time=16
 
 def _run_episode_impl(sim, terrain, strategy, cfg, max_time, frame_cb, frame_every,
                        verbose, t0_wall, diagnostics, kind, seed, progress_cb=None, progress_interval_s=1.0,fast_reads=True,
-                       sample_cb=None, initial_contacts=None):
+                       sample_cb=None, initial_contacts=None, escape=None):
     """Drain the identical stepping engine used by bounded learning sessions."""
     engine = _episode_steps(sim, terrain, strategy, cfg, max_time, frame_cb, frame_every,
                             verbose, t0_wall, diagnostics, kind, seed, progress_cb, progress_interval_s, fast_reads,
-                            sample_cb, initial_contacts)
+                            sample_cb, initial_contacts, escape)
     try:
         while True:
             try:
@@ -75,7 +77,7 @@ def _run_episode_impl(sim, terrain, strategy, cfg, max_time, frame_cb, frame_eve
 
 def _episode_steps(sim, terrain, strategy, cfg, max_time, frame_cb, frame_every,
                    verbose, t0_wall, diagnostics, kind, seed, progress_cb=None, progress_interval_s=1.0, fast_reads=True,
-                   sample_cb=None, initial_contacts=None):
+                   sample_cb=None, initial_contacts=None, escape=None):
     # Evaluator-only truth masks: the terrain is fixed, so build them once.
     truth_hazard = terrain.hazard.copy()
     truth_lethal = terrain.lethal.copy()
@@ -113,7 +115,7 @@ def _episode_steps(sim, terrain, strategy, cfg, max_time, frame_cb, frame_every,
             from .control import RegulatedTracker
             forecast_validator = RegulatedTracker(belief, strat.cfg)
     from .executive import ExecutionGuard
-    guard=ExecutionGuard(belief,cfg) if cfg.get("bounded_execution",False) else None
+    guard=ExecutionGuard(belief,cfg) if cfg.get("bounded_execution",False) and not (escape and escape.supervise) else None
     if recovery.enabled and cfg.get("feasibility_mode","legacy") != "checked":
         raise ValueError("Mobility recovery requires checked feasibility mode")
     strat.mobility_recovery = recovery
@@ -150,8 +152,11 @@ def _episode_steps(sim, terrain, strategy, cfg, max_time, frame_cb, frame_every,
     elif cfg.get("information_mode", "normal") == "initial_truth":
         st.Oracle.prefill(strat, terrain)
     emit("initial_planning", True)
+    if escape is not None:
+        escape.begin(sim, pose, strat)
     with belief.read_cycle(fast_reads):
-        strat.reset(pose, sim.time)
+        if escape is None or not (escape.supervise and sim.body_contacts.initial_contact):
+            strat.reset(pose, sim.time)
 
     log = dict(t=[], x=[], y=[], yaw=[], v=[], slip=[], soft_gt=[], slope_gt=[], z_map=[], z_slip=[], z_att=[],
                S_map=[], S_slip=[], S_att=[], event=[], plan_id=[], J=[], hazard=[])
@@ -174,7 +179,10 @@ def _episode_steps(sim, terrain, strategy, cfg, max_time, frame_cb, frame_every,
     previous_command = (0.0, 0.0)
     previous_override = None
     hold_since = None
-    while sim.time < max_time:
+    if escape is not None and escape.supervise and sim.body_contacts.initial_contact:
+        result["failure"] = "body_contact_at_initialization"
+    horizon_margin = 1e-8 if escape is not None else 0.
+    while sim.time+horizon_margin < max_time and result["failure"] is None:
         cycle_start = timer_start(tick=k, simulation_s=sim.time, budget_s=sim.control_dt)
         pre_t = sim.time
         if action_log is not None:
@@ -222,6 +230,8 @@ def _episode_steps(sim, terrain, strategy, cfg, max_time, frame_cb, frame_every,
         if sample_cb is not None:
             profile_sample["native_contact_applied"] = int(contact_gate)
             sample_cb(profile_sample)
+        if escape is not None:
+            escape.route.observe(belief, pose, prop, sim.time, contact_gate, previous_command)
         # The external learner may change only the bounded preference settings.
         # Pause timing while it selects an action; sensing and native decision
         # work retain their original order within this same control cycle.
@@ -242,6 +252,8 @@ def _episode_steps(sim, terrain, strategy, cfg, max_time, frame_cb, frame_every,
         epoch_before = getattr(m_before, "commit_count", None)
         recovery_event_count = len(recovery.events)
         with belief.read_cycle(fast_reads):
+            if escape is not None and map_updated:
+                escape.stage_arrival(belief, pose, sim.time, strat, recovery)
             recovery_command = recovery.update(sim.time, pose, prop, previous_command)
             if cfg.get("mobility_reverse_checkpoint", False):
                 recovery_command = recovery.reverse_checkpoint(sim.time, pose, previous_command,
@@ -336,6 +348,9 @@ def _episode_steps(sim, terrain, strategy, cfg, max_time, frame_cb, frame_every,
             v,w=guard.filter(sim.time,pose,(v,w),strat,recovery)
             if guard.failure:strat.navigation_failure=guard.failure
             if guard.reason:override=guard.reason
+        if escape is not None:
+            with belief.read_cycle(fast_reads):
+                v, w = escape.filter(belief, pose, prop, sim.time, sim.control_dt, strat, recovery, (v,w))
         if hasattr(strat,"acknowledge_command"):
             strat.acknowledge_command(v,w,pose=pose)
         sim.set_cmd(v, w)
@@ -433,8 +448,17 @@ def _episode_steps(sim, terrain, strategy, cfg, max_time, frame_cb, frame_every,
         timer_end("runner.control_cycle", cycle_start, fresh_scan=map_updated,
                   policy_called=policy_called, event=event, mobility_state=recovery.state,
                   physics_substeps=getattr(sim,"sub",None), post_simulation_s=sim.time)
-        emit("running", goal_distance_m=float(np.linalg.norm(xy-goal)),
+        emit("running", goal_distance_m=float(np.linalg.norm(xy-strat.goal if escape is not None else xy-goal)),
              event=event, speed_m_s=float(prop["v"]), slip=float(prop["slip_ema"]))
+        if escape is not None:
+            with belief.read_cycle(fast_reads):
+                reason = escape.post_step(sim, post_pose, pose, prop, (v,w), (selected_v,selected_w),
+                                          dist, k, haz, causes, strat, recovery, fail, map_updated)
+            if reason or escape.route.done:
+                result["failure"] = reason
+                result["success"] = escape.route.done and reason is None
+                break
+            continue
         if fail and cfg.get("feasibility_mode", "legacy") == "checked":
             result["failure"] = fail
             break
@@ -502,6 +526,8 @@ def _episode_steps(sim, terrain, strategy, cfg, max_time, frame_cb, frame_every,
                               hold_decisions=actions.count("hold"),
                               return_to_forward_transitions=sum(e[1] == "alt_forward" for e in strat.events),
                               committed_plan_versions=strat.plan_version)
+    if escape is not None:
+        escape.finish(sim, result, terrain)
     emit("done", True, success=result["success"], failure=result["failure"])
     if action_log is not None:
         action_log.event("goal" if result["success"] else "timeout" if result["failure"]=="timeout" else "failure",

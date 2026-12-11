@@ -78,7 +78,7 @@ class SemanticSensor:
 class OffroadSim:
     def __init__(self, terrain: Terrain, seed=0, physics_hz=120, control_hz=10, lidar_hz=5,
                  lidar_channels=16, lidar_az_step_deg=2.0, lidar_range=25.0, with_texture=True, energy_model=None,
-                 terrain_contact_mode="center"):
+                 terrain_contact_mode="center", record_body_contacts=False):
         if terrain_contact_mode not in ("center","wheels"):
             raise ValueError("Unknown terrain contact mode")
         self.terrain_contact_mode=terrain_contact_mode
@@ -101,6 +101,11 @@ class OffroadSim:
         p.setPhysicsEngineParameter(fixedTimeStep=self.physics_dt, numSolverIterations=30)
         self._build_terrain(with_texture)
         self._build_vehicle()
+        self.body_contacts = None
+        if record_body_contacts:
+            from .escape import BodyContacts
+            self.body_contacts = BodyContacts(self.left + self.right)
+            self.body_contacts.initial_contact = bool(self.body_contacts.links(self._terrain_contacts()))
         self._lidar_dirs(lidar_channels, lidar_az_step_deg)
         # Terrain is fixed for the episode. Evaluator-only truth masks are copied
         # once instead of being rebuilt over the whole grid at every control tick.
@@ -351,6 +356,9 @@ class OffroadSim:
                 p.applyExternalForce(self.robot,j,force,contact,p.WORLD_FRAME)
 
     @timed("simulator.physics_block")
+    def _terrain_contacts(self):
+        return p.getContactPoints(bodyA=self.robot, bodyB=self.terrain_id, physicsClientId=self.cid)
+
     def step(self):
         """Advance one control period. Returns the failure string or None."""
         for _ in range(self.sub):
@@ -358,6 +366,8 @@ class OffroadSim:
                 self._terrain_interaction()
             with span("simulator.native_step"):
                 p.stepSimulation()
+            if self.body_contacts is not None:
+                self.body_contacts.record(self._terrain_contacts())
             with span("simulator.energy_sampling"):
                 joints = p.getJointStates(self.robot, self.left + self.right)
                 velocity = tuple(j[1] for j in joints)
